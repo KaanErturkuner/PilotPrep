@@ -1,1 +1,1597 @@
-[]
+[
+  {
+    "id": "hp-hypoxia-reaction-threshold",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 02 01 02 Hypoxia (33)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 1,
+    "tags": [
+      "hipoksi"
+    ],
+    "classic": true,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Hipoksi için fizyolojik eşiklerden “reaksiyon eşiği” (reaction threshold) hangi irtifada başlar?",
+      "en": "At what altitude does the “reaction threshold” of hypoxia begin?"
+    },
+    "explanation": {
+      "tr": "LO’ya göre reaksiyon eşiği 7 000 ft, bozulma eşiği 10–12 000 ft, kritik eşik 22 000 ft’tir.",
+      "en": "Per the LO: reaction threshold 7 000 ft, disturbance threshold 10–12 000 ft, critical threshold 22 000 ft."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "7 000 ft",
+          "en": "7 000 ft"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "10 000 ft",
+          "en": "10 000 ft"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "22 000 ft",
+          "en": "22 000 ft"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "3 000 ft",
+          "en": "3 000 ft"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "hp-hypoxia-critical-threshold",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 02 01 02 Hypoxia (33)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 1,
+    "tags": [
+      "hipoksi"
+    ],
+    "classic": true,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Üç fizyolojik eşikten “kritik eşik” hangi irtifadadır?",
+      "en": "Which altitude is the critical threshold among the three physiological thresholds?"
+    },
+    "explanation": {
+      "tr": "Kritik eşik 22 000 ft olarak verilir.",
+      "en": "The critical threshold is given as 22 000 ft."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "22 000 ft",
+          "en": "22 000 ft"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "7 000 ft",
+          "en": "7 000 ft"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "40 000 ft",
+          "en": "40 000 ft"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "12 000 ft",
+          "en": "12 000 ft"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "hp-tuc-30000-ft",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 02 01 02 Hypoxia (35)–(36)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 2,
+    "tags": [
+      "hipoksi"
+    ],
+    "classic": true,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Oturan ve dinlenen bir kişi için 30 000 ft’te yaklaşık “yararlı bilinç süresi” (TUC) ne kadardır?",
+      "en": "Approximately what is the time of useful consciousness (TUC) at 30 000 ft for a seated person at rest?"
+    },
+    "explanation": {
+      "tr": "LO tablosunda 30 000 ft için TUC 1–2 dakikadır; 40 000 ft için 15–20 saniyedir.",
+      "en": "The LO table gives TUC of 1–2 minutes at 30 000 ft and 15–20 seconds at 40 000 ft."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "1–2 dakika",
+          "en": "1–2 minutes"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "20–30 dakika",
+          "en": "20–30 minutes"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "30–90 saniye",
+          "en": "30–90 seconds"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "15–20 saniye",
+          "en": "15–20 seconds"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "hp-tuc-definition",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 02 01 02 Hypoxia (35)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 2,
+    "tags": [
+      "hipoksi"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "“Yararlı bilinç süresi” (TUC) ne anlama gelir?",
+      "en": "What does “time of useful consciousness” (TUC) mean?"
+    },
+    "explanation": {
+      "tr": "TUC, bilinçli ve yararlı eylem yapabilme süresidir; LO bunu tanımlamayı ister.",
+      "en": "TUC is the period in which useful action can still be taken; the LO asks for this definition."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Oksijen kaynağı kesildikten sonra, işlevin bozulup yararlı eylemin yapılamayacağı ana kadar geçen süre",
+          "en": "Time from loss of oxygen supply until function is impaired so that useful action can no longer be taken"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Uçağın yolcu kabini basıncının düşmesi için geçen süre",
+          "en": "Time for cabin pressure to drop"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Pilotun ilk hipoksi belirtisini fark etmesi için geçen süre",
+          "en": "Time for the pilot to notice the first symptom"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Oksijen maskesi takıldıktan sonra kanın doygunlaşma süresi",
+          "en": "Time for blood to saturate after the mask is fitted"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "hp-hypoxia-above-10000",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 02 01 02 Hypoxia (37)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 1,
+    "tags": [
+      "hipoksi"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "10 000 ft’in üzerinde ek oksijen kullanılmadan ya da basınçlı kabin olmadan uçmak tehlikelidir.",
+      "en": "Flying above 10 000 ft without supplementary oxygen or a pressurised cabin is dangerous."
+    },
+    "explanation": {
+      "tr": "LO, 10 000 ft üzerinde ek oksijen veya basınçlı kabin olmadan uçmanın tehlikelerini açıkça belirtir.",
+      "en": "The LO explicitly states the dangers of flying above 10 000 ft without extra oxygen or pressurisation."
+    },
+    "answer": true
+  },
+  {
+    "id": "hp-hyperventilation-cause",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 02 01 02 Hyperventilation (41)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 1,
+    "tags": [
+      "hiperventilasyon"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Hiperventilasyonda kandaki karbon dioksit seviyesine ne olur?",
+      "en": "What happens to carbon dioxide levels in the blood during hyperventilation?"
+    },
+    "explanation": {
+      "tr": "Aşırı solunum karbon dioksiti düşürür; bu, hiperventilasyonun temel mekanizmasıdır.",
+      "en": "Excessive breathing lowers carbon dioxide, which is the basic mechanism of hyperventilation."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Düşer",
+          "en": "Falls"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Artar",
+          "en": "Rises"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Değişmez",
+          "en": "Stays the same"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Yalnızca oksijen artar",
+          "en": "Only oxygen rises"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "hp-hyperventilation-slow-breathing",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 02 01 02 Hyperventilation (47)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 1,
+    "tags": [
+      "hiperventilasyon"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Hiperventilasyona karşı önlemlerden biri yavaş nefes almaktır.",
+      "en": "Slow breathing is one of the measures against hyperventilation."
+    },
+    "explanation": {
+      "tr": "LO, yavaş nefes almayı, burun deliğini kapatmayı, yüksek sesle konuşmayı ve kâğıt torba kullanmayı önlem olarak sayar.",
+      "en": "The LO lists slow breathing, closing one nostril, speaking aloud and using a paper bag as countermeasures."
+    },
+    "answer": true
+  },
+  {
+    "id": "hp-carbon-monoxide-effect",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 02 01 02 Carbon monoxide (63)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 2,
+    "tags": [
+      "karbon monoksit"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Kanda karbon monoksit (CO) bulunması oksijen dağılımını nasıl etkiler?",
+      "en": "How does carbon monoxide in the blood affect oxygen distribution?"
+    },
+    "explanation": {
+      "tr": "LO, CO’nun kandaki oksijen dağılımını bozduğunu ve belirtilerini (baş ağrısı, bulantı vb.) ele alır.",
+      "en": "The LO covers how CO disrupts oxygen distribution in the blood and its symptoms."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "CO hemoglobine bağlanarak oksijen taşımasını azaltır",
+          "en": "CO binds to haemoglobin and reduces oxygen transport"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "CO oksijen miktarını artırır",
+          "en": "CO increases the amount of oxygen"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "CO yalnızca sinir sistemini etkiler",
+          "en": "CO affects only the nervous system"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "CO kan basıncını değiştirmez ama oksijen dağılımını etkiler",
+          "en": "CO has no effect on oxygen distribution"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "hp-cabin-depressurisation-action",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 02 01 02 Decompression (55)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 2,
+    "tags": [
+      "dekompresyon"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Kabin basıncı kaybı olduğunda mürettebatın yapması gereken eylemlerden hangisi değildir?",
+      "en": "Which is NOT one of the vital crew actions when cabin pressurisation is lost?"
+    },
+    "explanation": {
+      "tr": "LO’daki zorunlu eylemler: oksijen maskesi, acil alçalma, en kısa sürede iniş ve en az 24 saat uçmama.",
+      "en": "The LO vital actions: oxygen mask on, emergency descent, land as soon as possible, no further flight for at least 24 hours."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Uçuşa devam edip yolcuları bilgilendirmeden beklemek",
+          "en": "Continue flying and wait without informing passengers"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Oksijen maskelerini takmak",
+          "en": "Put on oxygen masks"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Acil alçalma yapmak",
+          "en": "Make an emergency descent"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Mümkün olan en kısa sürede iniş yapmak",
+          "en": "Land as soon as possible"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "hp-dcs-24h-symptoms",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 02 01 02 Decompression (55)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 2,
+    "tags": [
+      "dekompresyon"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Dekompresyon hastalığının belirtileri uçuştan sonra 24 saate kadar ortaya çıkabilir.",
+      "en": "Decompression sickness symptoms can appear up to 24 hours later."
+    },
+    "explanation": {
+      "tr": "LO, dekompresyon hastalığı belirtilerinin 24 saate kadar gecikebileceğini ve 24 saat uçmama gerektiğini belirtir.",
+      "en": "The LO states symptoms can appear up to 24 hours later and no flight is advised for 24 hours."
+    },
+    "answer": true
+  },
+  {
+    "id": "hp-acceleration-circulation",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 02 01 02 Acceleration (58)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 2,
+    "tags": [
+      "ivme"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Z-ekseni (pozitif) ivme, dolaşım üzerinde ne etki yapar?",
+      "en": "What does positive z-axis acceleration do to the circulation?"
+    },
+    "explanation": {
+      "tr": "LO, z-ivmesinin dolaşım ve kan hacmi dağılımına etkisini ister.",
+      "en": "The LO asks for the effect of z-acceleration on circulation and blood volume distribution."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Kanı alt vücuda kaydırır ve beyne kan akışını azaltır",
+          "en": "Shifts blood downward and reduces blood flow to the brain"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Kanı yalnızca başa yığar",
+          "en": "Pushes blood only to the head"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Dolaşımı hiç etkilemez",
+          "en": "Has no effect on circulation"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Kan hacmini artırır ve kalp hızını düşürür",
+          "en": "Increases blood volume and reduces heart rate"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "hp-cabin-low-humidity",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 02 01 03 Humidity (11)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 1,
+    "tags": [
+      "çevre"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Düşük nem, göz ve mukoza kuruluğu gibi fizyolojik etkilere yol açabilir.",
+      "en": "Low humidity can cause physiological effects such as dry eyes and mucous membranes."
+    },
+    "explanation": {
+      "tr": "LO, düşük kabin neminin gözler, cilt ve mukoza üzerindeki etkilerini ayrıca ele alır.",
+      "en": "The LO covers the effects of low cabin humidity on eyes, skin and mucous membranes."
+    },
+    "answer": true
+  },
+  {
+    "id": "hp-ozone-high-altitude",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 02 01 03 Ozone (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 1,
+    "tags": [
+      "çevre"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Yüksek irtifada ozon oranı değişebilir ve uçaklarda ozon giderici bulunabilir.",
+      "en": "Ozone proportion can change at high altitude, and aircraft can be fitted with ozone removers."
+    },
+    "explanation": {
+      "tr": "LO, irtifa arttıkça ozon oranının değişebileceğini ve özel ozon giderici bulunabileceğini belirtir.",
+      "en": "The LO states that ozone proportion can change with altitude and that ozone removers can be fitted."
+    },
+    "answer": true
+  },
+  {
+    "id": "hp-sun-storm-radiation",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 02 01 03 Radiation (05)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 2,
+    "tags": [
+      "çevre"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Güneş fırtınası (sun storm), yüksek irtifada radyasyon miktarını nasıl etkiler?",
+      "en": "How does a sun storm affect radiation levels at high altitude?"
+    },
+    "explanation": {
+      "tr": "LO, güneş fırtınasının yüksek irtifada radyasyonu artırabileceğini ve buna karşı önlemler gerektiğini ele alır.",
+      "en": "The LO covers how sun storms raise radiation at high altitude and the countermeasures."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Radyasyon miktarını artırabilir",
+          "en": "It can increase radiation"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Radyasyonu tamamen ortadan kaldırır",
+          "en": "It eliminates radiation"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Hiçbir etkisi yoktur",
+          "en": "It has no effect"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Yalnızca görünür ışığı artırır",
+          "en": "It only increases visible light"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "hp-rod-cell-function",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 02 02 03 Vision (04)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 1,
+    "tags": [
+      "görme"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Retinadaki çubuk (rod) hücreleri hangi görme için önemlidir?",
+      "en": "Rod cells in the retina are important for which kind of vision?"
+    },
+    "explanation": {
+      "tr": "Çubuklar düşük ışıkta, koniler renkli ve keskin görmede etkilidir.",
+      "en": "Rods work in low light; cones handle colour and fine detail."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Loş ışıkta (gece) görme",
+          "en": "Vision in dim light (night)"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Renkli görme",
+          "en": "Colour vision"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Keskin merkezi görme",
+          "en": "Sharp central vision"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Derinlik algısı",
+          "en": "Depth perception only"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "hp-blind-spot-traffic",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 02 02 03 Vision (12)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 1,
+    "tags": [
+      "görme"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Retinadaki kör nokta, uçuşta diğer trafiği fark etmeyi etkileyebilir.",
+      "en": "The blind spot on the retina can affect detection of other traffic in flight."
+    },
+    "explanation": {
+      "tr": "LO, kör noktanın diğer trafiğin tespitindeki önemini ister.",
+      "en": "The LO asks for the significance of the blind spot in detecting other traffic."
+    },
+    "answer": true
+  },
+  {
+    "id": "hp-night-vision-factors",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 02 02 03 Vision (11)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 2,
+    "tags": [
+      "görme"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Aşağıdakilerden hangisi gece görüşünü olumsuz etkiler?",
+      "en": "Which of these degrades night vision?"
+    },
+    "explanation": {
+      "tr": "LO, hipoksi, sigara ve 5 000 ft üzerindeki irtifanın gece görüşüne etkisini belirtir.",
+      "en": "The LO states the effects of hypoxia, smoking and altitude above 5 000 ft on night vision."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Hipoksi, sigara ve 5 000 ft üzerindeki irtifa",
+          "en": "Hypoxia, smoking and altitude above 5 000 ft"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Gece görüşünü iyileştirir",
+          "en": "It improves night vision"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Hiçbir etkisi yoktur",
+          "en": "It has no effect"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Yalnızca renk algısını etkiler",
+          "en": "It only affects colour perception"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "hp-sensory-threshold",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 02 02 01 (06)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 1,
+    "tags": [
+      "duyu"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "“Duyusal eşik” (sensory threshold) nedir?",
+      "en": "What is a “sensory threshold”?"
+    },
+    "explanation": {
+      "tr": "Duyusal eşik, algılanabilir en düşük uyarı düzeyidir.",
+      "en": "A sensory threshold is the lowest level of stimulus that can be detected."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Bir duyunun algılayabildiği en küçük uyarı şiddeti",
+          "en": "The smallest stimulus intensity a sense can detect"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Bir duyunun algılayabildiği en büyük uyarı",
+          "en": "The largest stimulus a sense can detect"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Uyarının süresi",
+          "en": "The duration of a stimulus"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Uyarıya verilen tepki hızı",
+          "en": "The speed of response"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "hp-habituation-safety",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 02 02 01 (09)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 2,
+    "tags": [
+      "duyu"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Alışkanlık (habituation) uçuş güvenliği açısından ne anlama gelir?",
+      "en": "What does habituation mean for flight safety?"
+    },
+    "explanation": {
+      "tr": "LO, alışkanlığın uçuş güvenliği üzerindeki etkisini ister.",
+      "en": "The LO asks for the implication of habituation for flight safety."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Sürekli bir uyarana alışıp önemli bir değişikliği fark edememe riski",
+          "en": "Getting used to a constant stimulus and missing important changes"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Uyarıya anında daha güçlü tepki verme",
+          "en": "Reacting more strongly to a stimulus at once"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Uykuya dalmanın bir biçimi",
+          "en": "A form of falling asleep"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Göz kamaştırma",
+          "en": "Glare"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "hp-swiss-cheese-model",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 01 04 01 (04)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 1,
+    "tags": [
+      "güvenlik kültürü"
+    ],
+    "classic": true,
+    "type": "mcq",
+    "prompt": {
+      "tr": "James Reason’ın “Peynir Dilimi” (Swiss Cheese) modeli neyi anlatır?",
+      "en": "What does James Reason’s “Swiss Cheese” model describe?"
+    },
+    "explanation": {
+      "tr": "Model, birden fazla savunma katmanındaki açıkların aynı anda hizalanmasını anlatır.",
+      "en": "The model shows how weaknesses in several layers of defence can align and let a hazard through."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Hataların ve savunma boşluklarının denk gelmesiyle kazaların oluşması",
+          "en": "Accidents occur when holes in successive defences line up"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Pilot yorgunluğunun tek nedenle ortaya çıkması",
+          "en": "Pilot fatigue as a single cause"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Uçağın yakıt tüketimi",
+          "en": "Aircraft fuel consumption"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Hava trafik kontrol frekansları",
+          "en": "ATC frequencies"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "hp-tem-components",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 01 03 01 (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 1,
+    "tags": [
+      "güvenlik kültürü"
+    ],
+    "classic": true,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Tehdit ve Hata Yönetimi (TEM) modelinin üç bileşeni hangileridir?",
+      "en": "What are the three components of the Threat and Error Management (TEM) model?"
+    },
+    "explanation": {
+      "tr": "TEM modeli: tehditler, hatalar ve istenmeyen uçak durumları.",
+      "en": "TEM comprises threats, errors and undesired aircraft states."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Tehditler, hatalar ve istenmeyen uçak durumları",
+          "en": "Threats, errors and undesired aircraft states"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Stres, yorgunluk ve dikkat",
+          "en": "Stress, fatigue and attention"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Yakıt, yük ve hız",
+          "en": "Fuel, load and speed"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Radyo, navigasyon ve radar",
+          "en": "Radio, navigation and radar"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "hp-just-vs-nonpunitive",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 01 04 01 (06)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 2,
+    "tags": [
+      "güvenlik kültürü"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "“Adil kültür” (just culture) ile “cezalandırıcı olmayan kültür” birbirinin aynısıdır.",
+      "en": "“Just culture” and “non-punitive culture” are the same thing."
+    },
+    "explanation": {
+      "tr": "LO, bu iki kavramı ayrı ayrı tanımlamayı ister; aynı kabul edilmez.",
+      "en": "The LO asks for the two concepts to be distinguished, so they are not treated as the same."
+    },
+    "answer": false
+  },
+  {
+    "id": "hp-reason-five-components",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 01 04 01 (07)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 2,
+    "tags": [
+      "güvenlik kültürü"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Reason’a göre güvenlik kültürünün bileşenlerinden biri hangisidir?",
+      "en": "Which is one of Reason’s five components of safety culture?"
+    },
+    "explanation": {
+      "tr": "Bilgilendirilmiş, bildirim, öğrenen, adil ve esnek kültür Reason’ın beş bileşenidir.",
+      "en": "Informed, reporting, learning, just and flexible culture are the five components."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Bilgilendirilmiş kültür (informed culture)",
+          "en": "Informed culture"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Cezalandırıcı kültür",
+          "en": "Punitive culture"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Kapalı kültür",
+          "en": "Closed culture"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Sessiz kültür",
+          "en": "Silent culture"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "hp-open-vs-closed-culture",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 01 04 01 (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 1,
+    "tags": [
+      "güvenlik kültürü"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Açık kültür ile kapalı kültür arasındaki temel fark nedir?",
+      "en": "What is the main difference between open and closed cultures?"
+    },
+    "explanation": {
+      "tr": "LO, açık ve kapalı kültürleri ayırt etmeyi ister.",
+      "en": "The LO asks to distinguish open from closed cultures."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Açık kültürde hatalar ve güvenlik sorunları konuşulup bildirilir; kapalı kültürde gizlenir",
+          "en": "In open cultures errors and safety issues are discussed and reported; in closed cultures they are hidden"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Açık kültür yalnızca havacılıkta görülür",
+          "en": "Open culture exists only in aviation"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Kapalı kültür daha güvenlidir",
+          "en": "Closed culture is safer"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "İkisi arasında fark yoktur",
+          "en": "There is no difference"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "hp-hazardous-attitude-leadership",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 03 05 03 (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 1,
+    "tags": [
+      "tutum"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Aşağıdakilerden hangisi tehlikeli tutumlardan (hazardous attitudes) biri değildir?",
+      "en": "Which is NOT one of the hazardous attitudes?"
+    },
+    "explanation": {
+      "tr": "LO’daki tehlikeli tutumlar: anti-otorite, macho, dürtüsellik, dokunulmazlık, rehavet ve pes etme.",
+      "en": "The LO hazardous attitudes: anti-authority, macho, impulsivity, invulnerability, complacency and resignation."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Liderlik (leadership)",
+          "en": "Leadership"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Macho",
+          "en": "Macho"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Anti-otorite",
+          "en": "Anti-authority"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Aşırı güven (invulnerability)",
+          "en": "Invulnerability"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "hp-gas-phases",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 03 06 02 (19), (22)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 2,
+    "tags": [
+      "stres"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Genel uyum sendromunun (GAS) üç evresi hangileridir?",
+      "en": "What are the three phases of the General Adaptation Syndrome (GAS)?"
+    },
+    "explanation": {
+      "tr": "LO, GAS’ın üç evresini (alarm, direnç, tükenme) sayar.",
+      "en": "The LO names the three GAS stages: alarm, resistance and exhaustion."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Alarm, direnç ve tükenme",
+          "en": "Alarm, resistance and exhaustion"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Başlangıç, zirve ve iyileşme",
+          "en": "Onset, peak and recovery"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Uyku, uyanıklık ve yorgunluk",
+          "en": "Sleep, wakefulness and fatigue"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Dikkat, algı ve bellek",
+          "en": "Attention, perception and memory"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "hp-complacency-definition",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 03 07 02 (04)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 2,
+    "tags": [
+      "otomasyon"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Otomasyonda “rehavet” (complacency) nedir?",
+      "en": "What is complacency in automation?"
+    },
+    "explanation": {
+      "tr": "LO, “rehavet” kavramını tanımlamayı ister.",
+      "en": "The LO asks for a definition of complacency."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Tehlikenin farkında olmama ve aşırı kendinden emin rahatlık",
+          "en": "Unawareness of danger and excessive self-satisfaction"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Otomatik sistemin hatalı çalışması",
+          "en": "Malfunction of the automatic system"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Mürettebatın konuşmaması",
+          "en": "Crew not speaking"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Uçağın hızlanması",
+          "en": "Aircraft acceleration"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "hp-automation-ironies",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 03 07 01 (04)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 2,
+    "tags": [
+      "otomasyon"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Otomasyonun “ironilerinden” biri, pilotun manuel uçuş becerisini kaybetmesidir.",
+      "en": "One of the “ironies of automation” is that the pilot loses manual flying skills."
+    },
+    "explanation": {
+      "tr": "LO, otomasyonun ironileri arasında manuel ve bilişsel becerilerin kaybını sayar.",
+      "en": "The LO lists loss of manual and cognitive skills among the ironies of automation."
+    },
+    "answer": true
+  },
+  {
+    "id": "hp-fatigue-types",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 03 06 05 (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 1,
+    "tags": [
+      "yorgunluk"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Yorgunluğun iki türü hangileridir?",
+      "en": "What are the two types of fatigue?"
+    },
+    "explanation": {
+      "tr": "LO, yorgunluğu kısa süreli ve kronik olarak ayırır.",
+      "en": "The LO distinguishes short-term fatigue from chronic fatigue."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Kısa süreli ve kronik yorgunluk",
+          "en": "Short-term and chronic fatigue"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Fiziksel ve zihinsel yorgunluk",
+          "en": "Physical and mental fatigue"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Sabah ve akşam yorgunluğu",
+          "en": "Morning and evening fatigue"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Ağır ve hafif yorgunluk",
+          "en": "Heavy and light fatigue"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "hp-frms-definition",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 03 06 05 (09)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "human-performance",
+    "difficulty": 2,
+    "tags": [
+      "yorgunluk"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Yorgunluk risk yönetim sistemi (FRMS), yorgunlukla ilgili güvenlik risklerini sürekli izleyip yöneten, veriye dayalı bir yöntemdir.",
+      "en": "A Fatigue Risk Management System (FRMS) is a data-driven means of continuously monitoring and managing fatigue-related safety risks."
+    },
+    "explanation": {
+      "tr": "LO, FRMS’i veriye dayalı ve sürekli izleme yapan bir sistem olarak tanımlar.",
+      "en": "The LO defines FRMS as a data-driven, continuously monitoring system."
+    },
+    "answer": true
+  }
+]

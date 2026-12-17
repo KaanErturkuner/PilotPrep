@@ -1,1 +1,1460 @@
-[]
+[
+  {
+    "id": "gn-convergency-calc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 02 02 (03)–(04)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 2,
+    "tags": [
+      "navigasyon"
+    ],
+    "classic": true,
+    "type": "calc",
+    "prompt": {
+      "tr": "Fark boylam 20°, ortalama enlem 60° ise iki konum arasındaki meridyen yakınsaması (convergency = Δλ × sin(ortalama enlem)) kaç derecedir?",
+      "en": "With a difference of longitude of 20° and mean latitude 60°, what is the convergency (Δλ × sin(mean latitude)) in degrees?"
+    },
+    "explanation": {
+      "tr": "20 × sin 60° = 20 × 0,866 ≈ 17,32°.",
+      "en": "20 × sin 60° ≈ 17.32°."
+    },
+    "answer": 17.32,
+    "unit": "°",
+    "tolerance": 0.1
+  },
+  {
+    "id": "gn-conversion-angle-calc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 02 02 (07)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 2,
+    "tags": [
+      "navigasyon"
+    ],
+    "type": "calc",
+    "prompt": {
+      "tr": "Yukarıdaki yakınsama değerinin yarısı dönüşüm açısıdır. Δλ = 10°, ortalama enlem 45° ise dönüşüm açısı kaç derecedir?",
+      "en": "Conversion angle is half the convergency. With Δλ = 10° and mean latitude 45°, what is the conversion angle in degrees?"
+    },
+    "explanation": {
+      "tr": "Yakınsama = 10 × sin 45° ≈ 7,07°; dönüşüm açısı ≈ 3,54°.",
+      "en": "Convergency = 10 × sin 45° ≈ 7.07°; conversion angle ≈ 3.54°."
+    },
+    "answer": 3.54,
+    "unit": "°",
+    "tolerance": 0.05
+  },
+  {
+    "id": "gn-departure-calc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 02 05 (04)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 2,
+    "tags": [
+      "navigasyon"
+    ],
+    "type": "calc",
+    "prompt": {
+      "tr": "Ortalama enlem 60° iken iki meridyen arasındaki boylam farkı 2° ise kuzey–güney ayrımı (departure) kaç NM’dir?",
+      "en": "At latitude 60°, two meridians are 2° of longitude apart. What is the departure in NM?"
+    },
+    "explanation": {
+      "tr": "Departure = Δλ × 60 × cos(enlem) = 2 × 60 × 0,5 = 60 NM.",
+      "en": "Departure = Δλ × 60 × cos(lat) = 2 × 60 × 0.5 = 60 NM."
+    },
+    "answer": 60,
+    "unit": "NM",
+    "tolerance": 0.5
+  },
+  {
+    "id": "gn-arc-to-time-calc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 03 02 (04)–(05)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 2,
+    "tags": [
+      "zaman"
+    ],
+    "classic": true,
+    "type": "calc",
+    "prompt": {
+      "tr": "Boylam farkı 37,5° ise bu, güneş zamanında kaç dakikaya karşılık gelir? (1 saat = 15° yay)",
+      "en": "A difference of longitude of 37.5° corresponds to how many minutes of time? (1 hour = 15° of arc)"
+    },
+    "explanation": {
+      "tr": "37,5 / 15 = 2,5 saat = 150 dakika.",
+      "en": "37.5 / 15 = 2.5 hours = 150 minutes."
+    },
+    "answer": 150,
+    "unit": "dk",
+    "tolerance": 0.5
+  },
+  {
+    "id": "gn-mercator-scale-calc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 03 01 01 LO (04)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 3,
+    "tags": [
+      "harita"
+    ],
+    "type": "calc",
+    "prompt": {
+      "tr": "Direkt Mercator’da ekvatordaki ölçek 1:1 000 000 ise 60° enlemdeki ölçeğin paydası kaçtır? (ölçek = ekvator ölçeği × sec enlem)",
+      "en": "On a direct Mercator with scale 1:1 000 000 at the equator, what is the denominator of the scale at latitude 60°? (scale = equatorial scale × sec latitude)"
+    },
+    "explanation": {
+      "tr": "Sec 60° = 2; ölçek 1:1 000 000 ÷ 2 = 1:500 000.",
+      "en": "sec 60° = 2; 1:1 000 000 ÷ 2 = 1:500 000."
+    },
+    "answer": 500000,
+    "unit": "1:n",
+    "tolerance": 1
+  },
+  {
+    "id": "gn-lat-diff-distance-calc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 02 03 (06)–(07)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 1,
+    "tags": [
+      "navigasyon"
+    ],
+    "type": "calc",
+    "prompt": {
+      "tr": "İki konum arasında enlem farkı 2° 30′ ise bu mesafe kaç NM’dir? (1° enlem = 60 NM)",
+      "en": "If the difference of latitude is 2° 30′, what is the distance in NM? (1° of latitude = 60 NM)"
+    },
+    "explanation": {
+      "tr": "2,5° × 60 = 150 NM.",
+      "en": "2.5° × 60 = 150 NM."
+    },
+    "answer": 150,
+    "unit": "NM",
+    "tolerance": 0.1
+  },
+  {
+    "id": "gn-nm-metres",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 05 01 (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 1,
+    "tags": [
+      "birim"
+    ],
+    "classic": true,
+    "type": "true-false",
+    "prompt": {
+      "tr": "Bir deniz mili (NM) 1 852 metredir.",
+      "en": "One nautical mile is 1 852 metres."
+    },
+    "explanation": {
+      "tr": "1 deniz mili = 1 852 m. (LO metninde “km” yazılmıştır; doğru birim metredir.)",
+      "en": "1 nautical mile = 1 852 m. (The LO text writes “km”; the correct unit is metres.)"
+    },
+    "answer": true
+  },
+  {
+    "id": "gn-ecliptic-tilt",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 01 01 (08)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 2,
+    "tags": [
+      "güneş"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Ekliptik düzlemi ile ekvator düzlemi arasındaki eğim yaklaşık 23,5°’dir.",
+      "en": "The plane of the ecliptic is inclined to the equator by approximately 23.5°."
+    },
+    "explanation": {
+      "tr": "LO, ekliptik eğimini ve mevsimlerin nedenini bu eğime bağlar.",
+      "en": "The LO links the ecliptic inclination with the seasons."
+    },
+    "answer": true
+  },
+  {
+    "id": "gn-perihelion-speed",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 01 01 (04), (20)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 2,
+    "tags": [
+      "güneş"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Dünya’nın yörüngedeki en yüksek hızı Temmuz ayında (günberi değil, güneşten en uzak noktada) görülür.",
+      "en": "Earth’s highest orbital speed occurs in July, at the point furthest from the Sun."
+    },
+    "explanation": {
+      "tr": "LO, en yüksek hızın Güneş’e en yakın noktada (perihelion, Ocak başı) olduğunu belirtir.",
+      "en": "The LO states the highest speed occurs at perihelion, closest to the Sun, in early January."
+    },
+    "answer": false
+  },
+  {
+    "id": "gn-magnetic-dip-pole",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 04 02 (05)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 2,
+    "tags": [
+      "manyetizma"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Manyetik kutuplarda manyetik eğim (dip/inclination) 0°’dir.",
+      "en": "At the magnetic poles the magnetic dip (inclination) is 0°."
+    },
+    "explanation": {
+      "tr": "LO (05): manyetik kutuplarda eğim 90°’dir.",
+      "en": "LO (05): the inclination at the magnetic poles is 90°."
+    },
+    "answer": false
+  },
+  {
+    "id": "gn-equinox-sunrise",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 03 06 (05)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 2,
+    "tags": [
+      "güneş"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "İlkbahar ve sonbahar ekinokslarında gündoğumu ve günbatımı zamanları tüm enlemlerde yaklaşık aynıdır.",
+      "en": "At the spring and autumn equinoxes, sunrise and sunset occur at approximately the same time at all latitudes."
+    },
+    "explanation": {
+      "tr": "LO, ekinokslarda gündoğumu ve günbatımının tüm enlemlerde yaklaşık aynı zamanda olduğunu belirtir.",
+      "en": "The LO states that at equinoxes sunrise and sunset occur at about the same time at all latitudes."
+    },
+    "answer": true
+  },
+  {
+    "id": "gn-utc-gmt",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 03 02 (02)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 1,
+    "tags": [
+      "zaman"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "UTC atomik zamana, GMT ise Dünya’nın dönüşüne dayanır.",
+      "en": "UTC is based on atomic time, GMT on the Earth’s rotation."
+    },
+    "explanation": {
+      "tr": "LO (02): UTC atomik zamana, GMT Dünya’nın dönüşüne dayanır.",
+      "en": "LO (02): UTC is based on atomic time and GMT on the Earth’s rotation."
+    },
+    "answer": true
+  },
+  {
+    "id": "gn-equator-sunrise-exact",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 03 06 (03)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 2,
+    "tags": [
+      "güneş"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Ekvatorda gündoğumu her zaman tam 06:00 LMT’dir.",
+      "en": "At the equator sunrise is always exactly 0600 LMT."
+    },
+    "explanation": {
+      "tr": "LO (09): ekvatorda gündoğumu 0600 LMT’ye yakındır (15 dakika içinde), tam değildir.",
+      "en": "LO (09): at the equator sunrise is close to 0600 LMT, within 15 minutes, not exactly."
+    },
+    "answer": false
+  },
+  {
+    "id": "gn-polar-compass",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 04 02 (07)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 2,
+    "tags": [
+      "manyetizma"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Kutup bölgelerinde yatay manyetik alan bileşeni çok zayıf olduğundan manyetik pusula kullanılamaz.",
+      "en": "In polar areas the horizontal magnetic component is too weak for a magnetic compass to be used."
+    },
+    "explanation": {
+      "tr": "LO, kutup bölgelerinde pusulanın kullanılamayacağını belirtir.",
+      "en": "The LO states that in polar regions the magnetic compass cannot be used."
+    },
+    "answer": true
+  },
+  {
+    "id": "gn-perihelion-definition",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 01 01 (04)–(05)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 1,
+    "tags": [
+      "güneş"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Dünya’nın Güneş’e en yakın olduğu yörünge noktasına ne ad verilir?",
+      "en": "What is the point in Earth’s orbit closest to the Sun called?"
+    },
+    "explanation": {
+      "tr": "Perihelion en yakın, aphelion en uzak noktadır.",
+      "en": "Perihelion is the closest point, aphelion the furthest."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Günberi (perihelion)",
+          "en": "Perihelion"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Günöte (aphelion)",
+          "en": "Aphelion"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Zenit",
+          "en": "Zenith"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Nadir",
+          "en": "Nadir"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "gn-rhumb-line-definition",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 02 01 (09)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 1,
+    "tags": [
+      "navigasyon"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Tüm meridyenleri aynı açıyla kesen çizgiye ne ad verilir?",
+      "en": "What is the line that cuts all meridians at the same angle called?"
+    },
+    "explanation": {
+      "tr": "Rhumb line, tüm meridyenleri sabit açıyla kesen hattır.",
+      "en": "A rhumb line cuts all meridians at a constant angle."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Rhumb line (sabit pusula açılı hat)",
+          "en": "Rhumb line"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Büyük daire",
+          "en": "Great circle"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Küçük daire",
+          "en": "Small circle"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Meridyen yayı",
+          "en": "Meridian arc"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "gn-conversion-angle-definition",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 02 02 (05)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 1,
+    "tags": [
+      "navigasyon"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Büyük daire rotası ile rhumb line rotası arasındaki açıya ne ad verilir?",
+      "en": "What is the angle between the great-circle track and the rhumb-line track called?"
+    },
+    "explanation": {
+      "tr": "Dönüşüm açısı, iki rotanın farkıdır ve yakınsamanın yarısıdır.",
+      "en": "The conversion angle is the difference between the two tracks and half the convergency."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Dönüşüm açısı (conversion angle)",
+          "en": "Conversion angle"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Sapma açısı",
+          "en": "Deviation angle"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Varyasyon",
+          "en": "Variation"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Grivasyon",
+          "en": "Grivation"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "gn-cn-000",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 04 03 LO (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 1,
+    "tags": [
+      "manyetizma"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Doğrudan okunan (standby) pusulada pusula kuzeyi (CN) hangi değerdedir?",
+      "en": "On a direct-reading compass, what is compass north (CN)?"
+    },
+    "explanation": {
+      "tr": "Pusula kuzeyi, pusula rozetinde 000° olarak gösterilir.",
+      "en": "Compass north is shown as 000° on the compass rose."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "000°",
+          "en": "000°"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "090°",
+          "en": "090°"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "180°",
+          "en": "180°"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "270°",
+          "en": "270°"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "gn-deviation-definition",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 04 03 (03)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 1,
+    "tags": [
+      "manyetizma"
+    ],
+    "classic": true,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Pusula sapması (deviation) nedir?",
+      "en": "What is compass deviation?"
+    },
+    "explanation": {
+      "tr": "Deviation, pusula kuzeyi ile manyetik kuzey arasındaki açıdır.",
+      "en": "Deviation is the angle between compass north and magnetic north."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Pusula kuzeyi ile manyetik kuzey arasındaki açı",
+          "en": "The angle between compass north and magnetic north"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Manyetik kuzey ile gerçek kuzey arasındaki açı",
+          "en": "The angle between magnetic north and true north"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Gerçek kuzey ile grid kuzey arasındaki açı",
+          "en": "The angle between true north and grid north"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Eşit sapma çizgisi",
+          "en": "Isogonal line"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "gn-isogonal-definition",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 04 04 (02)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 2,
+    "tags": [
+      "manyetizma"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Eşit varyasyonlu noktaları birleştiren çizgiye ne ad verilir?",
+      "en": "What is the line joining points of equal variation called?"
+    },
+    "explanation": {
+      "tr": "İzogonal, eşit varyasyonlu noktaları birleştirir.",
+      "en": "An isogonal joins points of equal variation."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "İzogonal çizgi (isogonal)",
+          "en": "Isogonal"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "İzograv (isogriv)",
+          "en": "Isogriv"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Rhumb line",
+          "en": "Rhumb line"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Paralel",
+          "en": "Parallel"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "gn-isogriv-definition",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 04 05 LO (05)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 2,
+    "tags": [
+      "harita"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Eşit grivasyonlu noktaları birleştiren çizgiye ne ad verilir?",
+      "en": "What is the line joining points of equal grivation called?"
+    },
+    "explanation": {
+      "tr": "İzograv, eşit grivasyonlu noktaları birleştirir.",
+      "en": "An isogriv joins points with equal grivation."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "İzograv (isogriv)",
+          "en": "Isogriv"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "İzogonal",
+          "en": "Isogonal"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Büyük daire",
+          "en": "Great circle"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Meridyen",
+          "en": "Meridian"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "gn-grivation-definition",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 04 05 LO (04)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 2,
+    "tags": [
+      "harita"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Grid kuzey ile manyetik kuzey arasındaki açıya ne ad verilir?",
+      "en": "What is the angle between grid north and magnetic north called?"
+    },
+    "explanation": {
+      "tr": "Grivasyon, grid kuzey ile manyetik kuzey arasındaki açıdır.",
+      "en": "Grivation is the angle between grid north and magnetic north."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Grivasyon (grivation)",
+          "en": "Grivation"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Yakınsama (convergency)",
+          "en": "Convergency"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Varyasyon",
+          "en": "Variation"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Deviation",
+          "en": "Deviation"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "gn-mercator-convergency",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 03 01 01 (02)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 2,
+    "tags": [
+      "harita"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Direkt Mercator haritasında yakınsama (convergency) değeri nedir?",
+      "en": "What is the convergency on a direct Mercator chart?"
+    },
+    "explanation": {
+      "tr": "Direkt Mercator’da meridyenler paraleldir; yakınsama 0°’dir.",
+      "en": "On a direct Mercator the meridians are parallel, so convergency is 0°."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "0°",
+          "en": "0°"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "45°",
+          "en": "45°"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Enleme eşit",
+          "en": "Equal to latitude"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Boylama bağlı değişken",
+          "en": "Varies with longitude only"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "gn-compass-swing-trigger",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 02 01 03 LO (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 1,
+    "tags": [
+      "manyetizma"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Aşağıdakilerden hangisi pusula swing (kalibrasyon) gerektirebilir?",
+      "en": "Which of these may require a compass swing?"
+    },
+    "explanation": {
+      "tr": "LO’ya göre yıldırım çarpması, pusula sapmasını etkileyebileceğinden swing gerektirebilir.",
+      "en": "Per the LO, lightning strikes can change deviation and require a compass swing."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Uçağın yıldırım çarpması",
+          "en": "Aircraft hit by lightning"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Rutin yakıt ikmali",
+          "en": "Routine refuelling"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Kabin ışıklarının değiştirilmesi",
+          "en": "Changing cabin lights"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Kapının kapatılması",
+          "en": "Closing a door"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "gn-dateline-crossing",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 03 05 (03)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 2,
+    "tags": [
+      "zaman"
+    ],
+    "classic": true,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Greenwich karşı meridyenini (180°) geçerken tarihte ne olur?",
+      "en": "What happens to the date when crossing the 180° anti-meridian of Greenwich?"
+    },
+    "explanation": {
+      "tr": "LO, Greenwich karşı meridyeninde yön ve tarih değişimini ele alır.",
+      "en": "The LO covers the change of date when crossing the Greenwich anti-meridian, depending on direction."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Yön ve tarih değişimine bağlı olarak bir gün kazanılır veya kaybedilir",
+          "en": "A day is gained or lost depending on the direction of travel"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Tarih hiç değişmez",
+          "en": "The date never changes"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Yalnızca saat değişir",
+          "en": "Only the time changes"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "İki gün birden kaybedilir",
+          "en": "Two days are always lost"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "gn-civil-twilight-6",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 03 06 (13)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 2,
+    "tags": [
+      "güneş"
+    ],
+    "classic": true,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Sivil alacakaranlık, güneş merkezinin ufkun altında kaç dereceye inmesiyle tanımlanır?",
+      "en": "Civil twilight is defined by the centre of the Sun being how many degrees below the horizon?"
+    },
+    "explanation": {
+      "tr": "LO (13): akşam sivil alacakaranlığı, güneş merkezinin ufkun 6° altına inmesine kadar sürer.",
+      "en": "LO (13): evening civil twilight lasts until the Sun’s centre is 6° below the horizon."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "6°",
+          "en": "6°"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "3°",
+          "en": "3°"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "12°",
+          "en": "12°"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "18°",
+          "en": "18°"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "gn-equator-sunrise",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 03 06 (09)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 2,
+    "tags": [
+      "güneş"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Ekvatorda gündoğumu yaklaşık hangi yerel ortalama saatte (LMT) olur?",
+      "en": "Around what local mean time (LMT) does sunrise occur at the equator?"
+    },
+    "explanation": {
+      "tr": "LO (09): ekvatorda gündoğumu 0600 LMT’ye yakındır (15 dakika içinde).",
+      "en": "LO (09): at the equator sunrise is close to 0600 LMT, within 15 minutes."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "06:00",
+          "en": "06:00"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "08:00",
+          "en": "08:00"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "12:00",
+          "en": "12:00"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "18:00",
+          "en": "18:00"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "gn-geocentric-max-diff",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 02 03 LO (03)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 3,
+    "tags": [
+      "harita"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Coğrafi enlem ile merkezî (geocentric) enlem arasındaki fark en çok hangi enlemde görülür?",
+      "en": "At which latitude is the difference between geographic and geocentric latitude greatest?"
+    },
+    "explanation": {
+      "tr": "LO, bu farkın maksimum olduğu enlemi 45° olarak verir.",
+      "en": "The LO gives 45° as the latitude of maximum difference."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "45°",
+          "en": "45°"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "0°",
+          "en": "0°"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "90°",
+          "en": "90°"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "30°",
+          "en": "30°"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "gn-flattening-value",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 02 01 (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 2,
+    "tags": [
+      "harita"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Dünya’nın basıklık (flattening) değeri LO’da hangi oranla verilir?",
+      "en": "What value is given in the LO for the flattening of the Earth?"
+    },
+    "explanation": {
+      "tr": "LO, Dünya’nın basıklığını 1/298 olarak verir.",
+      "en": "The LO gives the flattening of the Earth as 1/298."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "1/298",
+          "en": "1/298"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "1/100",
+          "en": "1/100"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "1/1000",
+          "en": "1/1000"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "1/50",
+          "en": "1/50"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "gn-max-longitude",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 02 04 (05)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "general-navigation",
+    "difficulty": 1,
+    "tags": [
+      "navigasyon"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Boylamın alabileceği en büyük değer nedir?",
+      "en": "What is the maximum possible longitude?"
+    },
+    "explanation": {
+      "tr": "Greenwich karşı meridyeni boylamın maksimum değeri olan 180° doğu–batıdır.",
+      "en": "The Greenwich anti-meridian is the maximum longitude, 180° east–west."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "180°",
+          "en": "180°"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "90°",
+          "en": "90°"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "360°",
+          "en": "360°"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "120°",
+          "en": "120°"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  }
+]

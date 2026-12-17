@@ -18,5 +18,75 @@
     },
     "interviewPriority": "medium",
     "targetCount": 30
+  },
+  {
+    "id": "human-performance",
+    "easaCode": "040",
+    "name": {
+      "tr": "İnsan performansı ve sınırlamaları",
+      "en": "Human Performance and Limitations"
+    },
+    "interviewPriority": "high",
+    "targetCount": 30
+  },
+  {
+    "id": "air-law",
+    "easaCode": "010",
+    "name": {
+      "tr": "Hava hukuku",
+      "en": "Air Law"
+    },
+    "interviewPriority": "medium",
+    "targetCount": 30
+  },
+  {
+    "id": "agk",
+    "easaCode": "021-022",
+    "name": {
+      "tr": "Uçak genel bilgisi",
+      "en": "Aircraft General Knowledge"
+    },
+    "interviewPriority": "medium",
+    "targetCount": 30
+  },
+  {
+    "id": "performance-planning",
+    "easaCode": "031-034",
+    "name": {
+      "tr": "Uçuş performansı ve planlama",
+      "en": "Flight Performance and Planning"
+    },
+    "interviewPriority": "medium",
+    "targetCount": 30
+  },
+  {
+    "id": "general-navigation",
+    "easaCode": "061",
+    "name": {
+      "tr": "Genel navigasyon",
+      "en": "General Navigation"
+    },
+    "interviewPriority": "medium",
+    "targetCount": 30
+  },
+  {
+    "id": "radio-navigation",
+    "easaCode": "062",
+    "name": {
+      "tr": "Radyo navigasyon",
+      "en": "Radio Navigation"
+    },
+    "interviewPriority": "medium",
+    "targetCount": 30
+  },
+  {
+    "id": "operational-procedures",
+    "easaCode": "070",
+    "name": {
+      "tr": "Operasyonel prosedürler",
+      "en": "Operational Procedures"
+    },
+    "interviewPriority": "medium",
+    "targetCount": 30
   }
 ]
