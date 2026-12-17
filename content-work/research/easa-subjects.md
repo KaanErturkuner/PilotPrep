@@ -22,11 +22,11 @@ Sayfa numaraları PDF'teki "Page X of 979" değerleridir.
 | 081 | PRINCIPLES OF FLIGHT — AEROPLANES | Sayfa 860–935 |
 | 082 | PRINCIPLES OF FLIGHT — HELICOPTERS | Sayfa 960–975 |
 
-## Henüz doğrulanmayanlar
+## Kapsam dışı / üst kategori (kullanıcı teyidi)
 
-- **020, 030, 060, 080:** Üst başlık olarak çıkıyorlar (örn. "080 00 00 00 PRINCIPLES OF FLIGHT"), ancak bu incelemede ayrı kapak sayfası görülmedi. Bunlar üst kategori mi, ayrı konu mu, kesin değil.
-- **023, 024, 063, 064:** Gözlemlenmedi. Belgede yoksa kodlar sadece bu PDF'e göre eksik olabilir.
-- **090 (COMMUNICATIONS):** Bu üç parçada yok. Diğer PDF'lerde aranacak.
+- **020, 030, 060, 080:** ATPL'de ayrı konu değil; üst kategori başlıklarıdır. Alt konular (021/022, 031/032/033, 061/062, 081/082) ayrı konulardır.
+- **023, 024, 063, 064:** ATPL konu listesinde yok.
+- **090:** Bu belgede (üç parça) yok. Kullanıcı ATPL'de olmadığını belirtti; diğer PDF'lerle ayrıca doğrulanmadı. Not: kesin ifade için kaynak sayfası gerekir.
 
 ## Notlar
 
