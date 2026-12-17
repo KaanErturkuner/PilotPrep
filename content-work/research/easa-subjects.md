@@ -20,13 +20,15 @@ Sayfa numaraları PDF'teki "Page X of 979" değerleridir.
 | 062 | NAVIGATION — RADIO NAVIGATION | Sayfa 665–748 |
 | 070 | OPERATIONAL PROCEDURES | Sayfa 760–835 |
 | 081 | PRINCIPLES OF FLIGHT — AEROPLANES | Sayfa 860–935 |
-| 082 | PRINCIPLES OF FLIGHT — HELICOPTERS | Sayfa 960–975 |
+| 082 | PRINCIPLES OF FLIGHT — HELICOPTERS | Sayfa 960–979 |
 
-## Kapsam dışı / üst kategori (kullanıcı teyidi)
+## Kullanıcı teyidi (kaynak sayfası henüz okunmadı)
 
-- **020, 030, 060, 080:** ATPL'de ayrı konu değil; üst kategori başlıklarıdır. Alt konular (021/022, 031/032/033, 061/062, 081/082) ayrı konulardır.
-- **023, 024, 063, 064:** ATPL konu listesinde yok.
-- **090:** Bu belgede (üç parça) yok. Kullanıcı ATPL'de olmadığını belirtti; diğer PDF'lerle ayrıca doğrulanmadı. Not: kesin ifade için kaynak sayfası gerekir.
+- **080:** Üst başlık olarak "080 00 00 00 PRINCIPLES OF FLIGHT" (sayfa 860); altında 081 (aeroplanes) ve 082 (helicopters) var. Kullanıcı listede 080'i konu olarak veriyor.
+- **090:** Kod olarak yok.
+- **091, 092:** Kullanıcı ATPL listesinde bunları veriyor (iletişim konusu olduğu anlaşılıyor). Bu iki kod bu üç PDF'te yok (belge 082'de bitiyor, sayfa 979). Diğer dört PDF'te aranmalı.
+- **020, 030, 060:** Üst başlıklar (alt konuları 021/022, 031/032/033, 061/062). Kullanıcı listesinde yok; üst kategori olarak not edildi.
+- **023, 024, 063, 064:** Kullanıcı ATPL listesinde yok.
 
 ## Notlar
 
