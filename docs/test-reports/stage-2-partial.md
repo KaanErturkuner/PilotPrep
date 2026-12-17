@@ -18,3 +18,9 @@ Tarih: 2026-12-17 · Dal: `claude/gracious-ride-ct6xvp`
 | A2-08 Flight Deck ısı haritası                    | RFW verisi yok; kutucuk "veri yok" durumunda                      |
 | A2-09 – A2-12 terim, 50 soru, doğrulama, örneklem | Kaynak ve kontrolcü gerektiriyor; uydurma içerik yazılmadı        |
 | A2-13 E2E (oturum akışları)                       | RFW ekranı yok                                                    |
+
+## Ek motor parçaları (Aşama 4 ve 7 için, içerik gerektirmez)
+
+- `src/lib/checkrideScoring.ts`: önerilen puan = 1 + round(4 × işaretli/toplam), 1–5 aralığında (AK-24 önerisi).
+- `src/lib/readiness.ts`: hazırlık skoru = 0.40 Teknik + 0.35 Mülakat + 0.15 CRM + 0.10 Düzen; eksik bileşenlerde ağırlıklar normalize edilir; Teknik için en az 20 cevap (AK-35 önerisi, `09` §3).
+- Testler: 63 / 63 birim testi geçti.

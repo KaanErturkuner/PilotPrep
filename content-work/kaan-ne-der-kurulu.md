@@ -47,3 +47,4 @@ Aşağıdaki tahminler kodda uygulandı; Kaan değiştirmek isterse ilgili yer t
 - AK-37 süre: görünür sayfa + son etkileşim < 2 dk (`src/lib/scoring.ts`).
 - AK-38 yedek 14 günden eskiyse pano hatırlatması (`src/features/deck/FlightDeckPage.tsx`).
 - AK-43 Flight Deck iskeleti Aşama 1'de.
+- AK-24 (Checkride puanı) ve AK-35 (hazırlık skoru formülü) önerileri `src/lib/checkrideScoring.ts` ve `src/lib/readiness.ts` içinde uygulandı; Kaan değiştirirse tek dosya değişir.
