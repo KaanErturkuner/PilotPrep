@@ -25,7 +25,7 @@ Doğrulama: `npx tsx scripts/validate-content.ts` geçti; `npm run lint`, `npm r
 
 - **DK incelemesi yapay zekâ öz-kontrolüdür.** `reviewedBy` = "DK (AI öz-kontrol)". Bağımsız insan incelemesi değildir. Kaan örneklem incelemesi (A2-12) hâlâ bekliyor.
 - **Locator'lar yaklaşıktır.** `sourceRefs.locator` değerleri LO kodu ve konu bölümü düzeyindedir; sayfa numarası değil. Alt bölüm kodları ayrıca doğrulanmalıdır.
-- **Kapsam tam değil.** 050 LO 00–02 (atmosfer, radyasyon vb.) okunmadı; 021/022, 010, 031–034, 070 ve 062 radar kısımları özetle okundu. Soruların bir kısmı standart havacılık bilgisine dayanır ve LO'da açık ifade bulunmayabilir; bu sorular `classic` olarak işaretlendi değil, yalnızca kaynak düzeyinde işaretlenmeli.
+- **Kapsam tam değil.** 050 LO 00–02 (atmosfer, radyasyon vb.) okunmadı; 021/022, 010, 031–034, 070 ve 062 radar kısımları özetle okundu. Bazı sorular standart havacılık bilgisine dayanır (ör. formül tabanlı hesaplar, genel tanımlar); bu sorular için LO'da birebir ifade bulunmayabilir. Kaynak ifadesi bulunmayan sorular Kaan örneklem incelemesinde öncelikli kontrol edilmelidir.
 - **Dil ve kaynak uyarıları.** Kaynak metindeki bazı yazım hataları (ör. "1 852 km") açıklamada düzeltilerek belirtildi.
 - **Ticari soru bankası / Airbus-FCOM materyali kullanılmadı.** Drive'daki A320/FCOM parçaları içerik kaynağı değildir.
 - **Yasal otorite ve kişisel hikâye yoktur.** Havayolu adı kullanılmadı.
