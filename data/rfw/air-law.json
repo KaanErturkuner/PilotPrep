@@ -1,1 +1,1386 @@
-[]
+[
+  {
+    "id": "al-chicago",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (01) ICAO"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 1,
+    "tags": [
+      "icao"
+    ],
+    "classic": true,
+    "type": "true-false",
+    "prompt": {
+      "tr": "1944 tarihli Chicago Sözleşmesi, sivil havacılığın temel uluslararası düzenleyici belgesidir.",
+      "en": "The 1944 Chicago Convention is the basic international regulatory instrument of civil aviation."
+    },
+    "explanation": {
+      "tr": "LO (01): ICAO ve Chicago Sözleşmesi, sivil havacılığın temel hukuki çerçevesidir.",
+      "en": "LO (01): ICAO and the Chicago Convention form the basic legal framework of civil aviation."
+    },
+    "answer": true
+  },
+  {
+    "id": "al-technical-freedoms",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (01) freedoms of the air"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 2,
+    "tags": [
+      "özgürlük"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Havanın iki teknik özgürlüğünden biri hangisidir?",
+      "en": "Which is one of the two technical freedoms of the air?"
+    },
+    "explanation": {
+      "tr": "LO (01): iki teknik özgürlük, geçiş uçuşu (overflight) ve teknik iniş hakkıdır.",
+      "en": "LO (01): the two technical freedoms are overflight and technical landing."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Teknik iniş yapmak (technical landing) için inme hakkı",
+          "en": "The right to land for non-traffic purposes (technical landing)"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Yolcu alıp indirme hakkı",
+          "en": "The right to carry passengers between two states"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Kargo yalnızca ülkeye taşıma hakkı",
+          "en": "Right to carry cargo only into the home state"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Bir ülkede kendi uçuşunu yapma hakkı",
+          "en": "The right to operate domestic flights only"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "al-montreal-convention",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (04)–(06) liability"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 2,
+    "tags": [
+      "sorumluluk"
+    ],
+    "classic": true,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Yolcu ölüm/yaralanması ve bagaj zararı için sorumluluk sınırlarını düzenleyen sözleşme hangisidir?",
+      "en": "Which convention governs liability limits for passenger death/injury and baggage damage?"
+    },
+    "explanation": {
+      "tr": "LO (04)–(06): Montreal Sözleşmesi (1999) yolcu ve eşya sorumluluk sınırlarını düzenler.",
+      "en": "LO (04)–(06): the Montreal Convention (1999) governs passenger and cargo liability limits."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Montreal Sözleşmesi (1999)",
+          "en": "Montreal Convention (1999)"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Tokyo Sözleşmesi (1963)",
+          "en": "Tokyo Convention (1963)"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Chicago Sözleşmesi (1944)",
+          "en": "Chicago Convention (1944)"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Roma Sözleşmesi (1952)",
+          "en": "Rome Convention (1952)"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "al-pic-final-authority",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (06) PIC responsibility"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 1,
+    "tags": [
+      "sorumluluk"
+    ],
+    "classic": true,
+    "type": "true-false",
+    "prompt": {
+      "tr": "Uçuş komutanı (PIC), uçuş güvenliği konusunda son karar yetkisine sahiptir.",
+      "en": "The pilot in command (PIC) has final authority regarding flight safety."
+    },
+    "explanation": {
+      "tr": "LO (06): PIC, uçuş güvenliği konusunda son yetkiye sahiptir.",
+      "en": "LO (06): the PIC has final authority over flight safety."
+    },
+    "answer": true
+  },
+  {
+    "id": "al-coa-issuer",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (01) CofA"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 1,
+    "tags": [
+      "uçuşa elverişlilik"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Uçuşa elverişlilik belgesi (CofA) kim tarafından verilir?",
+      "en": "Who issues the Certificate of Airworthiness (CofA)?"
+    },
+    "explanation": {
+      "tr": "LO (01): CofA, uçağın tescil devleti tarafından verilir.",
+      "en": "LO (01): the CofA is issued by the State of registry."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Uçağın tescil devleti",
+          "en": "The State of registry"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Havayolu şirketinin pilotu",
+          "en": "The airline’s pilot"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Üretici firmanın satış ofisi",
+          "en": "The manufacturer’s sales office"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Hava trafik kontrolü",
+          "en": "Air traffic control"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "al-coa-required",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (02) CofA"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 1,
+    "tags": [
+      "uçuşa elverişlilik"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Bir uçağın uçuş yapabilmesi için geçerli bir uçuşa elverişlilik belgesi (CofA) bulundurması gerekir.",
+      "en": "An aircraft must hold a valid Certificate of Airworthiness to fly."
+    },
+    "explanation": {
+      "tr": "LO (02): CofA bulundurma zorunluluğu vardır.",
+      "en": "LO (02): holding a valid CofA is required."
+    },
+    "answer": true
+  },
+  {
+    "id": "al-nationality-registration",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (02) marks"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 2,
+    "tags": [
+      "uçuşa elverişlilik"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Bir uçakta uyruk işareti ve tescil işareti birlikte kullanılır.",
+      "en": "An aircraft displays nationality and registration marks together."
+    },
+    "explanation": {
+      "tr": "LO (02): uyruk ve tescil işaretlerinin birleşimi açıklanır.",
+      "en": "LO (02): the combination of nationality and registration marks is explained."
+    },
+    "answer": true
+  },
+  {
+    "id": "al-icao-annex8",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (01) Annex 8"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 2,
+    "tags": [
+      "uçuşa elverişlilik"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "ICAO Annex 8 neyi düzenler?",
+      "en": "What does ICAO Annex 8 regulate?"
+    },
+    "explanation": {
+      "tr": "LO (01)–(02): ICAO Annex 8, uçuşa elverişlilik standartlarını tanımlar.",
+      "en": "LO (01)–(02): ICAO Annex 8 defines airworthiness standards."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Uçuşa elverişlilik standartlarını",
+          "en": "Airworthiness standards"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Hava trafik kontrol frekanslarını",
+          "en": "ATC frequency allocation"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Pilot tıbbi standartlarını",
+          "en": "Pilot medical standards only"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Havalimanı ücretlerini",
+          "en": "Airport charges"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "al-competent-authority",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (08) competent authority"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 2,
+    "tags": [
+      "düzenleme"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "“Yetkili makam (competent authority)” ne anlama gelir?",
+      "en": "What does “competent authority” mean?"
+    },
+    "explanation": {
+      "tr": "LO (08): yetkili makam, devletin atadığı düzenleyici otoritedir.",
+      "en": "LO (08): the competent authority is the state-designated regulatory authority."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Devletin havacılık düzenlemelerinden sorumlu atanmış otoritesi",
+          "en": "The authority designated by a state for aviation regulation"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Havayolu şirketinin genel müdürü",
+          "en": "The airline’s general manager"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Uçuş ekibinin lideri",
+          "en": "The flight crew leader"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Havalimanı işletmecisi",
+          "en": "The airport operator"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "al-easa-role",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (02) EASA"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 1,
+    "tags": [
+      "düzenleme"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "EASA’nın Avrupa sivil havacılıktaki temel rolü nedir?",
+      "en": "What is EASA’s main role in European civil aviation?"
+    },
+    "explanation": {
+      "tr": "LO (02): EASA, Avrupa sivil havacılığında ortak güvenlik kuralları hazırlar.",
+      "en": "LO (02): EASA develops common safety rules for European civil aviation."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Güvenlik ve uçuşa elverişlilik için ortak Avrupa kuralları hazırlamak ve denetlemek",
+          "en": "Developing and overseeing common European safety and airworthiness rules"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Hava yolu biletlerini satmak",
+          "en": "Selling airline tickets"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Havalimanlarının inşaatını yapmak",
+          "en": "Building airports"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Pilot maaşlarını belirlemek",
+          "en": "Setting pilot salaries"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "al-naa-role",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (03) NAA"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 2,
+    "tags": [
+      "düzenleme"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Ulusal havacılık otoriteleri (NAA), EASA kurallarının ulusal düzeyde uygulanmasından sorumludur.",
+      "en": "National aviation authorities (NAAs) are responsible for applying EASA rules at national level."
+    },
+    "explanation": {
+      "tr": "LO (03): NAA’ların rolü EASA kurallarının ulusal uygulamasıdır.",
+      "en": "LO (03): the role of NAAs includes national implementation of EASA rules."
+    },
+    "answer": true
+  },
+  {
+    "id": "al-cpl-privilege",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (02) CPL"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 2,
+    "tags": [
+      "lisans"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Ticari pilot lisansı (CPL), pilota ücret karşılığı uçuş yapma ayrıcalığı tanır.",
+      "en": "A commercial pilot licence (CPL) allows the holder to fly for remuneration."
+    },
+    "explanation": {
+      "tr": "LO (02): CPL ayrıcalıkları ücretli uçuşu kapsar.",
+      "en": "LO (02): CPL privileges include flying for remuneration."
+    },
+    "answer": true
+  },
+  {
+    "id": "al-atpl-privilege",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (02) ATPL"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 2,
+    "tags": [
+      "lisans"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "ATPL (Havayolu Pilotu Lisansı) hangi ayrıcalığı sağlar?",
+      "en": "What privilege does an ATPL give?"
+    },
+    "explanation": {
+      "tr": "LO (02): ATPL, havayolu operasyonlarında tam yetkili pilot ayrıcalığı sağlar.",
+      "en": "LO (02): the ATPL grants full airline pilot privileges."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Çok pilotlu havayolu operasyonlarında pilot-komutan olarak görev yapma",
+          "en": "Acting as pilot-in-command in multi-pilot airline operations"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Yalnızca simülatörde uçuş yapma",
+          "en": "Flying simulators only"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Askeri uçuşlarda görev yapma",
+          "en": "Military operations only"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Yalnızca yer kontrolünde çalışma",
+          "en": "Working in ground control only"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "al-type-rating",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (02) type rating"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 2,
+    "tags": [
+      "lisans"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Tip yetkisi (type rating), belirli bir uçak tipinde uçuş yapmak için gereklidir.",
+      "en": "A type rating is required to fly a particular aircraft type."
+    },
+    "explanation": {
+      "tr": "LO (02): tip yetkisinin gerekliliği ve geçerliliği açıklanır.",
+      "en": "LO (02): the requirement and validity of type ratings are explained."
+    },
+    "answer": true
+  },
+  {
+    "id": "al-ifr-rating",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (03) instrument rating"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 2,
+    "tags": [
+      "lisans"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Aletli uçuş yetkisi (IR) olmadan pilot IFR uçuş yapamaz.",
+      "en": "A pilot cannot fly IFR without an instrument rating (IR)."
+    },
+    "explanation": {
+      "tr": "LO (03): aletli uçuş yetkisi için gereklilikler vardır.",
+      "en": "LO (03): requirements for instrument ratings are stated."
+    },
+    "answer": true
+  },
+  {
+    "id": "al-medical",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (02) medical"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 1,
+    "tags": [
+      "tıp"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Tıbbi sertifika (medical certificate) ne gösterir?",
+      "en": "What does a medical certificate show?"
+    },
+    "explanation": {
+      "tr": "LO (02): tıbbi sertifika, uçuş ekibinin tıbben uygunluğunu gösterir.",
+      "en": "LO (02): a medical certificate shows the crew member is medically fit."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Uçuş ekibi üyesinin uçuş görevine tıbben uygun olduğunu",
+          "en": "That a flight crew member is medically fit for flight duties"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Pilotun ücret seviyesini",
+          "en": "The pilot’s pay grade"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Uçağın yakıt kapasitesini",
+          "en": "The aircraft fuel capacity"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Hava sahası izin süresini",
+          "en": "Airspace permit duration"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "al-sera",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (02) SERA"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 2,
+    "tags": [
+      "düzenleme"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "SERA (Standardised European Rules of the Air), Avrupa’da hava kurallarını standartlaştıran kurallar setidir.",
+      "en": "SERA (Standardised European Rules of the Air) is a set of standardised rules for air traffic in Europe."
+    },
+    "explanation": {
+      "tr": "LO (02): SERA’nın ana içeriği ve amacı açıklanır.",
+      "en": "LO (02): the main content and purpose of SERA are explained."
+    },
+    "answer": true
+  },
+  {
+    "id": "al-territorial",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (01) territorial application"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 2,
+    "tags": [
+      "kurallar"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Bir uçak uçtuğu devletin hava kurallarına uymak zorundadır.",
+      "en": "An aircraft must comply with the air rules of the state it is flying over."
+    },
+    "explanation": {
+      "tr": "LO (01): kuralların ülke sınırları içindeki toprak üstü uygulanması.",
+      "en": "LO (01): the rules apply territorially to the airspace of the state."
+    },
+    "answer": true
+  },
+  {
+    "id": "al-documents-onboard",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (09) documents"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 1,
+    "tags": [
+      "kurallar"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Uçuş ekibi her uçuşta gerekli belgeleri uçakta bulundurmak ve sunmak zorundadır.",
+      "en": "The flight crew must carry and present the required documents on every flight."
+    },
+    "explanation": {
+      "tr": "LO (09): belgelerin taşınması ve sunulması yükümlülüğü.",
+      "en": "LO (09): the obligation to carry and present documents."
+    },
+    "answer": true
+  },
+  {
+    "id": "al-cruising-levels",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (05)–(06) cruising levels"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 2,
+    "tags": [
+      "seyir"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Uçuş seviyeleri, belirli kurallara göre (yarım daire kuralı gibi) seçilir.",
+      "en": "Cruising levels are selected according to rules such as the semicircular rule."
+    },
+    "explanation": {
+      "tr": "LO (05)–(06): seyir seviyelerinin belirlenmesi ve hangi durumlarda ifade edileceği tanımlanır.",
+      "en": "LO (05)–(06): the expression and selection of cruising levels are defined."
+    },
+    "answer": true
+  },
+  {
+    "id": "al-flight-plan-close",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (15) flight plan"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 1,
+    "tags": [
+      "uçuş planı"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Bir uçuş planı ne zaman kapatılır?",
+      "en": "When is a flight plan closed?"
+    },
+    "explanation": {
+      "tr": "LO (15): uçuş planı kapatma prosedürü, varıştan sonra ATS birimine bildirimle yapılır.",
+      "en": "LO (15): closing a flight plan is done by notifying the ATS unit after arrival."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Varıştan sonra ilgili hava trafik servisine bildirilerek",
+          "en": "After arrival, by notifying the relevant ATS unit"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Kalkıştan hemen önce",
+          "en": "Immediately before take-off"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Yolcular indikten önce yalnızca",
+          "en": "Before passengers disembark"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Yakıt ikmalinden sonra",
+          "en": "After refuelling"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "al-time-check",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (12) time check"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 2,
+    "tags": [
+      "uçuş planı"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Kalkıştan önce neden zaman kontrolü (time check) alınır?",
+      "en": "Why is a time check obtained before departure?"
+    },
+    "explanation": {
+      "tr": "LO (12): kalkıştan önce zaman kontrolü, ATC ile zaman senkronizasyonu için alınır.",
+      "en": "LO (12): a time check before departure synchronises timing with ATC."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Uçuş ve ATC zamanlamasını senkronize etmek için",
+          "en": "To synchronise flight and ATC timing"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Yakıt tüketimini ölçmek için",
+          "en": "To measure fuel burn"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Radyo frekansını değiştirmek için",
+          "en": "To change radio frequency"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Yolcu kayıtlarını doğrulamak için",
+          "en": "To verify passenger records"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "al-atc-clearance",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (16) ATC clearance"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 2,
+    "tags": [
+      "ATC"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Belirli uçuşlar için hava trafik kontrolünden (ATC) izin (clearance) alınması gerekir.",
+      "en": "Certain flights require an ATC clearance."
+    },
+    "explanation": {
+      "tr": "LO (16): hangi uçuşlar için ATC izni gerektiği belirtilir.",
+      "en": "LO (16): the flights requiring an ATC clearance are specified."
+    },
+    "answer": true
+  },
+  {
+    "id": "al-green-light",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (08) light signals"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 2,
+    "tags": [
+      "ATC"
+    ],
+    "classic": true,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Kuleden pilota sabit yeşil ışık gösterilirse ne anlama gelir?",
+      "en": "What does a steady green light from the tower to an aircraft mean?"
+    },
+    "explanation": {
+      "tr": "LO (08): ATC ışık sinyalleri; sabit yeşil ışık iniş iznidir.",
+      "en": "LO (08): ATC light signals; a steady green light means cleared to land."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "İniş için izin verilmiştir",
+          "en": "Cleared to land"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Taksi yapmayı durdurun",
+          "en": "Stop taxiing"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Radyo frekansını değiştirin",
+          "en": "Change radio frequency"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Acil durum",
+          "en": "Emergency"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "al-lost-comms",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (18) lost comms"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 3,
+    "tags": [
+      "ATC"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Radyo iletişimi kesildiğinde pilot, uçuş planına ve son alınan talimatlara uyarak devam eder.",
+      "en": "When radio communication is lost, the pilot continues in accordance with the flight plan and the last ATC instructions received."
+    },
+    "explanation": {
+      "tr": "LO (18): iletişim kaybı prosedürleri uçuş planı ve son talimatlarla yürütülür.",
+      "en": "LO (18): lost-communication procedures follow the flight plan and last instructions."
+    },
+    "answer": true
+  },
+  {
+    "id": "al-liability-passenger",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (04) liability"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 2,
+    "tags": [
+      "sorumluluk"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Havayolu, yolcu ölüm veya yaralanmasından uluslararası sözleşmelerde belirtilen sınırlar dahilinde sorumludur.",
+      "en": "The airline is liable for passenger death or injury within limits set by international conventions."
+    },
+    "explanation": {
+      "tr": "LO (04): yolcu sorumluluğu sözleşmelerle belirlenir.",
+      "en": "LO (04): passenger liability is set by conventions."
+    },
+    "answer": true
+  },
+  {
+    "id": "al-bilateral",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (01) bilateral"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 2,
+    "tags": [
+      "düzenleme"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "İkili hava anlaşmaları (bilateral agreements) neden vardır?",
+      "en": "Why do bilateral air agreements exist?"
+    },
+    "explanation": {
+      "tr": "LO (01): ikili anlaşmalar, devletler arası hava hakları ve uçuşları düzenler.",
+      "en": "LO (01): bilateral agreements regulate air rights and flights between states."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Devletler arasında ticari hava hakları ve uçuşlar için düzenleme yapmak",
+          "en": "To regulate commercial air rights and flights between states"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Uçak üreticilerinin fiyatlarını belirlemek",
+          "en": "To set aircraft manufacturer prices"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Pilot eğitim müfredatını hazırlamak",
+          "en": "To prepare pilot training curricula"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Havalimanı personeli maaşlarını sabitlemek",
+          "en": "To fix airport staff salaries"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "al-icao-hq",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (03) ICAO organisation"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 1,
+    "tags": [
+      "icao"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "ICAO’nun genel merkezi hangi şehirdedir?",
+      "en": "Where is the ICAO headquarters located?"
+    },
+    "explanation": {
+      "tr": "ICAO, Montreal’de (Kanada) merkezlidir.",
+      "en": "ICAO is headquartered in Montreal, Canada."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Montreal",
+          "en": "Montreal"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Cenevre",
+          "en": "Geneva"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Brüksel",
+          "en": "Brussels"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Londra",
+          "en": "London"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "al-iata",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (01) IATA"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 2,
+    "tags": [
+      "icao"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "IATA nedir?",
+      "en": "What is IATA?"
+    },
+    "explanation": {
+      "tr": "LO (01): IATA, havayollarının birliğidir; düzenleyici kurum değildir.",
+      "en": "LO (01): IATA is the airlines’ association, not a regulator."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Havayolu şirketleri birliği (ticari ve teknik iş birliği kuruluşu)",
+          "en": "The airlines’ association (commercial and technical cooperation body)"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Devletlerarası düzenleyici kurum",
+          "en": "Intergovernmental regulator"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Hava trafik kontrol servisi",
+          "en": "Air traffic control service"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Uçak üreticisi",
+          "en": "Aircraft manufacturer"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "al-icao-sarps",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 LO (03) ICAO"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "air-law",
+    "difficulty": 2,
+    "tags": [
+      "icao"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "ICAO, sivil havacılık için standartlar ve önerilen uygulamalar (SARP) yayımlar.",
+      "en": "ICAO publishes Standards and Recommended Practices (SARPs) for civil aviation."
+    },
+    "explanation": {
+      "tr": "ICAO, Annex’ler aracılığıyla standart ve önerilen uygulamalar yayımlar.",
+      "en": "ICAO publishes SARPs through its Annexes."
+    },
+    "answer": true
+  }
+]

@@ -1277,5 +1277,199 @@
     "tags": [
       "kanat"
     ]
+  },
+  {
+    "id": "pof-lift-calc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "Principles of flight: lift equation"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 2,
+    "tags": [
+      "kaldırma"
+    ],
+    "type": "calc",
+    "prompt": {
+      "tr": "Yoğunluk 1,225 kg/m³, hız 50 m/s, kanat alanı 20 m², CL = 1,0 ise kaldırma kuvveti kaç N’dur? (L = ½ρV²SCL)",
+      "en": "With density 1.225 kg/m³, speed 50 m/s, wing area 20 m² and CL = 1.0, what is the lift in N? (L = ½ρV²SCL)"
+    },
+    "explanation": {
+      "tr": "L = 0,5 × 1,225 × 50² × 20 × 1,0 = 30 625 N.",
+      "en": "L = 0.5 × 1.225 × 50² × 20 × 1.0 = 30 625 N."
+    },
+    "answer": 30625,
+    "unit": "N",
+    "tolerance": 10
+  },
+  {
+    "id": "pof-stall-bank",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "Principles of flight: stall and load factor"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 2,
+    "tags": [
+      "stall"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Yatış (bank) açısı arttıkça stall hızı artar.",
+      "en": "As bank angle increases, the stall speed increases."
+    },
+    "explanation": {
+      "tr": "Yük faktörü arttıkça (ör. yatışta) stall hızı √n ile artar.",
+      "en": "As load factor increases (e.g. in a turn), stall speed increases with √n."
+    },
+    "answer": true
+  },
+  {
+    "id": "pof-induced-drag",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "Principles of flight: drag"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 2,
+    "tags": [
+      "direnç"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "İndüklenmiş direnç, uçuş hızı arttıkça azalır.",
+      "en": "Induced drag decreases as airspeed increases."
+    },
+    "explanation": {
+      "tr": "İndüklenmiş direnç hızla ters orantılı olarak azalır (hız arttıkça hücum açısı düşer).",
+      "en": "Induced drag decreases with speed because angle of attack falls."
+    },
+    "answer": true
+  },
+  {
+    "id": "pof-load-factor-calc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "Principles of flight: load factor"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 2,
+    "tags": [
+      "yük"
+    ],
+    "type": "calc",
+    "prompt": {
+      "tr": "60° yatışta (bank) düz uçuş dengesi için yük faktörü n kaçtır? (n = 1 / cos φ)",
+      "en": "What is the load factor n in a steady level 60° bank? (n = 1 / cos φ)"
+    },
+    "explanation": {
+      "tr": "n = 1 / cos 60° = 2.",
+      "en": "n = 1 / cos 60° = 2."
+    },
+    "answer": 2,
+    "unit": "n",
+    "tolerance": 0.01
+  },
+  {
+    "id": "pof-centre-pressure",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "Principles of flight: centre of pressure"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 2,
+    "tags": [
+      "aerodinamik"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Kanat üzerindeki toplam aerodinamik kuvvetin etki ettiği nokta hangisidir?",
+      "en": "Where does the total aerodynamic force act on a wing?"
+    },
+    "explanation": {
+      "tr": "Toplam aerodinamik kuvvet basınç merkezine etki eder.",
+      "en": "The total aerodynamic force acts at the centre of pressure."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Basınç merkezi (centre of pressure)",
+          "en": "Centre of pressure"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Kütle merkezi (centre of mass) yalnızca",
+          "en": "Centre of mass only"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Kanat ucu",
+          "en": "Wing tip"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Pitot tüpü",
+          "en": "Pitot tube"
+        }
+      }
+    ],
+    "correctOptionId": "a"
   }
 ]

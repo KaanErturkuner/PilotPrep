@@ -1303,5 +1303,227 @@
     "tags": [
       "basınç"
     ]
+  },
+  {
+    "id": "met-isa-lapse-calc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 03 ISA (standard atmosphere)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 2,
+    "tags": [
+      "atmosfer"
+    ],
+    "type": "calc",
+    "prompt": {
+      "tr": "Deniz seviyesinde sıcaklık 15 °C ise ISA’ya göre 5 000 ft’te sıcaklık kaç °C’dir? (ISA sıcaklık gradyanı ≈ 2 °C/1 000 ft)",
+      "en": "With 15 °C at sea level, what is the ISA temperature at 5 000 ft? (ISA lapse rate ≈ 2 °C per 1 000 ft)"
+    },
+    "explanation": {
+      "tr": "15 − 5 × 1,98 ≈ 5,1 °C; yaklaşık 5 °C.",
+      "en": "15 − 5 × 1.98 ≈ 5.1 °C; approximately 5 °C."
+    },
+    "answer": 5,
+    "unit": "°C",
+    "tolerance": 0.3
+  },
+  {
+    "id": "met-dewpoint-spread",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 03 humidity"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 2,
+    "tags": [
+      "nem"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Sıcaklık ile çiğ noktası arasındaki fark 0’a yaklaştıkça bağıl nem %100’e yaklaşır.",
+      "en": "As the spread between temperature and dew point approaches zero, relative humidity approaches 100%."
+    },
+    "explanation": {
+      "tr": "Sıcaklık ve çiğ noktası eşitlendiğinde hava doygun olur (bağıl nem %100).",
+      "en": "When temperature and dew point are equal, the air is saturated (relative humidity 100%)."
+    },
+    "answer": true
+  },
+  {
+    "id": "met-cb-hazard",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 03 clouds CB"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 1,
+    "tags": [
+      "bulut"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Kümülonimbüs (CB) bulutlarında uçuş için başlıca tehlikeler hangileridir?",
+      "en": "What are the main hazards of cumulonimbus (CB) clouds for flight?"
+    },
+    "explanation": {
+      "tr": "CB; türbülans, buzlanma, sağanak ve mikroburst tehlikeleri taşır.",
+      "en": "CBs carry turbulence, icing, heavy showers and microburst hazards."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Şiddetli türbülans, buzlanma, şiddetli yağış ve mikroburst",
+          "en": "Severe turbulence, icing, heavy precipitation and microburst"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Sadece sis",
+          "en": "Fog only"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Sadece yüksek görüş",
+          "en": "High visibility only"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Yalnızca düşük basınç",
+          "en": "Low pressure only"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "met-jet-stream",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 03 wind jet stream"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 2,
+    "tags": [
+      "rüzgar"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Jet akımı, troposfer üst sınırına (tropopoz) yakın, yüksek hızlı batı rüzgârlarıdır.",
+      "en": "The jet stream is a fast westerly wind band near the tropopause."
+    },
+    "explanation": {
+      "tr": "Jet akımları tropopoz yakınında yüksek hızlı rüzgârlardır.",
+      "en": "Jet streams are fast winds near the tropopause."
+    },
+    "answer": true
+  },
+  {
+    "id": "met-qnh",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 03 pressure QNH"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 1,
+    "tags": [
+      "basınç"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "QNH nedir?",
+      "en": "What is QNH?"
+    },
+    "explanation": {
+      "tr": "QNH, altimetrenin deniz seviyesi ayarıdır; irtifa ölçümünde kullanılır.",
+      "en": "QNH is the altimeter setting referenced to mean sea level."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Deniz seviyesine indirgenmiş basınç ayarı",
+          "en": "Altimeter setting reduced to mean sea level"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Pist yüzeyi sıcaklığı",
+          "en": "Runway surface temperature"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Yer rüzgârının hızı",
+          "en": "Surface wind speed"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Bağıl nem yüzdesi",
+          "en": "Relative humidity percentage"
+        }
+      }
+    ],
+    "correctOptionId": "a"
   }
 ]
