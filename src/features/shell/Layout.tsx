@@ -1,5 +1,6 @@
 import { NavLink, Outlet } from 'react-router';
 import { useI18n } from '../../i18n/useT';
+import { UpdateBanner } from './UpdateBanner';
 
 const NAV = [
   { to: '/', key: 'nav.home' },
@@ -21,7 +22,9 @@ export function Layout() {
           <button
             type="button"
             className="button"
-            onClick={() => { setLang(lang === 'tr' ? 'en' : 'tr'); }}
+            onClick={() => {
+              setLang(lang === 'tr' ? 'en' : 'tr');
+            }}
             aria-label={t('lang.switch')}
           >
             {t('lang.switch')}
@@ -29,6 +32,7 @@ export function Layout() {
           <NavLink to="/settings">{t('nav.settings')}</NavLink>
         </div>
       </header>
+      <UpdateBanner />
       <main className="app-main">
         <Outlet />
       </main>

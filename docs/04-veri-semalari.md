@@ -315,6 +315,7 @@ interface ProgressState {
   settings: {
     uiLanguage: "tr" | "en";
     interviewDate?: string;                  // YYYY-MM-DD, isteğe bağlı
+    lastBackupAt?: string;                   // YYYY-MM-DD, son yedek indirme (AK-38)
     dailyGoalMinutes?: number;               // boşsa kuraldan hesaplanır (bkz. 09)
   };
   activity: {
@@ -323,6 +324,7 @@ interface ProgressState {
   rfw: {
     cards: Record<string, {                  // anahtar: soru id
       box: 1 | 2 | 3 | 4 | 5;
+      baseBox?: 1 | 2 | 3 | 4 | 5;       // bugünden önceki kutu; aynı gün yeniden cevapta buradan hesaplanır (AK-27)
       dueDate: string;                       // yerel gün
       lastAnsweredAt: string;
       correctCount: number;

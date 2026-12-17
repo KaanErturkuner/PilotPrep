@@ -4,29 +4,29 @@ Bu dosya, Kaan'ın onay vermediği açık kararlar için **tahmin** kayıtların
 
 Kural: tahmin, `docs/15`'teki öneri ile aynıdır. Öneri yoksa en küçük ve geri alınabilir seçenek seçilir.
 
-| AK | Konu | Tahmin (varsayılan) | Gerekçe | Geri alınabilir mi |
-|---|---|---|---|---|
-| AK-11 | Üretimde sadece `approved` içerik | Evet | Öneri; geliştirmede tüm durumlar rozetle görünür | Evet |
-| AK-12 | Ses kayıtları | Kalıcı saklanmaz; bellekte, oturum sonunda silinir | Öneri | Evet |
-| AK-16 | RFW konu yapısı | 10 başlık; EASA kodları araştırmacı doğrulayınca eklenir | Öneri | Evet |
-| AK-17 | v1 hesap üreticileri | Rüzgar düzeltme, TAS yaklaşık, yakıt, zaman-mesafe-hız | Öneri | Evet |
-| AK-20 | Oturum saklama sınırı | RFW son 100, Checkride son 50 | Öneri | Evet |
-| AK-22 | CRM bölümü tam simülasyonda | Evet, 10 dk, İngilizce'den sonra | Öneri | Evet |
-| AK-23 | Süre ve soru sayısı | Bölüm süresi toplam; soru başı öneri 90 sn; zayıf tur 5 soru | Öneri | Evet |
-| AK-24 | Checkride puan formülü | 1 + round(4 × işaretli/toplam), kullanıcı değiştirir | Öneri | Evet |
-| AK-25 | Tekrar listesi | Leitner'dan ayrı | Öneri | Evet |
-| AK-27 | Leitner ilk doğru | Kutu 2; aynı gün güncellenir | Öneri | Evet |
-| AK-28 | Süreli karışık sınav | Soru başına 75 sn; "Tekrar" modu eklenir | Öneri | Evet |
-| AK-29 | Kaçırılan günlere kart | Hayır | Öneri | Evet |
-| AK-30 | "Öğrendim" mini test olmadan | Evet | Öneri | Evet |
-| AK-31 | Seri "aktif gün" | Öğrendim işareti veya en az 1 cevap | Öneri | Evet |
-| AK-33 | Black Box karar puanı | Hayır | Öneri | Evet |
-| AK-37 | Çalışma süresi ölçümü | Sayfa görünür ve son etkileşim < 2 dk | Öneri | Evet |
-| AK-38 | Yedek hatırlatma | 14 günden eski yedekte pano içi hatırlatma | Öneri | Evet |
-| AK-39 | Örneklem kuralı | Her 50'de 5; Black Box her vaka ayrı | Öneri | Evet |
-| AK-40 | Türkçe terimler | Okulda alışılan; ilk geçişte parantezle İngilizce | Öneri | Evet |
-| AK-41 | Kopya eşiği | Ardışık 8+ kelime birebir eşleşme reddedilir | Öneri | Evet |
-| AK-43 | Flight Deck tamamlama | Iskelet Aşama 1'de; kutucuklar modüllerle bağlanır | Öneri | Evet |
+| AK    | Konu                              | Tahmin (varsayılan)                                          | Gerekçe                                          | Geri alınabilir mi |
+| ----- | --------------------------------- | ------------------------------------------------------------ | ------------------------------------------------ | ------------------ |
+| AK-11 | Üretimde sadece `approved` içerik | Evet                                                         | Öneri; geliştirmede tüm durumlar rozetle görünür | Evet               |
+| AK-12 | Ses kayıtları                     | Kalıcı saklanmaz; bellekte, oturum sonunda silinir           | Öneri                                            | Evet               |
+| AK-16 | RFW konu yapısı                   | 10 başlık; EASA kodları araştırmacı doğrulayınca eklenir     | Öneri                                            | Evet               |
+| AK-17 | v1 hesap üreticileri              | Rüzgar düzeltme, TAS yaklaşık, yakıt, zaman-mesafe-hız       | Öneri                                            | Evet               |
+| AK-20 | Oturum saklama sınırı             | RFW son 100, Checkride son 50                                | Öneri                                            | Evet               |
+| AK-22 | CRM bölümü tam simülasyonda       | Evet, 10 dk, İngilizce'den sonra                             | Öneri                                            | Evet               |
+| AK-23 | Süre ve soru sayısı               | Bölüm süresi toplam; soru başı öneri 90 sn; zayıf tur 5 soru | Öneri                                            | Evet               |
+| AK-24 | Checkride puan formülü            | 1 + round(4 × işaretli/toplam), kullanıcı değiştirir         | Öneri                                            | Evet               |
+| AK-25 | Tekrar listesi                    | Leitner'dan ayrı                                             | Öneri                                            | Evet               |
+| AK-27 | Leitner ilk doğru                 | Kutu 2; aynı gün güncellenir                                 | Öneri                                            | Evet               |
+| AK-28 | Süreli karışık sınav              | Soru başına 75 sn; "Tekrar" modu eklenir                     | Öneri                                            | Evet               |
+| AK-29 | Kaçırılan günlere kart            | Hayır                                                        | Öneri                                            | Evet               |
+| AK-30 | "Öğrendim" mini test olmadan      | Evet                                                         | Öneri                                            | Evet               |
+| AK-31 | Seri "aktif gün"                  | Öğrendim işareti veya en az 1 cevap                          | Öneri                                            | Evet               |
+| AK-33 | Black Box karar puanı             | Hayır                                                        | Öneri                                            | Evet               |
+| AK-37 | Çalışma süresi ölçümü             | Sayfa görünür ve son etkileşim < 2 dk                        | Öneri                                            | Evet               |
+| AK-38 | Yedek hatırlatma                  | 14 günden eski yedekte pano içi hatırlatma                   | Öneri                                            | Evet               |
+| AK-39 | Örneklem kuralı                   | Her 50'de 5; Black Box her vaka ayrı                         | Öneri                                            | Evet               |
+| AK-40 | Türkçe terimler                   | Okulda alışılan; ilk geçişte parantezle İngilizce            | Öneri                                            | Evet               |
+| AK-41 | Kopya eşiği                       | Ardışık 8+ kelime birebir eşleşme reddedilir                 | Öneri                                            | Evet               |
+| AK-43 | Flight Deck tamamlama             | Iskelet Aşama 1'de; kutucuklar modüllerle bağlanır           | Öneri                                            | Evet               |
 
 ## Açık, tahmin edilmeyenler
 
@@ -36,3 +36,14 @@ Kural: tahmin, `docs/15`'teki öneri ile aynıdır. Öneri yoksa en küçük ve 
 ## Tahmin kayıtları neden önemli
 
 Bu tahminler Kaan'a sorulmadan uygulanır. Bu yüzden her biri burada ve sonda raporda görünür. Kaan bir tahmini değiştirirse ilgili modül geri alınabilir yapıda kodlanır (ayarla değiştirilebilen sabitler).
+
+## Uygulama notu (Aşama 1–2, 2026-12-17)
+
+Aşağıdaki tahminler kodda uygulandı; Kaan değiştirmek isterse ilgili yer tek satır değişir:
+
+- AK-12 ses kaydı kalıcı değil — henüz ses kaydı yok.
+- AK-20 RFW 100 / Checkride 50 oturum — sınır henüz oturum yazılınca eklenecek.
+- AK-27 Leitner: ilk doğru → kutu 2; aynı gün yeniden cevap bugünkü sonucu günceller (`src/lib/leitner.ts`).
+- AK-37 süre: görünür sayfa + son etkileşim < 2 dk (`src/lib/scoring.ts`).
+- AK-38 yedek 14 günden eskiyse pano hatırlatması (`src/features/deck/FlightDeckPage.tsx`).
+- AK-43 Flight Deck iskeleti Aşama 1'de.

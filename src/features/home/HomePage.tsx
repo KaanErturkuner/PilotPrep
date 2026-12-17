@@ -1,10 +1,15 @@
 import { useLocation } from 'react-router';
 import { useT } from '../../i18n/useT';
+import { useProgress } from '../../app/useProgress';
+import { localDayKey } from '../../lib/date';
+import { currentStreak } from '../../lib/scoring';
 
 export function HomePage() {
   const t = useT();
   const location = useLocation();
   const notFound = (location.state as { notFound?: boolean } | null)?.notFound === true;
+  const { state } = useProgress();
+  const streak = currentStreak(state.activity.days, localDayKey(new Date()));
 
   return (
     <>
@@ -13,9 +18,14 @@ export function HomePage() {
           {t('route.notfound')}
         </p>
       )}
-      <section className="card" aria-labelledby="today-title">
-        <h2 id="today-title">{t('nav.home')}</h2>
-        <p>{t('page.placeholder')}</p>
+      <section className="card" aria-labelledby="home-title">
+        <h2 id="home-title">{t('home.title')}</h2>
+        <p>{t('home.welcome')}</p>
+        <p>{t('home.streak', { n: streak })}</p>
+      </section>
+      <section className="card" aria-labelledby="plan-title">
+        <h2 id="plan-title">{t('home.plan.title')}</h2>
+        <p>{t('home.plan.placeholder')}</p>
       </section>
     </>
   );

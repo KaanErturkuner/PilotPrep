@@ -60,6 +60,7 @@ export const ProgressState = z.object({
     uiLanguage: z.enum(['tr', 'en']),
     interviewDate: LocalDay.optional(),
     dailyGoalMinutes: z.number().int().positive().optional(),
+    lastBackupAt: LocalDay.optional(),
   }),
   activity: z.object({
     days: z.record(
@@ -72,6 +73,9 @@ export const ProgressState = z.object({
       z.string().min(1),
       z.object({
         box: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4), z.literal(5)]),
+        baseBox: z
+          .union([z.literal(1), z.literal(2), z.literal(3), z.literal(4), z.literal(5)])
+          .optional(),
         dueDate: LocalDay,
         lastAnsweredAt: IsoTime,
         correctCount: z.number().int().nonnegative(),
@@ -90,7 +94,10 @@ export const ProgressState = z.object({
     cycle: z.number().int().nonnegative(),
     assignments: z.record(LocalDay, z.string().min(1)),
     learned: z.record(z.string().min(1), LocalDay),
-    quizResults: z.record(LocalDay, z.object({ correct: z.number().int(), total: z.number().int() })),
+    quizResults: z.record(
+      LocalDay,
+      z.object({ correct: z.number().int(), total: z.number().int() }),
+    ),
   }),
   blackBox: z.object({
     cases: z.record(

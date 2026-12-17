@@ -3,9 +3,9 @@
   --color-bg: #f7f8fa;
   --color-surface: #ffffff;
   --color-text: #1b2430;
-  --color-text-muted: #56606e;      /* 5.9:1 on surface */
+  --color-text-muted: #56606e; /* 5.9:1 on surface */
   --color-border: #d5dae1;
-  --color-primary: #1d4ed8;         /* 6.7:1 with white text */
+  --color-primary: #1d4ed8; /* 6.7:1 with white text */
   --color-primary-text: #ffffff;
   --color-primary-soft: #e6edfd;
   --color-success: #166534;
