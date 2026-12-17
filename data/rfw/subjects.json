@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "id": "meteorology",
+    "easaCode": "050",
+    "name": {
+      "tr": "Meteoroloji",
+      "en": "Meteorology"
+    },
+    "interviewPriority": "medium",
+    "targetCount": 30
+  },
+  {
+    "id": "principles-of-flight",
+    "easaCode": "081",
+    "name": {
+      "tr": "Uçuş prensipleri",
+      "en": "Principles of Flight"
+    },
+    "interviewPriority": "medium",
+    "targetCount": 30
+  }
+]

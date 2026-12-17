@@ -1,1 +1,15 @@
-{ "sources": [] }
+{
+  "sources": [
+    {
+      "id": "src-easa-ed2018-001r-appendix1",
+      "type": "regulation",
+      "title": "Appendix to Annex I to ED Decision 2018/001/R — AMC & GM to Part-FCL (ATPL syllabus, subjects 050, 081)",
+      "publisher": "EASA",
+      "edition": "ED Decision 2018/001/R (kullanıcının sağladığı PDF kopyası, 979 sayfa)",
+      "url": "https://www.easa.europa.eu/",
+      "accessedAt": "2026-12-17",
+      "license": "EASA belgesi, yalnızca bilgi amaçlı; metin kopyalanmaz, yalnızca atıf ve kendi cümlelerimiz",
+      "notes": "Sayfa aralıkları: 050 Meteorology s.540–565; 081 Principles of Flight s.860–935 (\"Page X of 979\"). Tam belge URL’si kaydedilmedi; yayıncı ana sayfası yazıldı."
+    }
+  ]
+}

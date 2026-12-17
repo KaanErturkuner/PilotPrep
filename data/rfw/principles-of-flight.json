@@ -1,1 +1,1281 @@
-[]
+[
+  {
+    "id": "pof-newton-second-law",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 01 01 01 LO (05)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Newton’un ikinci hareket yasası hangi ifadedir?",
+      "en": "Which expression is Newton’s second law of motion?"
+    },
+    "explanation": {
+      "tr": "İkinci yasa, kuvvetin kütle ile ivmenin çarpımına eşit olduğunu söyler.",
+      "en": "The second law states that force equals mass times acceleration."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "F = m × a",
+          "en": "F = m × a"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "F = m / a",
+          "en": "F = m / a"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "F = ½ m v²",
+          "en": "F = ½ m v²"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "P = F / A",
+          "en": "P = F / A"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "temel"
+    ]
+  },
+  {
+    "id": "pof-dynamic-pressure-calc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 01 01 01 LO (12)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 2,
+    "type": "calc",
+    "prompt": {
+      "tr": "Hava yoğunluğu 1,225 kg/m³ ve hız 50 m/s ise dinamik basınç (q = ½ρV²) kaç Pa’dır?",
+      "en": "With air density 1.225 kg/m³ and speed 50 m/s, what is the dynamic pressure q = ½ρV² in Pa?"
+    },
+    "explanation": {
+      "tr": "q = 0,5 × 1,225 × 50² = 1531,25 Pa.",
+      "en": "q = 0.5 × 1.225 × 50² = 1531.25 Pa."
+    },
+    "answer": 1531.25,
+    "unit": "Pa",
+    "tolerance": 1,
+    "tags": [
+      "basınç"
+    ]
+  },
+  {
+    "id": "pof-bernoulli-total-pressure",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 01 01 01 LO (14)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Sıkıştırılamaz akışta Bernoulli denklemine göre toplam basınç nedir?",
+      "en": "For incompressible flow, what is the total pressure according to Bernoulli’s equation?"
+    },
+    "explanation": {
+      "tr": "Bernoulli: statik + dinamik = toplam basınç (sabit).",
+      "en": "Bernoulli: static + dynamic = total pressure (constant)."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Statik basınç + dinamik basınç",
+          "en": "Static pressure + dynamic pressure"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Statik basınç − dinamik basınç",
+          "en": "Static pressure − dynamic pressure"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Dinamik basınç / statik basınç",
+          "en": "Dynamic pressure / static pressure"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Yalnızca statik basınç",
+          "en": "Static pressure only"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "basınç"
+    ]
+  },
+  {
+    "id": "pof-venturi-static-pressure",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 01 01 01 LO (16)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": {
+      "tr": "Bir akım tüpünde akış hızı arttığında statik basınç azalır.",
+      "en": "In a stream tube, static pressure falls when the flow speed increases."
+    },
+    "explanation": {
+      "tr": "Venturi etkisi: hız arttıkça statik basınç düşer.",
+      "en": "Venturi effect: as speed rises, static pressure falls."
+    },
+    "answer": true,
+    "tags": [
+      "basınç"
+    ]
+  },
+  {
+    "id": "pof-continuity-area-speed",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 01 01 01 LO (19)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Süreklilik denklemine göre bir akım tüpünde kesit alanı daralırsa akış hızı ne olur?",
+      "en": "By the equation of continuity, what happens to flow speed when the stream tube narrows?"
+    },
+    "explanation": {
+      "tr": "A₁V₁ = A₂V₂: alan azalırsa hız artar.",
+      "en": "A₁V₁ = A₂V₂: if the area decreases, the speed increases."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Artar",
+          "en": "Increases"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Azalır",
+          "en": "Decreases"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Değişmez",
+          "en": "Stays the same"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Sıfır olur",
+          "en": "Becomes zero"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "akış"
+    ]
+  },
+  {
+    "id": "pof-ias-definition",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 01 01 01 LO (17), (20)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Pitot-statik sistemden doğrudan okunan hız hangisidir?",
+      "en": "Which speed is read directly from the pitot-static system?"
+    },
+    "explanation": {
+      "tr": "IAS, pitot-statik sistemin doğrudan gösterdiği hızdır.",
+      "en": "IAS is the speed the pitot-static system indicates directly."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "IAS (gösterge hava hızı)",
+          "en": "IAS (indicated airspeed)"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "TAS (gerçek hava hızı)",
+          "en": "TAS (true airspeed)"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Mach sayısı",
+          "en": "Mach number"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Yer hızı (GS)",
+          "en": "Ground speed (GS)"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "hız"
+    ]
+  },
+  {
+    "id": "pof-chord-line",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 01 01 04 LO (03)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Kiriş hattı (chord line) nedir?",
+      "en": "What is the chord line?"
+    },
+    "explanation": {
+      "tr": "Kiriş hattı, aerofoil kesitinin ön ve arka uçlarını birleştirir.",
+      "en": "The chord line joins the leading and trailing edges of the aerofoil."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Kanat kesitinin ön ve arka kenarını birleştiren doğru",
+          "en": "The straight line joining the leading and trailing edges of an aerofoil"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Kanat kesitinin üst yüzeyi",
+          "en": "The upper surface of the aerofoil"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Uçağın boyuna ekseni",
+          "en": "The longitudinal axis of the aeroplane"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Kanat ucundan köke kadar uzunluk",
+          "en": "The length from wing tip to root"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "kanat"
+    ]
+  },
+  {
+    "id": "pof-aspect-ratio-calc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 01 01 05 LO (08)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 2,
+    "type": "calc",
+    "prompt": {
+      "tr": "Kanat açıklığı 30 m, kanat alanı 90 m² ise açıklık oranı (AR = b² / S) kaçtır?",
+      "en": "With wingspan 30 m and wing area 90 m², what is the aspect ratio (AR = b² / S)?"
+    },
+    "explanation": {
+      "tr": "AR = 30² / 90 = 900 / 90 = 10.",
+      "en": "AR = 30² / 90 = 900 / 90 = 10."
+    },
+    "answer": 10,
+    "unit": "boyutsuz",
+    "tolerance": 0.01,
+    "tags": [
+      "kanat"
+    ]
+  },
+  {
+    "id": "pof-incidence-angle",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 01 01 05 LO (12) Remark"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Kanat kökü kiriş hattı ile uçağın boyuna ekseni arasındaki açıya ne ad verilir?",
+      "en": "What is the angle between the wing-root chord line and the aeroplane’s longitudinal axis called?"
+    },
+    "explanation": {
+      "tr": "Part-FCL sınav tanımında takım açısı, kök kiriş hattı ile boyuna eksen arasındaki açıdır.",
+      "en": "For Part-FCL examination purposes, the angle of incidence is between the root chord line and the longitudinal axis."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Kanat takım açısı (angle of incidence)",
+          "en": "Angle of incidence"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Hücum açısı (α)",
+          "en": "Angle of attack (α)"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Diyedral açısı",
+          "en": "Dihedral angle"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Süpürme açısı",
+          "en": "Sweep angle"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "kanat"
+    ]
+  },
+  {
+    "id": "pof-stagnation-point-alpha",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 01 02 02 LO (02)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": {
+      "tr": "Hücum açısı arttıkça durma noktası (stagnation point) alt yüzeye doğru kayar.",
+      "en": "As the angle of attack increases, the stagnation point moves toward the lower surface."
+    },
+    "explanation": {
+      "tr": "Hücum açısı arttıkça durma noktası alt yüzeye kayar.",
+      "en": "As angle of attack increases, the stagnation point moves to the lower surface."
+    },
+    "answer": true,
+    "tags": [
+      "akış"
+    ]
+  },
+  {
+    "id": "pof-drag-sources",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 01 02 06 LO (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Sürüklenme (drag) kuvvetinin başlıca kaynakları hangileridir?",
+      "en": "What are the main sources of drag?"
+    },
+    "explanation": {
+      "tr": "Sürtünme ve basınç sürüklenmesi, sürüklenmenin iki temel fiziksel kaynağıdır.",
+      "en": "Skin friction and form drag are two physical sources of drag."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Sürtünme (skin friction) ve basınç (form) sürüklenmesi",
+          "en": "Skin friction and form (pressure) drag"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Yerçekimi ve itki",
+          "en": "Gravity and thrust"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Kaldırma ve ağırlık",
+          "en": "Lift and weight"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Yalnızca endüklenmiş sürüklenme",
+          "en": "Induced drag only"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "sürüklenme"
+    ]
+  },
+  {
+    "id": "pof-induced-drag-cl-squared",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 01 04 02 LO (14)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Parabolik polar CD = CD0 + k·CL² formülünde endüklenmiş sürüklenme neye bağlı olarak artar?",
+      "en": "In the parabolic polar CD = CD0 + k·CL², induced drag increases with what?"
+    },
+    "explanation": {
+      "tr": "Endüklenmiş sürüklenme terimi k·CL² ile verilir.",
+      "en": "The induced drag term is k·CL²."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Kaldırma katsayısının karesi (CL²)",
+          "en": "The square of the lift coefficient (CL²)"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Kaldırma katsayısının tersi",
+          "en": "The inverse of the lift coefficient"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Uçuş hızı",
+          "en": "Flight speed"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Kiriş uzunluğu",
+          "en": "Chord length"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "sürüklenme"
+    ]
+  },
+  {
+    "id": "pof-induced-drag-reduce",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 01 04 03 LO (06)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Aşağıdakilerden hangisi endüklenmiş sürüklenmeyi azaltır?",
+      "en": "Which of these reduces induced drag?"
+    },
+    "explanation": {
+      "tr": "Yüksek açıklık oranı, kanat ucu kaçağını ve endüklenmiş sürüklenmeyi azaltır.",
+      "en": "A higher aspect ratio reduces wing-tip leakage and induced drag."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Açıklık oranını artırmak",
+          "en": "Increasing the aspect ratio"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Açıklık oranını düşürmek",
+          "en": "Decreasing the aspect ratio"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Kanat ucu girdaplarını artırmak",
+          "en": "Increasing wing-tip vortices"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "sürüklenme"
+    ]
+  },
+  {
+    "id": "pof-ground-effect-induced",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 01 06 01 LO (02)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 1,
+    "type": "true-false",
+    "prompt": {
+      "tr": "Yer etkisinde endüklenmiş sürüklenme azalır.",
+      "en": "In ground effect, induced drag decreases."
+    },
+    "explanation": {
+      "tr": "Yer, kanat ucu girdaplarını ve aşağı akışı sınırlandırarak endüklenmiş sürüklenmeyi azaltır.",
+      "en": "The ground restricts wing-tip vortices and downwash, reducing induced drag."
+    },
+    "answer": true,
+    "tags": [
+      "yer etkisi"
+    ]
+  },
+  {
+    "id": "pof-flaps-takeoff",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 01 09 01 LO (1)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Kalkışta arka flaplar hangi amaçla kullanılır?",
+      "en": "Why are trailing-edge flaps used in take-off?"
+    },
+    "explanation": {
+      "tr": "Flaplar kaldırma katsayısını artırır, kalkış ve iniş hızlarını düşürür.",
+      "en": "Flaps increase the lift coefficient, lowering take-off and landing speeds."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "CLmax’ı artırıp daha düşük hızda kaldırma sağlamak",
+          "en": "To increase CLmax and give lift at a lower speed"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Kanat alanını azaltmak",
+          "en": "To reduce wing area"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Hücum açısını düşürmek",
+          "en": "To reduce angle of attack"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Yalnızca yönlendirme sağlamak",
+          "en": "For directional control only"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "kaldırma"
+    ]
+  },
+  {
+    "id": "pof-spoiler-landing",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 01 10 01 LO (1)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "tr": "İniş sırasında spoyler kullanıldığında ne olur?",
+      "en": "What happens when spoilers are used during landing?"
+    },
+    "explanation": {
+      "tr": "Spoyler kaldırmayı azaltır ve sürüklenmeyi artırır; bu yüzden frenleme için kullanılır.",
+      "en": "Spoilers reduce lift and increase drag, which helps slow the aeroplane."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Kaldırma azalır, sürüklenme artar",
+          "en": "Lift decreases and drag increases"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Kaldırma artar, sürüklenme azalır",
+          "en": "Lift increases and drag decreases"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Yalnızca hücum açısı değişir",
+          "en": "Only the angle of attack changes"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Hiçbir etkisi yoktur",
+          "en": "No effect"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "kaldırma"
+    ]
+  },
+  {
+    "id": "pof-boundary-layer-types",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 01 11 01 LO (1)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Sınır tabaka türlerinden hangisidir?",
+      "en": "Which is a type of boundary layer?"
+    },
+    "explanation": {
+      "tr": "Sınır tabaka laminer veya türbülanslı olabilir.",
+      "en": "The boundary layer may be laminar or turbulent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Laminer ve türbülanslı",
+          "en": "Laminar and turbulent"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Stratiform ve kümülüs",
+          "en": "Stratiform and cumulus"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Süpersonik ve subsonik",
+          "en": "Supersonic and subsonic"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Sabit ve değişken",
+          "en": "Steady and variable"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "sınır tabaka"
+    ]
+  },
+  {
+    "id": "pof-ice-degrades-wing",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 01 12 01 Section"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 1,
+    "type": "true-false",
+    "prompt": {
+      "tr": "Kanat yüzeyindeki buz kaldırmayı azaltır ve sürüklenmeyi artırır.",
+      "en": "Ice on the wing surface reduces lift and increases drag."
+    },
+    "explanation": {
+      "tr": "Buz, aerodinamik yüzeyi bozarak performansı düşürür.",
+      "en": "Ice disturbs the aerodynamic surface and degrades performance."
+    },
+    "answer": true,
+    "tags": [
+      "buz"
+    ]
+  },
+  {
+    "id": "pof-mach-number-calc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 02 01 02 Section"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 2,
+    "type": "calc",
+    "prompt": {
+      "tr": "Ses hızı 340 m/s ve uçak hızı 255 m/s ise Mach sayısı kaçtır?",
+      "en": "With speed of sound 340 m/s and aircraft speed 255 m/s, what is the Mach number?"
+    },
+    "explanation": {
+      "tr": "M = V / a = 255 / 340 = 0,75.",
+      "en": "M = V / a = 255 / 340 = 0.75."
+    },
+    "answer": 0.75,
+    "unit": "Mach",
+    "tolerance": 0.005,
+    "tags": [
+      "mach"
+    ]
+  },
+  {
+    "id": "pof-mcrit-wave-drag",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 02 03 03 Section"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Kritik Mach sayısı (MCRIT) aşıldığında belirgin biçimde artan sürüklenme türü hangisidir?",
+      "en": "When the critical Mach number is exceeded, which type of drag increases markedly?"
+    },
+    "explanation": {
+      "tr": "Kritik Mach’ın üzerinde şok dalgaları oluşur ve dalga sürüklenmesi artar.",
+      "en": "Above MCRIT shock waves form and wave drag increases."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Dalga (wave) sürüklenmesi",
+          "en": "Wave drag"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Yer etkisi",
+          "en": "Ground effect"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Açıklık oranı",
+          "en": "Aspect ratio"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Ağırlık merkezi",
+          "en": "Centre of gravity"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "mach"
+    ]
+  },
+  {
+    "id": "pof-min-drag-speed",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 01 05 05 LO (02)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Toplam sürüklenmenin minimum olduğu hız hangisidir?",
+      "en": "Which speed gives the minimum total drag?"
+    },
+    "explanation": {
+      "tr": "Minimum sürüklenme, toplam sürüklenme-hız grafiğinde en düşük noktadır.",
+      "en": "Minimum drag is the lowest point on the total drag–speed curve."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Minimum sürüklenme hızı (L/D maksimum)",
+          "en": "Minimum drag speed (maximum L/D)"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Durma hızı",
+          "en": "Stall speed"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Maksimum hız",
+          "en": "Maximum speed"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Kalkış hızı",
+          "en": "Take-off speed"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "sürüklenme"
+    ]
+  },
+  {
+    "id": "pof-static-stability-return",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 04 01 00 Heading"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": {
+      "tr": "Statik kararlılık, bozulmadan sonra uçağın denge konumuna dönme eğilimidir.",
+      "en": "Static stability is the initial tendency of the aeroplane to return to its equilibrium after a disturbance."
+    },
+    "explanation": {
+      "tr": "Statik kararlılık ilk tepkidir; dinamik kararlılık zaman içindeki hareketi anlatır.",
+      "en": "Static stability is the initial response; dynamic stability describes the motion over time."
+    },
+    "answer": true,
+    "tags": [
+      "kararlılık"
+    ]
+  },
+  {
+    "id": "pof-yaw-control",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 05 03 00 Heading"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Sapma (yaw) kontrolü için hangi yüzey kullanılır?",
+      "en": "Which surface is used for yaw control?"
+    },
+    "explanation": {
+      "tr": "Yaw kontrolü dikey kuyruk dümeni ile sağlanır.",
+      "en": "Yaw is controlled by the rudder on the vertical tail."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Dikey kuyruk dümeni (rudder)",
+          "en": "Rudder"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Yükseklik dümeni (elevator)",
+          "en": "Elevator"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Aileron",
+          "en": "Aileron"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Flap",
+          "en": "Flap"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "kontrol"
+    ]
+  },
+  {
+    "id": "pof-downwash-behind-wing",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 01 02 01 LO (03)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 1,
+    "type": "true-false",
+    "prompt": {
+      "tr": "Kanat arkasında aşağı yönlü akış (downwash) oluşur.",
+      "en": "A downward flow (downwash) forms behind the wing."
+    },
+    "explanation": {
+      "tr": "Kanat kaldırma üretirken arkasında aşağı yönlü akış oluşur.",
+      "en": "As a wing produces lift, a downward flow forms behind it."
+    },
+    "answer": true,
+    "tags": [
+      "akış"
+    ]
+  },
+  {
+    "id": "pof-centre-of-pressure",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 01 02 04 LO (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "principles-of-flight",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Basınç merkezi (centre of pressure, CP) nedir?",
+      "en": "What is the centre of pressure (CP)?"
+    },
+    "explanation": {
+      "tr": "CP, aerodinamik kuvvetin uygulandığı noktadır.",
+      "en": "CP is the point at which the aerodynamic force acts."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Toplam aerodinamik kuvvetin etki ettiği nokta",
+          "en": "The point where the total aerodynamic force acts"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Kanat ağırlık merkezi",
+          "en": "The wing centre of gravity"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Kanat kökünün ortası",
+          "en": "The middle of the wing root"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Kiriş hattının en ön noktası",
+          "en": "The most forward point of the chord line"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "kanat"
+    ]
+  }
+]

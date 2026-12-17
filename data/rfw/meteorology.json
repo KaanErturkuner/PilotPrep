@@ -1,1 +1,1307 @@
-[]
+[
+  {
+    "id": "met-mixing-ratio-unit",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 03 01 02 LO (02)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Meteorolojide karışım oranı hangi birimle ifade edilir?",
+      "en": "Which unit is used in meteorology to express the mixing ratio?"
+    },
+    "explanation": {
+      "tr": "Karışım oranı gram su buharı / kilogram kuru hava (g/kg) ile ifade edilir.",
+      "en": "The mixing ratio is expressed in grams of water vapour per kilogram of air (g/kg)."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "g/kg",
+          "en": "g/kg"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "hPa",
+          "en": "hPa"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "% (yüzde)",
+          "en": "% (percent)"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "°C/100 m",
+          "en": "°C/100 m"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "nem"
+    ]
+  },
+  {
+    "id": "met-dew-point-definition",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 03 01 03 LO (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Çiğ noktası (dew point) nedir?",
+      "en": "What is the dew point?"
+    },
+    "explanation": {
+      "tr": "Çiğ noktası, hava sabit basınçta soğutulduğunda doymaya ulaştığı sıcaklıktır.",
+      "en": "The dew point is the temperature to which air must be cooled at constant pressure to reach saturation."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Havanın sabit basınçta doyduğu sıcaklık",
+          "en": "The temperature at which air becomes saturated at constant pressure"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Havanın ulaşabileceği en yüksek sıcaklık",
+          "en": "The highest temperature air can reach"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Suyun donduğu sıcaklık",
+          "en": "The temperature at which water freezes"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Bağıl nemin %50 olduğu sıcaklık",
+          "en": "The temperature at which relative humidity is 50%"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "nem"
+    ]
+  },
+  {
+    "id": "met-rh-dewpoint-gap",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 03 01 03 LO (08)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Sıcaklık ile çiğ noktası arasındaki fark küçüldükçe bağıl nem ne olur?",
+      "en": "As the difference between temperature and dew point decreases, what happens to relative humidity?"
+    },
+    "explanation": {
+      "tr": "Sıcaklık çiğ noktasına yaklaştıkça hava doygunluğa yaklaşır ve bağıl nem artar.",
+      "en": "As temperature approaches the dew point, the air approaches saturation and relative humidity rises."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Artar",
+          "en": "Increases"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Azalır",
+          "en": "Decreases"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Değişmez",
+          "en": "Stays the same"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "nem"
+    ]
+  },
+  {
+    "id": "met-rh-rises-when-cooled",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 03 01 03 LO (04)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 1,
+    "type": "true-false",
+    "prompt": {
+      "tr": "Sabit basınçta hava soğutulduğunda bağıl nem artar.",
+      "en": "At constant pressure, relative humidity increases when air is cooled."
+    },
+    "explanation": {
+      "tr": "Sıcaklık düştükçe doygunluk karışım oranı azalır; aynı su buharı daha yüksek bağıl nem verir.",
+      "en": "As temperature falls, the saturation mixing ratio falls, so the same vapour content gives a higher relative humidity."
+    },
+    "answer": true,
+    "tags": [
+      "nem"
+    ]
+  },
+  {
+    "id": "met-sat-mixing-ratio-temp",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 03 01 02 LO (06)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": {
+      "tr": "Sabit basınçta doygun karışım oranı, sıcaklık arttıkça artar.",
+      "en": "At constant pressure, the saturation mixing ratio increases as temperature rises."
+    },
+    "explanation": {
+      "tr": "Sıcak hava daha fazla su buharı tutabilir; doygun karışım oranı sıcaklıkla birlikte artar.",
+      "en": "Warmer air can hold more water vapour, so the saturation mixing ratio increases with temperature."
+    },
+    "answer": true,
+    "tags": [
+      "nem"
+    ]
+  },
+  {
+    "id": "met-evaporation-absorbs-heat",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 03 02 01 LO (13)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 1,
+    "type": "true-false",
+    "prompt": {
+      "tr": "Buharlaşma sırasında gizli ısı alınır (absorbe edilir).",
+      "en": "Evaporation absorbs latent heat."
+    },
+    "explanation": {
+      "tr": "Buharlaşmada su molekülleri bağ enerjisini ortamdan alır; bu gizli ısıdır.",
+      "en": "During evaporation, water molecules take energy from their surroundings; this is latent heat."
+    },
+    "answer": true,
+    "tags": [
+      "nem"
+    ]
+  },
+  {
+    "id": "met-dry-adiabatic-rate",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 03 03 01 Remark"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Kuru adyabatik sıcaklık düşüş hızı, sınavlarda kullanılan değer olarak hangisidir?",
+      "en": "Which value is used in examinations for the dry adiabatic lapse rate?"
+    },
+    "explanation": {
+      "tr": "EASA, kuru adyabatik düşüş hızını 1 °C/100 m (3 °C/1000 ft) olarak verir.",
+      "en": "EASA gives the dry adiabatic lapse rate as 1 °C/100 m (3 °C/1000 ft)."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "1 °C / 100 m (3 °C / 1000 ft)",
+          "en": "1 °C / 100 m (3 °C / 1000 ft)"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "0,6 °C / 100 m",
+          "en": "0.6 °C / 100 m"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "2 °C / 100 m",
+          "en": "2 °C / 100 m"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "0,1 °C / 100 m",
+          "en": "0.1 °C / 100 m"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "adyabatik"
+    ]
+  },
+  {
+    "id": "met-sat-adiabatic-average",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 03 03 01 Remark"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Doygun adyabatik sıcaklık düşüş hızının sınavlarda kullanılan ortalama değeri nedir?",
+      "en": "What average saturated adiabatic lapse rate is used in examinations?"
+    },
+    "explanation": {
+      "tr": "Doygun adyabatik düşüş hızı, sınav için alt seviyelerde ortalama 0,6 °C/100 m olarak alınır.",
+      "en": "For examinations the average saturated adiabatic lapse rate at lower levels is taken as 0.6 °C/100 m."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "0,6 °C / 100 m (1,8 °C / 1000 ft)",
+          "en": "0.6 °C / 100 m (1.8 °C / 1000 ft)"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "1 °C / 100 m",
+          "en": "1 °C / 100 m"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "0,3 °C / 100 m",
+          "en": "0.3 °C / 100 m"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "2 °C / 100 m",
+          "en": "2 °C / 100 m"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "adyabatik"
+    ]
+  },
+  {
+    "id": "met-calc-dry-adiabatic-3000",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 03 03 01 Remark"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 2,
+    "type": "calc",
+    "prompt": {
+      "tr": "Yüzeyde hava 15 °C. Doymamış bir hava parseli kuru adyabatik olarak 3000 m yükseliyor. Parselin sıcaklığı kaç °C olur?",
+      "en": "Surface air is 15 °C. An unsaturated air parcel rises 3000 m adiabatically (dry). What is its temperature in °C?"
+    },
+    "explanation": {
+      "tr": "3000 m × 1 °C/100 m = 30 °C düşüş; 15 − 30 = −15 °C.",
+      "en": "3000 m × 1 °C/100 m = 30 °C drop; 15 − 30 = −15 °C."
+    },
+    "answer": -15,
+    "unit": "°C",
+    "tolerance": 0.5,
+    "tags": [
+      "adyabatik"
+    ]
+  },
+  {
+    "id": "met-sat-lapse-smaller",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 03 03 01 LO (09)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": {
+      "tr": "Doygun hava parseli yükseldiğinde sıcaklık düşüş hızı, doymamış havadakinden küçüktür.",
+      "en": "When a saturated parcel rises, its temperature lapse rate is smaller than that of unsaturated air."
+    },
+    "explanation": {
+      "tr": "Yoğunlaşmada açığa çıkan gizli ısı düşüşü yavaşlatır.",
+      "en": "Latent heat released on condensation slows the cooling."
+    },
+    "answer": true,
+    "tags": [
+      "adyabatik"
+    ]
+  },
+  {
+    "id": "met-inversion-limits-motion",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 04 01 03 LO (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": {
+      "tr": "Bir inversiyon, düşey hava hareketlerini sınırlandırır.",
+      "en": "An inversion limits vertical air movements."
+    },
+    "explanation": {
+      "tr": "Sıcak hava tabakası, altındaki havanın yükselmesini engeller.",
+      "en": "A warm layer above prevents the air below from rising."
+    },
+    "answer": true,
+    "tags": [
+      "kararlılık"
+    ]
+  },
+  {
+    "id": "met-absolute-stability-return",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 03 03 01 LO (15)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Mutlak kararlı bir atmosferde, yerinden oynatılan hava parseli ne yapar?",
+      "en": "In an absolutely stable atmosphere, what does a displaced air parcel do?"
+    },
+    "explanation": {
+      "tr": "Mutlak kararlılıkta parsel, çevreden daha soğuk ve yoğun kalır ve yerine döner.",
+      "en": "In absolute stability the parcel is colder and denser than its surroundings and returns to its original position."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Yerine geri döner",
+          "en": "Returns to its original position"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Yükselmeye devam eder",
+          "en": "Keeps rising"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Yerinde kalır",
+          "en": "Stays where it is"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Hızla yükselir",
+          "en": "Accelerates upward"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "kararlılık"
+    ]
+  },
+  {
+    "id": "met-convective-temperature",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 04 01 01 LO (05)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Konvektif sıcaklık nedir?",
+      "en": "What is the convective temperature?"
+    },
+    "explanation": {
+      "tr": "Konvektif sıcaklık, yüzey havasının kümülüs bulutu oluşturacak kadar ısınmış olduğu sıcaklıktır.",
+      "en": "The convective temperature is the surface temperature needed for cumulus clouds to form."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Kümülüs oluşumunun başladığı sıcaklık",
+          "en": "The temperature at which cumulus formation starts"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Bulut tabanının en düşük sıcaklığı",
+          "en": "The lowest temperature at cloud base"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Yağışın başladığı sıcaklık",
+          "en": "The temperature at which precipitation starts"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Çiğ noktası ile aynı şey",
+          "en": "The same as the dew point"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "bulut"
+    ]
+  },
+  {
+    "id": "met-cloud-shape-cumuliform",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 04 01 02 LO (02)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Kümülüs (cumuliform) bulutlar şekil olarak nasıl görünür?",
+      "en": "How do cumuliform clouds look by shape?"
+    },
+    "explanation": {
+      "tr": "Cumuliform bulutlar dikey gelişimli, yığın biçimli bulutlardır.",
+      "en": "Cumuliform clouds are heap-shaped clouds with vertical development."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Yığın (kabarık) biçimli",
+          "en": "Heap-like (puffy)"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Tabaka (yaygın) biçimli",
+          "en": "Sheet-like (widespread)"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Lif (telli) biçimli",
+          "en": "Fibrous"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Halka biçimli",
+          "en": "Ring-shaped"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "bulut"
+    ]
+  },
+  {
+    "id": "met-radiation-fog-conditions",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 04 02 02 LO (02)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Radyasyon sisi hangi koşullarda oluşur?",
+      "en": "Under which conditions does radiation fog form?"
+    },
+    "explanation": {
+      "tr": "Radyasyon sisi, yüzeyin ışımayla soğuyup havanın çiğ noktasına ulaşmasıyla oluşur.",
+      "en": "Radiation fog forms when the ground cools by radiation and the air reaches its dew point."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Açık, rüzgârsız gecelerde yer yüzeyinin ışımayla soğuması",
+          "en": "Ground cooling by radiation on clear, calm nights"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Sıcak hava kütlesinin soğuk bir yüzey üzerinden geçmesi",
+          "en": "Warm air moving over a cold surface"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Yüksek irtifada buzlanma",
+          "en": "Icing at high altitude"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Kuvvetli rüzgâr ve yağış",
+          "en": "Strong wind and precipitation"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "sis"
+    ]
+  },
+  {
+    "id": "met-wbf-process-conditions",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 05 01 01 LO (04)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Wegener–Bergeron–Findeisen süreci hangi bulutlarda baskındır?",
+      "en": "In which clouds is the Wegener–Bergeron–Findeisen process dominant?"
+    },
+    "explanation": {
+      "tr": "Buz kristalleri, aşırı soğumuş damlacıklardan su buharı alarak hızla büyür.",
+      "en": "Ice crystals grow rapidly by taking vapour from supercooled droplets."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Aşırı soğumuş su ve buz kristali içeren karışık fazlı bulutlarda",
+          "en": "Mixed-phase clouds containing supercooled water and ice crystals"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Yalnızca sıfırın üzerindeki sıcak bulutlarda",
+          "en": "Only in warm clouds above zero degrees"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Kuru hava kütlelerinde",
+          "en": "In dry air masses"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Yalnızca sis içinde",
+          "en": "Only inside fog"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "yağış"
+    ]
+  },
+  {
+    "id": "met-coalescence-warm",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 05 01 01 Process (03)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Koalesans (birleşme) süreci için hangisi doğrudur?",
+      "en": "Which statement about the coalescence process is correct?"
+    },
+    "explanation": {
+      "tr": "Koalesans, damlacıkların birbirini yakalayıp büyüdüğü süreçtir.",
+      "en": "Coalescence is the process in which droplets collide and join to grow."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Sıcak bulutlarda su damlacıklarının çarpışıp birleşmesiyle büyür",
+          "en": "In warm clouds droplets grow by colliding and merging"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Yalnızca buz kristalleri üzerinde gerçekleşir",
+          "en": "It occurs only on ice crystals"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Yalnızca yüksek irtifada gerçekleşir",
+          "en": "It occurs only at high altitude"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Yalnızca sis oluşumunda görülür",
+          "en": "It occurs only in fog formation"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "yağış"
+    ]
+  },
+  {
+    "id": "met-hail-hazard",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 05 02 01 LO (03)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 1,
+    "type": "true-false",
+    "prompt": {
+      "tr": "Dolu taneleri, boyutları nedeniyle uçaklara ciddi hasar verebilir.",
+      "en": "Hailstones, because of their size, can cause significant damage to aircraft."
+    },
+    "explanation": {
+      "tr": "LO, dolu taneleri büyüklükleri nedeniyle uçaklara ciddi hasar verebilir.",
+      "en": "The LO states that hailstones can cause significant damage to aircraft because of their size."
+    },
+    "answer": true,
+    "tags": [
+      "yağış"
+    ]
+  },
+  {
+    "id": "met-metar-freezing-rain",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 05 02 01 LO (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Aşağıdakilerden hangisi METAR/TAF yağış kodlarında yer alan bir yağış türüdür?",
+      "en": "Which of these is a precipitation type listed in METAR/TAF codes?"
+    },
+    "explanation": {
+      "tr": "Donan yağmur (freezing rain), TAF/METAR yağış türleri arasındadır.",
+      "en": "Freezing rain is one of the precipitation types in TAF/METAR codes."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Donan yağmur (freezing rain)",
+          "en": "Freezing rain"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Kasırga (tornado)",
+          "en": "Tornado"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Tipi (blizzard)",
+          "en": "Blizzard"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Toz kolonu (dust devil)",
+          "en": "Dust devil"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "yağış"
+    ]
+  },
+  {
+    "id": "met-precip-convective-vs-stratiform",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 05 02 01 LO (06)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Konvektif ve tabakalı bulutlardaki yağış arasındaki temel fark nedir?",
+      "en": "What is the main difference between precipitation from convective and stratiform clouds?"
+    },
+    "explanation": {
+      "tr": "Konvektif bulutlarda düşey hareket güçlü olduğu için yağış yoğun ve kısa sürelidir.",
+      "en": "Strong vertical motion in convective clouds gives intense, short-lived precipitation."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Konvektif bulutlardan kısa süreli ve yoğun sağanaklar; tabakalı bulutlardan daha sürekli yağış gelir",
+          "en": "Convective clouds give short, heavy showers; stratiform clouds give more continuous precipitation"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Her ikisinde de yalnızca kar yağar",
+          "en": "Both produce only snow"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Konvektif bulutlar yağış üretmez",
+          "en": "Convective clouds produce no precipitation"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Tabakalı bulutlardan sağanak gelir",
+          "en": "Stratiform clouds give showers"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "yağış"
+    ]
+  },
+  {
+    "id": "met-airmass-mtw",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 06 01 01 Remark"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Sıcak ve nemli bir tropikal hava kütlesi hangi kısaltmayla gösterilir?",
+      "en": "Which abbreviation denotes a warm, humid tropical air mass?"
+    },
+    "explanation": {
+      "tr": "İlk harf nem (m = denizsel), ikinci harf tip (T = tropikal), üçüncü harf sıcaklık (w = sıcak).",
+      "en": "First letter humidity (m = maritime), second letter type (T = tropical), third letter temperature (w = warm)."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "mTw",
+          "en": "mTw"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "cAc",
+          "en": "cAc"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "mPc",
+          "en": "mPc"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "cTw",
+          "en": "cTw"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "hava kütlesi"
+    ]
+  },
+  {
+    "id": "met-rh-temp-relation",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 03 01 03 LO (06)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 1,
+    "type": "true-false",
+    "prompt": {
+      "tr": "Aynı su buharı miktarında sıcaklık arttığında bağıl nem azalır.",
+      "en": "For the same amount of water vapour, relative humidity decreases as temperature increases."
+    },
+    "explanation": {
+      "tr": "Sıcaklık arttıkça doygunluk kapasitesi arttığı için bağıl nem düşer.",
+      "en": "As temperature rises, the air can hold more vapour, so relative humidity falls."
+    },
+    "answer": true,
+    "tags": [
+      "nem"
+    ]
+  },
+  {
+    "id": "met-stationary-front",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 06 02 07 LO (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Durağan (quasi-stationary) cephe nedir?",
+      "en": "What is a stationary (quasi-stationary) front?"
+    },
+    "explanation": {
+      "tr": "Durağan cephe, hareketi çok yavaş ya da neredeyse durmuş olan cephedir.",
+      "en": "A stationary front is a front that is almost motionless."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Hareketi çok yavaş ya da neredeyse olmayan cephe",
+          "en": "A front that moves very slowly or hardly at all"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Soğuk havanın sıcak havanın altına girdiği cephe",
+          "en": "A front where cold air undercuts warm air"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Sıcak havanın soğuk havanın üzerine tırmandığı cephe",
+          "en": "A front where warm air rides up over cold air"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Yalnızca kış aylarında görülen cephe",
+          "en": "A front seen only in winter"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "cephe"
+    ]
+  },
+  {
+    "id": "met-occlusion-definition",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 06 02 06 LO (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Okluzyon nedir?",
+      "en": "What is an occlusion?"
+    },
+    "explanation": {
+      "tr": "Okluzyon, soğuk cephenin sıcak cepheyi yakalayarak sıcak havayı yükseltmesidir.",
+      "en": "An occlusion is formed when a cold front overtakes a warm front, lifting the warm air."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Soğuk cephenin sıcak cepheyi yakalayarak birleşmesi",
+          "en": "The point where a cold front catches up with and merges with a warm front"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Bulutların tamamen kaybolması",
+          "en": "Complete disappearance of clouds"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Sıcak sektörde hava akımının durması",
+          "en": "Air flow stopping in the warm sector"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Ön cepheden soğuk havanın ayrılması",
+          "en": "Cold air separating from the front"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "cephe"
+    ]
+  },
+  {
+    "id": "met-subsidence-anticyclone",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 07 02 01 LO (03)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "meteorology",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Anticiklonlarda alçalan hava (subsidence) yüzeye yaklaştıkça ne olur?",
+      "en": "In anticyclones, what happens to subsiding air as it approaches the surface?"
+    },
+    "explanation": {
+      "tr": "Alçalan hava sıkışarak ısınır; bağıl nemi düşer.",
+      "en": "Subsiding air is compressed, warms and its relative humidity falls."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Adyabatik olarak ısınır ve kurur",
+          "en": "It warms adiabatically and dries"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Soğur ve nemlenir",
+          "en": "It cools and becomes moister"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Yükselir ve bulut oluşturur",
+          "en": "It rises and forms cloud"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Basıncı düşer",
+          "en": "Its pressure falls"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "tags": [
+      "basınç"
+    ]
+  }
+]
