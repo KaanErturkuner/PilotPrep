@@ -1,0 +1,13 @@
+{
+  "app.title": "PilotPrep",
+  "nav.home": "Home",
+  "nav.brief": "Daily Brief",
+  "nav.checkride": "Checkride",
+  "nav.rfw": "Ready for what?",
+  "nav.blackbox": "Black Box",
+  "nav.deck": "Flight Deck",
+  "nav.settings": "Settings",
+  "page.placeholder": "This screen is coming soon.",
+  "route.notfound": "Page not found; you were redirected to Home.",
+  "lang.switch": "Türkçe"
+}

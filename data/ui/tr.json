@@ -1,0 +1,13 @@
+{
+  "app.title": "PilotPrep",
+  "nav.home": "Ana sayfa",
+  "nav.brief": "Günün bilgisi",
+  "nav.checkride": "Mülakat",
+  "nav.rfw": "Teknik",
+  "nav.blackbox": "CRM",
+  "nav.deck": "Pano",
+  "nav.settings": "Ayarlar",
+  "page.placeholder": "Bu ekran yakında hazır olacak.",
+  "route.notfound": "Sayfa bulunamadı; ana sayfaya yönlendirildiniz.",
+  "lang.switch": "English"
+}

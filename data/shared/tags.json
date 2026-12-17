@@ -1,0 +1,15 @@
+{
+  "crmSkills": [
+    { "id": "communication", "label": { "tr": "İletişim", "en": "Communication" } },
+    { "id": "situational-awareness", "label": { "tr": "Durum farkındalığı", "en": "Situational awareness" } },
+    { "id": "workload-management", "label": { "tr": "İş yükü yönetimi", "en": "Workload management" } },
+    { "id": "decision-making", "label": { "tr": "Karar verme", "en": "Decision making" } },
+    { "id": "leadership", "label": { "tr": "Liderlik", "en": "Leadership" } }
+  ],
+  "storyTags": [
+    { "id": "leadership", "label": { "tr": "Liderlik", "en": "Leadership" } },
+    { "id": "mistake", "label": { "tr": "Hata", "en": "Mistake" } },
+    { "id": "conflict", "label": { "tr": "Çatışma", "en": "Conflict" } },
+    { "id": "decision-under-pressure", "label": { "tr": "Baskı altında karar", "en": "Decision under pressure" } }
+  ]
+}
