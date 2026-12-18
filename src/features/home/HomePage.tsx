@@ -3,6 +3,7 @@ import { useT } from '../../i18n/useT';
 import { useProgress } from '../../app/useProgress';
 import { localDayKey } from '../../lib/date';
 import { currentStreak } from '../../lib/scoring';
+import { TodayBrief } from '../brief/TodayBrief';
 
 export function HomePage() {
   const t = useT();
@@ -18,6 +19,7 @@ export function HomePage() {
           {t('route.notfound')}
         </p>
       )}
+      <TodayBrief />
       <section className="card" aria-labelledby="home-title">
         <h2 id="home-title">{t('home.title')}</h2>
         <p>{t('home.welcome')}</p>

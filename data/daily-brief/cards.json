@@ -1,1 +1,3602 @@
-[]
+[
+  {
+    "id": "db-met-dew-point",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 humidity"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "meteorology",
+    "title": {
+      "tr": "Çiğ noktası",
+      "en": "Dew point"
+    },
+    "body": {
+      "tr": "Çiğ noktası, havanın doymaya ulaştığı sıcaklıktır. Sıcaklık ile çiğ noktası arasındaki fark ne kadar küçükse bağıl nem o kadar yüksektir. Fark sıfırlandığında hava doygundur.",
+      "en": "The dew point is the temperature at which air becomes saturated. The smaller the gap between temperature and dew point, the higher the relative humidity. When the gap is zero, the air is saturated."
+    },
+    "whyItMatters": {
+      "tr": "Sis, bulut ve buzlanma riskini bu fark üzerinden okursun.",
+      "en": "It tells you the risk of fog, cloud and icing."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Çiğ noktası nedir ve bağıl nemle ilişkisi nasıl?\"",
+      "en": "\"What is the dew point and how does it relate to relative humidity?\""
+    },
+    "linkedQuestionIds": [
+      "met-dew-point-definition",
+      "met-rh-dewpoint-gap",
+      "met-dewpoint-spread"
+    ],
+    "order": 1
+  },
+  {
+    "id": "db-met-rh-cooling",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 humidity"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "meteorology",
+    "title": {
+      "tr": "Soğuyan hava neden doyar?",
+      "en": "Why does cooling air saturate?"
+    },
+    "body": {
+      "tr": "Hava soğudukça doyma noktasına yaklaşır ve bağıl nem artar. Sıcaklık çiğ noktasına inince nem yoğunlaşmaya başlar. Bu yüzden gece soğumasıyla sis oluşabilir.",
+      "en": "As air cools it approaches saturation and relative humidity rises. When temperature reaches the dew point, moisture begins to condense. This is why fog can form as the night cools."
+    },
+    "whyItMatters": {
+      "tr": "Gece ve sabah uçuşlarında görüş planlamasında kullanılır.",
+      "en": "Used for planning visibility on night and morning flights."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Bağıl nem neden soğutma ile artar?\"",
+      "en": "\"Why does relative humidity rise when air is cooled?\""
+    },
+    "linkedQuestionIds": [
+      "met-rh-rises-when-cooled",
+      "met-rh-temp-relation",
+      "met-sat-mixing-ratio-temp"
+    ],
+    "order": 2
+  },
+  {
+    "id": "db-met-dry-adiabatic",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 stability"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "meteorology",
+    "title": {
+      "tr": "Kuru adyabatik gradyan",
+      "en": "Dry adiabatic lapse rate"
+    },
+    "body": {
+      "tr": "Doymamış hava yükselirken soğur; bu, kuru adyabatik gradyandır. Kabaca 3 °C her 1 000 ft için. Doymuş hava ise daha az soğur, çünkü buharlaşma gizli ısı açığa çıkarır.",
+      "en": "Unsaturated rising air cools at the dry adiabatic rate, roughly 3 °C per 1 000 ft. Saturated air cools more slowly because condensation releases latent heat."
+    },
+    "whyItMatters": {
+      "tr": "Yükselen hava kütlesinin kararlılığını ve bulut oluşumunu açıklar.",
+      "en": "It explains the stability of rising air and cloud formation."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Kuru ve doymuş adyabatik gradyanı karşılaştır.\"",
+      "en": "\"Compare dry and saturated adiabatic lapse rates.\""
+    },
+    "linkedQuestionIds": [
+      "met-dry-adiabatic-rate",
+      "met-calc-dry-adiabatic-3000",
+      "met-sat-lapse-smaller"
+    ],
+    "order": 3
+  },
+  {
+    "id": "db-met-sat-adiabatic",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 stability"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "meteorology",
+    "title": {
+      "tr": "Doymuş adyabatik gradyan",
+      "en": "Saturated adiabatic lapse rate"
+    },
+    "body": {
+      "tr": "Doymuş hava yükselirken buhar yoğunlaşır ve gizli ısı açığa çıkar. Bu nedenle soğuma kuru adyabatiğe göre daha yavaştır. Ortalama değer yaklaşık 1,5 °C ile 1,8 °C per 1 000 ft aralığındadır, yükseklik ve sıcaklığa bağlıdır.",
+      "en": "Condensation releases latent heat as saturated air rises, so cooling is slower than the dry rate. The average is roughly 1.5 to 1.8 °C per 1 000 ft, depending on height and temperature."
+    },
+    "whyItMatters": {
+      "tr": "Bulut tabanından sonra yükselen hava için beklenen sıcaklık değişimini verir.",
+      "en": "Gives the expected temperature change for air rising above cloud base."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Neden doymuş hava daha yavaş soğur?\"",
+      "en": "\"Why does saturated air cool more slowly?\""
+    },
+    "linkedQuestionIds": [
+      "met-sat-adiabatic-average",
+      "met-sat-lapse-smaller",
+      "met-evaporation-absorbs-heat"
+    ],
+    "order": 4
+  },
+  {
+    "id": "db-met-mixing-ratio",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 humidity"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "meteorology",
+    "title": {
+      "tr": "Karışım oranı",
+      "en": "Mixing ratio"
+    },
+    "body": {
+      "tr": "Karışım oranı, kuru hava kütlesine oranla su buharı kütlesidir ve birimi genelde g/kg’dır. Hava yükseldikçe ve soğudukça karışım oranı değişebilir; sıcaklık ile birlikte doymuş karışım oranı da değişir.",
+      "en": "Mixing ratio is the mass of water vapour per mass of dry air, usually in g/kg. It changes as air rises and cools, and the saturation mixing ratio depends on temperature."
+    },
+    "whyItMatters": {
+      "tr": "Hava kütlesinin nem içeriğini ve sis/sağanak potansiyelini değerlendirirsin.",
+      "en": "It helps assess the moisture content of an air mass and the potential for fog or showers."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Karışım oranı nedir ve birimi nedir?\"",
+      "en": "\"What is mixing ratio and what is its unit?\""
+    },
+    "linkedQuestionIds": [
+      "met-mixing-ratio-unit",
+      "met-sat-mixing-ratio-temp",
+      "met-airmass-mtw"
+    ],
+    "order": 5
+  },
+  {
+    "id": "db-met-inversion",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 stability"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "meteorology",
+    "title": {
+      "tr": "Sıcaklık inversiyonu",
+      "en": "Temperature inversion"
+    },
+    "body": {
+      "tr": "İnversiyonda sıcaklık yükseklikle artar; normalde azalır. Düşey hareketi bastırır, kirliliği ve sisi tabakada tutar. Alçak stratus ve radyasyon sisiyle sık ilişkilidir.",
+      "en": "In an inversion temperature increases with height instead of decreasing. It suppresses vertical motion and traps haze and fog in a layer. It is often linked with low stratus and radiation fog."
+    },
+    "whyItMatters": {
+      "tr": "Kalkış ve iniş performansını, görüşü ve türbülans beklentisini etkiler.",
+      "en": "It affects take-off and landing performance, visibility and turbulence expectations."
+    },
+    "howAskedInInterview": {
+      "tr": "\"İnversiyon uçuşu nasıl etkiler?\"",
+      "en": "\"How does an inversion affect flight?\""
+    },
+    "linkedQuestionIds": [
+      "met-inversion-limits-motion",
+      "met-radiation-fog-conditions",
+      "met-subsidence-anticyclone"
+    ],
+    "order": 6
+  },
+  {
+    "id": "db-met-stability-return",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 stability"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "meteorology",
+    "title": {
+      "tr": "Kararlılık ve yeniden dönüş",
+      "en": "Stability and return"
+    },
+    "body": {
+      "tr": "Kararlı hava, yukarı itilen bir parselin geri dönmesine neden olur. Kararsız hava ise yükselmeyi sürdürür ve CB oluşumunu destekler. Kararlılık sıcaklık gradyanı ile belirlenir.",
+      "en": "Stable air makes a displaced parcel return to its original level. Unstable air keeps rising and supports cumulonimbus development. Stability is determined by the temperature lapse rate."
+    },
+    "whyItMatters": {
+      "tr": "Bulut tipini ve türbülansı tahmin etmek için temel kavramdır.",
+      "en": "This is the basic concept for predicting cloud type and turbulence."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Kararlı ve kararsız hava arasındaki fark nedir?\"",
+      "en": "\"What is the difference between stable and unstable air?\""
+    },
+    "linkedQuestionIds": [
+      "met-absolute-stability-return",
+      "met-convective-temperature",
+      "met-cloud-shape-cumuliform"
+    ],
+    "order": 7
+  },
+  {
+    "id": "db-met-convective-temp",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 convection"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "meteorology",
+    "title": {
+      "tr": "Konvektif sıcaklık",
+      "en": "Convective temperature"
+    },
+    "body": {
+      "tr": "Konvektif sıcaklık, yüzey havasının yeterince ısınıp konveksiyonu başlattığı sıcaklıktır. Bu sıcaklığa ulaşıldığında kümülüs bulutları oluşmaya başlayabilir. Yağış tipi de konvektif veya tabakalı olabilir.",
+      "en": "Convective temperature is the surface temperature needed to start convection. Once reached, cumulus clouds can begin to form. Precipitation can be convective or stratiform depending on the process."
+    },
+    "whyItMatters": {
+      "tr": "Gündüz kümülüs ve sağanak tahmininde kullanılır.",
+      "en": "Used to forecast daytime cumulus and showers."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Konvektif sıcaklık neyi ifade eder?\"",
+      "en": "\"What does convective temperature mean?\""
+    },
+    "linkedQuestionIds": [
+      "met-convective-temperature",
+      "met-cloud-shape-cumuliform",
+      "met-precip-convective-vs-stratiform"
+    ],
+    "order": 8
+  },
+  {
+    "id": "db-met-hail",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 clouds CB"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "meteorology",
+    "title": {
+      "tr": "Dolu tehlikesi",
+      "en": "Hail hazard"
+    },
+    "body": {
+      "tr": "Dolu, güçlü yukarı akımlı CB bulutlarında oluşur. Dolu hem uçağın gövdesine hem de kanat ve pervaneye zarar verebilir. Dolu olan bölgeler radar ile belirlenir ve kaçınılır.",
+      "en": "Hail forms in cumulonimbus clouds with strong updrafts. It can damage the airframe, wings and propellers. Hail areas are identified by radar and avoided."
+    },
+    "whyItMatters": {
+      "tr": "CB’den kaçınma kararının en somut nedenidir.",
+      "en": "It is one of the most concrete reasons for avoiding CBs."
+    },
+    "howAskedInInterview": {
+      "tr": "\"CB bulutunda dolu neden tehlikelidir?\"",
+      "en": "\"Why is hail dangerous in a CB cloud?\""
+    },
+    "linkedQuestionIds": [
+      "met-hail-hazard",
+      "met-wbf-process-conditions",
+      "met-cb-hazard"
+    ],
+    "order": 9
+  },
+  {
+    "id": "db-met-wbf",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 precipitation"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "meteorology",
+    "title": {
+      "tr": "Wegener–Bergeron–Findeisen süreci",
+      "en": "Wegener–Bergeron–Findeisen process"
+    },
+    "body": {
+      "tr": "Soğuk bulutta buz kristalleri, su damlalarından daha düşük buhar basıncına sahiptir. Buhar buz kristallerine geçer, kristaller büyür ve damlalar buharlaşır. Bu süreç soğuk yağmur ve kar oluşumunda önemlidir.",
+      "en": "In a cold cloud, ice crystals have a lower vapour pressure than supercooled droplets. Vapour moves to the crystals, which grow while droplets evaporate. The process is important for snow and cold precipitation."
+    },
+    "whyItMatters": {
+      "tr": "Yağış oluşumunu ve kar/yağmur ayrımını açıklar.",
+      "en": "It explains precipitation formation and the snow/rain distinction."
+    },
+    "howAskedInInterview": {
+      "tr": "\"WBF süreci nasıl işler?\"",
+      "en": "\"How does the WBF process work?\""
+    },
+    "linkedQuestionIds": [
+      "met-wbf-process-conditions",
+      "met-coalescence-warm",
+      "met-precip-convective-vs-stratiform"
+    ],
+    "order": 10
+  },
+  {
+    "id": "db-met-freezing-rain",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 METAR"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "meteorology",
+    "title": {
+      "tr": "Donan yağmur",
+      "en": "Freezing rain"
+    },
+    "body": {
+      "tr": "Donan yağmur, yüzeye çarpınca donan yağış türüdür. METAR’da bu olgu buzlanma riskinin işaretidir. Uçağın dış yüzeylerinde hızlı buz birikimi oluşabilir.",
+      "en": "Freezing rain is precipitation that freezes on contact with surfaces. In a METAR it signals an icing risk. It can cause rapid ice accretion on the aircraft’s external surfaces."
+    },
+    "whyItMatters": {
+      "tr": "Kalkış öncesi buzlanma kararını doğrudan etkiler.",
+      "en": "It directly affects the pre-take-off icing decision."
+    },
+    "howAskedInInterview": {
+      "tr": "\"METAR’da donan yağmur ne anlama gelir?\"",
+      "en": "\"What does freezing rain in a METAR mean?\""
+    },
+    "linkedQuestionIds": [
+      "met-metar-freezing-rain",
+      "met-hail-hazard",
+      "met-rh-temp-relation"
+    ],
+    "order": 11
+  },
+  {
+    "id": "db-met-fronts",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 fronts"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "meteorology",
+    "title": {
+      "tr": "Durgun cephe ve tıkanma",
+      "en": "Stationary front and occlusion"
+    },
+    "body": {
+      "tr": "Durgun cephede hareket neredeyse yoktur ve yağış uzun süre sürebilir. Tıkanma, soğuk cephenin sıcak cepheyi yakalaması ile oluşur. Yüzey koşullarını ve bulut tabakasını birlikte değerlendirirsin.",
+      "en": "A stationary front moves little and precipitation can last a long time. An occlusion forms when a cold front catches up with a warm front. Assess surface conditions and cloud layers together."
+    },
+    "whyItMatters": {
+      "tr": "Cephe tipine göre hava durumu uyarısını yorumlamanı sağlar.",
+      "en": "It helps interpret weather warnings according to front type."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Durgun cephe ile tıkanma arasındaki fark nedir?\"",
+      "en": "\"What is the difference between a stationary front and an occlusion?\""
+    },
+    "linkedQuestionIds": [
+      "met-stationary-front",
+      "met-occlusion-definition",
+      "met-subsidence-anticyclone"
+    ],
+    "order": 12
+  },
+  {
+    "id": "db-met-radiation-fog",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 fog"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "meteorology",
+    "title": {
+      "tr": "Radyasyon sisi",
+      "en": "Radiation fog"
+    },
+    "body": {
+      "tr": "Radyasyon sisi, açık ve rüzgârsız bir gecede yer yüzeyinin ışınımla soğumasıyla oluşur. Hava yüzeye yakın soğur ve çiğ noktasına ulaşır. Sabaha karşı en yoğun dönemdir.",
+      "en": "Radiation fog forms on clear, calm nights when the ground cools by radiation. The air near the surface cools to its dew point. It is most dense in the early morning."
+    },
+    "whyItMatters": {
+      "tr": "Sabah kalkışlarında görüş ve iniş kararında kullanılır.",
+      "en": "Used for morning departures and landing decisions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Radyasyon sisinin oluşma koşulları nelerdir?\"",
+      "en": "\"What conditions produce radiation fog?\""
+    },
+    "linkedQuestionIds": [
+      "met-radiation-fog-conditions",
+      "met-inversion-limits-motion",
+      "met-isa-lapse-calc"
+    ],
+    "order": 13
+  },
+  {
+    "id": "db-nav-nm",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 02 01 / 061 01 05"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "navigation",
+    "title": {
+      "tr": "Deniz mili",
+      "en": "Nautical mile"
+    },
+    "body": {
+      "tr": "Bir deniz mili, 1 852 metredir. Enlemde 1° yaklaşık 60 deniz miline karşılık gelir. Dünya basık olduğu için bu ilişki tam sabit değildir ama navigasyonda yaygın kabuldür.",
+      "en": "A nautical mile is 1 852 metres. One degree of latitude corresponds to about 60 nautical miles. The Earth is flattened, so the relation is approximate, but it is the navigation standard."
+    },
+    "whyItMatters": {
+      "tr": "Hız, mesafe ve yakıt hesaplarında temel birimdir.",
+      "en": "It is the basic unit for speed, distance and fuel calculations."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Bir deniz mili kaç metredir ve enlemde 1° kaç NM eder?\"",
+      "en": "\"How many metres is a nautical mile and how many NM is 1° of latitude?\""
+    },
+    "linkedQuestionIds": [
+      "gn-nm-metres",
+      "gn-lat-diff-distance-calc",
+      "gn-flattening-value"
+    ],
+    "order": 1
+  },
+  {
+    "id": "db-nav-geocentric",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 02 03"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "navigation",
+    "title": {
+      "tr": "Coğrafi ve merkezi enlem",
+      "en": "Geographic and geocentric latitude"
+    },
+    "body": {
+      "tr": "Coğrafi enlem, ekvator düzlemi ile yerel düşey arasındaki açıdır. Merkezi enlem ise ekvator düzlemi ile Dünya merkezine giden doğru arasındaki açıdır. İkisi arasındaki fark 45° enlemde en büyüktür.",
+      "en": "Geographic latitude is the angle between the equatorial plane and the local plumb line. Geocentric latitude is the angle between the equatorial plane and the line to the Earth’s centre. The difference is greatest at 45° latitude."
+    },
+    "whyItMatters": {
+      "tr": "Harita ve GNSS koordinatlarının yorumlanmasında kritiktir.",
+      "en": "It is critical when interpreting chart and GNSS coordinates."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Coğrafi enlemle merkezi enlem arasındaki fark nedir?\"",
+      "en": "\"What is the difference between geographic and geocentric latitude?\""
+    },
+    "linkedQuestionIds": [
+      "gn-geocentric-max-diff",
+      "gn-max-longitude",
+      "gn-flattening-value"
+    ],
+    "order": 2
+  },
+  {
+    "id": "db-nav-convergency",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 02 02"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "navigation",
+    "title": {
+      "tr": "Yakınsama",
+      "en": "Convergency"
+    },
+    "body": {
+      "tr": "Yakınsama, iki meridyen arasındaki açıdır ve Δλ × sin(ortalama enlem) ile hesaplanır. Dönüşüm açısı yakınsamanın yarısıdır. Büyük daire ile rhumb hattı arasındaki farkı bu açı belirler.",
+      "en": "Convergency is the angle between two meridians and equals Δλ × sin(mean latitude). The conversion angle is half the convergency. It determines the difference between a great-circle and a rhumb-line track."
+    },
+    "whyItMatters": {
+      "tr": "Uzun rotalarda rota düzeltmesini hesaplarken kullanılır.",
+      "en": "Used to correct tracks on long routes."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Yakınsama nasıl hesaplanır?\"",
+      "en": "\"How is convergency calculated?\""
+    },
+    "linkedQuestionIds": [
+      "gn-convergency-calc",
+      "gn-conversion-angle-calc",
+      "gn-mercator-convergency"
+    ],
+    "order": 3
+  },
+  {
+    "id": "db-nav-rhumb",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 02 01 (09)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "navigation",
+    "title": {
+      "tr": "Rhumb hattı",
+      "en": "Rhumb line"
+    },
+    "body": {
+      "tr": "Rhumb hattı, tüm meridyenleri sabit bir açıyla kesen çizgidir. Pusulayla takip etmek kolaydır ama en kısa mesafe değildir. Büyük daire ise en kısa mesafeyi verir.",
+      "en": "A rhumb line cuts all meridians at a constant angle. It is easy to follow with a compass but is not the shortest distance. A great circle gives the shortest distance."
+    },
+    "whyItMatters": {
+      "tr": "Rota seçimi ve uzun mesafe planlamasında karşılaştırma sorusu gelir.",
+      "en": "Route choice and long-distance planning often lead to this comparison."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Rhumb hattı ile büyük daire arasındaki fark nedir?\"",
+      "en": "\"What is the difference between a rhumb line and a great circle?\""
+    },
+    "linkedQuestionIds": [
+      "gn-rhumb-line-definition",
+      "gn-conversion-angle-definition",
+      "gn-conversion-angle-calc"
+    ],
+    "order": 4
+  },
+  {
+    "id": "db-nav-mercator",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 03 01"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "navigation",
+    "title": {
+      "tr": "Mercator ölçeği",
+      "en": "Mercator scale"
+    },
+    "body": {
+      "tr": "Direkt Mercator’da meridyenler paraleldir ve yakınsama sıfırdır. Ölçek, ekvatordaki ölçeğin sec(enlem) ile çarpılmasıyla enlemde değişir. Yüksek enlemlerde mesafeler harita üzerinde abartılı görünür.",
+      "en": "On a direct Mercator the meridians are parallel and convergency is zero. The scale at a latitude equals the equatorial scale multiplied by sec(latitude). Distances look exaggerated at high latitudes."
+    },
+    "whyItMatters": {
+      "tr": "Harita okuma ve ölçek sorularında doğrudan çıkar.",
+      "en": "Comes up directly in chart reading and scale questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Mercator haritada ölçek enlemle nasıl değişir?\"",
+      "en": "\"How does scale change with latitude on a Mercator chart?\""
+    },
+    "linkedQuestionIds": [
+      "gn-mercator-scale-calc",
+      "gn-mercator-convergency",
+      "gn-departure-calc"
+    ],
+    "order": 5
+  },
+  {
+    "id": "db-nav-utc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 03 02 / 061 01 03 05"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "navigation",
+    "title": {
+      "tr": "UTC ve GMT",
+      "en": "UTC and GMT"
+    },
+    "body": {
+      "tr": "UTC atomik zamana, GMT Dünya’nın dönüşüne dayanır. Yerel ortalama saat (LMT) boylama göre değişir. Tarih değişimi, Greenwich karşı meridyeninde yön bağlı olarak bir günün kazanılması veya kaybedilmesiyle sonuçlanır.",
+      "en": "UTC is based on atomic time and GMT on the Earth’s rotation. Local mean time (LMT) varies with longitude. Crossing the Greenwich anti-meridian gains or loses a day depending on direction."
+    },
+    "whyItMatters": {
+      "tr": "Zaman dönüşümleri ve uçuş planları için gereklidir.",
+      "en": "Needed for time conversions and flight plans."
+    },
+    "howAskedInInterview": {
+      "tr": "\"UTC ile GMT arasındaki fark nedir?\"",
+      "en": "\"What is the difference between UTC and GMT?\""
+    },
+    "linkedQuestionIds": [
+      "gn-utc-gmt",
+      "gn-dateline-crossing",
+      "gn-arc-to-time-calc"
+    ],
+    "order": 6
+  },
+  {
+    "id": "db-nav-twilight",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 03 06"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "navigation",
+    "title": {
+      "tr": "Sivil alacakaranlık",
+      "en": "Civil twilight"
+    },
+    "body": {
+      "tr": "Sivil alacakaranlık, güneş merkezinin ufkun 6° altında olduğu süredir. Ekvatorda gündoğumu yaklaşık 0600 LMT civarındadır. İlkbahar ve sonbahar ekinokslarında gündoğumu ve günbatımı tüm enlemlerde yaklaşık aynı zamandadır.",
+      "en": "Civil twilight is the period while the Sun’s centre is between the horizon and 6° below it. At the equator sunrise is close to 0600 LMT. At the equinoxes sunrise and sunset occur at about the same time at all latitudes."
+    },
+    "whyItMatters": {
+      "tr": "Görüş ve ışık koşullarına göre uçuş planlaması yapmak için kullanılır.",
+      "en": "Used to plan flights by light conditions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Sivil alacakaranlık nasıl tanımlanır?\"",
+      "en": "\"How is civil twilight defined?\""
+    },
+    "linkedQuestionIds": [
+      "gn-civil-twilight-6",
+      "gn-equator-sunrise-exact",
+      "gn-equinox-sunrise"
+    ],
+    "order": 7
+  },
+  {
+    "id": "db-nav-magnetism",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 04 02"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "navigation",
+    "title": {
+      "tr": "Manyetik eğim ve kutuplar",
+      "en": "Magnetic dip and poles"
+    },
+    "body": {
+      "tr": "Manyetik eğim, manyetik alan vektörünün yatay düzlemle yaptığı açıdır. Manyetik kutuplarda bu açı 90°’dir. Yatay bileşen zayıfladığında pusula güvenilirliği azalır; kutup bölgelerinde pusula kullanımı sınırlıdır.",
+      "en": "Magnetic dip is the angle between the magnetic field vector and the horizontal plane. At the magnetic poles it is 90°. As the horizontal component weakens, compass reliability drops; in polar regions compass use is limited."
+    },
+    "whyItMatters": {
+      "tr": "Pusula hatalarının neden kutup bölgelerinde arttığını açıklar.",
+      "en": "Explains why compass errors grow in polar regions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Manyetik eğim nedir ve kutuplarda değeri nedir?\"",
+      "en": "\"What is magnetic dip and what is its value at the poles?\""
+    },
+    "linkedQuestionIds": [
+      "gn-magnetic-dip-pole",
+      "gn-polar-compass",
+      "gn-cn-000"
+    ],
+    "order": 8
+  },
+  {
+    "id": "db-nav-deviation",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 04 03"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "navigation",
+    "title": {
+      "tr": "Pusula sapması",
+      "en": "Compass deviation"
+    },
+    "body": {
+      "tr": "Sapma, pusula kuzeyi ile manyetik kuzey arasındaki açıdır ve uçağın kendi manyetik alanından kaynaklanır. Yıldırım çarpması gibi olaylar sapmayı değiştirebilir ve pusula swing gerektirebilir.",
+      "en": "Deviation is the angle between compass north and magnetic north, caused by the aircraft’s own magnetic field. Events such as a lightning strike can change deviation and require a compass swing."
+    },
+    "whyItMatters": {
+      "tr": "Pusula kontrolü ve bakım prosedürlerinin temelidir.",
+      "en": "It is the basis of compass checks and maintenance procedures."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Pusula sapması nedir ve swing ne zaman gerekir?\"",
+      "en": "\"What is compass deviation and when is a swing needed?\""
+    },
+    "linkedQuestionIds": [
+      "gn-deviation-definition",
+      "gn-compass-swing-trigger",
+      "gn-isogonal-definition"
+    ],
+    "order": 9
+  },
+  {
+    "id": "db-nav-isogonal",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 01 04 04 / 061 01 04 05"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "navigation",
+    "title": {
+      "tr": "İzogonal ve izograv",
+      "en": "Isogonal and isogriv"
+    },
+    "body": {
+      "tr": "İzogonal, eşit manyetik varyasyonlu noktaları birleştirir. İzograv ise eşit grivasyonlu noktaları birleştirir; grivasyon grid kuzey ile manyetik kuzey arasındaki açıdır. Bu çizgiler haritada manyetik bilginin okunmasını sağlar.",
+      "en": "An isogonal joins points of equal magnetic variation. An isogriv joins points of equal grivation, the angle between grid north and magnetic north. These lines help read magnetic information on a chart."
+    },
+    "whyItMatters": {
+      "tr": "Harita üzerinde manyetik bilgiyi okuma sorularında çıkar.",
+      "en": "Comes up when reading magnetic information on charts."
+    },
+    "howAskedInInterview": {
+      "tr": "\"İzogonal ile izograv arasındaki fark nedir?\"",
+      "en": "\"What is the difference between an isogonal and an isogriv?\""
+    },
+    "linkedQuestionIds": [
+      "gn-isogonal-definition",
+      "gn-isogriv-definition",
+      "gn-grivation-definition"
+    ],
+    "order": 10
+  },
+  {
+    "id": "db-nav-radio-speed",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 01 01 01-02"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "navigation",
+    "title": {
+      "tr": "Radyo dalgası ve dalga boyu",
+      "en": "Radio waves and wavelength"
+    },
+    "body": {
+      "tr": "Radyo dalgaları ışık hızında yayılır; yaklaşık 300 000 km/s. Dalga boyu λ = 300 000 / kHz formülüyle metre cinsinden bulunur. Frekans arttıkça dalga boyu kısalır.",
+      "en": "Radio waves travel at the speed of light, about 300 000 km/s. Wavelength in metres equals 300 000 divided by the frequency in kHz. As frequency rises, wavelength falls."
+    },
+    "whyItMatters": {
+      "tr": "Anten ve yayılım sorularının temelidir.",
+      "en": "It is the basis for antenna and propagation questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"400 kHz bir sinyalin dalga boyu kaç metredir?\"",
+      "en": "\"What is the wavelength of a 400 kHz signal?\""
+    },
+    "linkedQuestionIds": [
+      "rn-speed-nm",
+      "rn-wavelength-400khz",
+      "rn-wavelength-1mhz"
+    ],
+    "order": 11
+  },
+  {
+    "id": "db-nav-ndb",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 02 02"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "navigation",
+    "title": {
+      "tr": "NDB ve ADF",
+      "en": "NDB and ADF"
+    },
+    "body": {
+      "tr": "NDB, LF ve MF bandlarında çalışan yer istasyonudur; ADF ise uçaktaki alıcıdır. NDB’nin tam üzerinde ADF göstergesi belirsizleşir; buna sessizlik konisi denir. Gece etkisi alacakaranlıkta en belirgindir.",
+      "en": "An NDB is a ground station operating in the LF and MF bands; the ADF is the airborne receiver. Directly over an NDB the ADF becomes unreliable, the cone of silence. Night effect is most noticeable around dusk and dawn."
+    },
+    "whyItMatters": {
+      "tr": "Eski ama hâlâ kullanılan bir yardımcının temel sorularıdır.",
+      "en": "These are core questions on an older but still used aid."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Sessizlik konisi nedir ve NDB’de neden önemlidir?\"",
+      "en": "\"What is the cone of silence and why does it matter for an NDB?\""
+    },
+    "linkedQuestionIds": [
+      "rn-adf-airborne",
+      "rn-cone-silence",
+      "rn-night-effect"
+    ],
+    "order": 12
+  },
+  {
+    "id": "db-nav-vor-dme",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 02 03 / 062 02 04"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "navigation",
+    "title": {
+      "tr": "VOR ve DME",
+      "en": "VOR and DME"
+    },
+    "body": {
+      "tr": "VOR, VHF bandında radyal bilgisi verir; DME ise UHF bandında gidiş-dönüş gecikmesiyle eğik mesafeyi ölçer. Eğik mesafeyi yer mesafesine çevirmek için irtifa bilgisi gerekir.",
+      "en": "VOR gives radial information in the VHF band; DME measures slant distance in the UHF band from the round-trip delay. Converting slant range to ground distance needs the altitude."
+    },
+    "whyItMatters": {
+      "tr": "Konum hattı ve mesafe kavramlarını birlikte sorarlar.",
+      "en": "Interviewers often ask about position lines and distance together."
+    },
+    "howAskedInInterview": {
+      "tr": "\"DME eğik mesafesi yer mesafesine nasıl çevrilir?\"",
+      "en": "\"How is DME slant range converted to ground distance?\""
+    },
+    "linkedQuestionIds": [
+      "rn-vor-band",
+      "rn-dme-ground-calc",
+      "rn-dme-slant"
+    ],
+    "order": 13
+  },
+  {
+    "id": "db-agk-safe-life",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 structural design"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "aircraft-knowledge",
+    "title": {
+      "tr": "Güvenli ömür tasarımı",
+      "en": "Safe-life design"
+    },
+    "body": {
+      "tr": "Güvenli ömür yaklaşımında bir parça, tanımlı çevrim veya saat sonunda değiştirilir. Yorulma nedeniyle çatlak oluşmadan önce parça kullanımdan çıkarılır. Bu, yorulma hasarını ömür sınırıyla yönetme yaklaşımıdır.",
+      "en": "In safe-life design a part is replaced after a defined number of cycles or hours. It is removed from service before fatigue cracks can develop. Fatigue damage is managed through a life limit."
+    },
+    "whyItMatters": {
+      "tr": "Uçak bakım programının neden sınırlı ömürlü parçalar içerdiğini açıklar.",
+      "en": "It explains why maintenance programmes include life-limited parts."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Güvenli ömür tasarımı nedir?\"",
+      "en": "\"What is safe-life design?\""
+    },
+    "linkedQuestionIds": [
+      "agk-safe-life",
+      "agk-fatigue",
+      "agk-stress"
+    ],
+    "order": 1
+  },
+  {
+    "id": "db-agk-fail-safe",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 design philosophy"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "aircraft-knowledge",
+    "title": {
+      "tr": "Fail-safe ve yedeklilik",
+      "en": "Fail-safe and redundancy"
+    },
+    "body": {
+      "tr": "Fail-safe tasarımda tek bir elemanın arızası yapıyı tehlikeye atmaz; yük diğer yollara aktarılır. Bazı sistemler yedeklilik için iki veya üç kez çoğaltılır. Bu ilke güvenlik hedeflerinin temelidir.",
+      "en": "In fail-safe design, failure of one element does not endanger the structure because load transfers to other paths. Some systems are duplicated or triplicated for redundancy. This principle underpins safety objectives."
+    },
+    "whyItMatters": {
+      "tr": "Sistem güvenliği sorularında tasarım felsefesini gösterir.",
+      "en": "It shows design philosophy in system safety questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Fail-safe ile yedekliliğin farkı nedir?\"",
+      "en": "\"What is the difference between fail-safe and redundancy?\""
+    },
+    "linkedQuestionIds": [
+      "agk-fail-safe",
+      "agk-redundancy",
+      "agk-alloys"
+    ],
+    "order": 2
+  },
+  {
+    "id": "db-agk-corrosion",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 materials"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "aircraft-knowledge",
+    "title": {
+      "tr": "Korozyon ve alaşımlar",
+      "en": "Corrosion and alloys"
+    },
+    "body": {
+      "tr": "Uçaktaki bazı sıvılar aşındırıcıdır ve korozyon riski yaratır. Saf metaller yerine alaşımlar kullanılır çünkü mukavemet ve sertlik artar. Korozyon, yapısal bütünlüğü zamanla zayıflatabilir.",
+      "en": "Some fluids on an aircraft are corrosive and create a corrosion risk. Alloys replace pure metals because they give higher strength and hardness. Corrosion can weaken structural integrity over time."
+    },
+    "whyItMatters": {
+      "tr": "Bakım ve yapısal bütünlük sorularında çıkar.",
+      "en": "Comes up in maintenance and structural integrity questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Neden saf metal yerine alaşım kullanılır?\"",
+      "en": "\"Why are alloys used instead of pure metals?\""
+    },
+    "linkedQuestionIds": [
+      "agk-corrosive-fluids",
+      "agk-alloys",
+      "agk-flutter"
+    ],
+    "order": 3
+  },
+  {
+    "id": "db-agk-controls",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 flight controls"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "aircraft-knowledge",
+    "title": {
+      "tr": "Birincil ve ikincil kontroller",
+      "en": "Primary and secondary controls"
+    },
+    "body": {
+      "tr": "Birincil kontroller pitch, roll ve yaw eksenlerini yönetir: elevatör, aileron ve rudder. İkincil kontroller flap, slat, spoiler ve trim gibi yüzeylerdir. İkisi arasındaki ayrım sınav ve mülakatta sıkça sorulur.",
+      "en": "Primary controls govern pitch, roll and yaw: elevator, aileron and rudder. Secondary controls include flaps, slats, spoilers and trim. The distinction is a common exam and interview question."
+    },
+    "whyItMatters": {
+      "tr": "Kontrol sistemlerinin yapısını anlatmak için temel sorudur.",
+      "en": "It is a basic question for explaining control system structure."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Birincil ve ikincil uçuş kontrolleri nelerdir?\"",
+      "en": "\"What are primary and secondary flight controls?\""
+    },
+    "linkedQuestionIds": [
+      "agk-primary-control",
+      "agk-aileron-axis",
+      "agk-secondary-control"
+    ],
+    "order": 4
+  },
+  {
+    "id": "db-agk-fbw",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 flight controls"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "aircraft-knowledge",
+    "title": {
+      "tr": "Fly-by-wire ve geri dönüşsüzlük",
+      "en": "Fly-by-wire and irreversibility"
+    },
+    "body": {
+      "tr": "Fly-by-wire sisteminde pilot girdisi elektrik sinyaline dönüşür. Sistem yapısı gereği geri dönüşsüzdür; hissetme için yapay bir sistem gerekir. Pitch trim, kumanda kuvvetini sıfırlamak için yüzey konumunu ayarlar.",
+      "en": "In fly-by-wire the pilot input is converted to an electrical signal. The system is irreversible by design, so an artificial feel system is needed. Pitch trim adjusts the surface position to relieve control force."
+    },
+    "whyItMatters": {
+      "tr": "Modern uçak kontrol sistemi sorularında temel konudur.",
+      "en": "A core topic in modern control system questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Fly-by-wire neden geri dönüşsüzdür?\"",
+      "en": "\"Why is fly-by-wire irreversible?\""
+    },
+    "linkedQuestionIds": [
+      "agk-fbw-irreversible",
+      "agk-feel-powered",
+      "agk-pitch-trim"
+    ],
+    "order": 5
+  },
+  {
+    "id": "db-agk-hydraulics",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 hydraulics"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "aircraft-knowledge",
+    "title": {
+      "tr": "Hidrolik prensip",
+      "en": "Hydraulic principle"
+    },
+    "body": {
+      "tr": "Hidrolik sistemler Pascal prensibine dayanır: sıkıştırılamaz sıvıya uygulanan basınç her yöne iletilir. Hidrolik sıvılar cilt ve gözleri tahriş eder. Farklı tip sıvılar birbirine karıştırılmaz.",
+      "en": "Hydraulic systems rely on Pascal’s principle: pressure applied to an incompressible fluid transmits equally in all directions. Hydraulic fluids irritate skin and eyes. Different fluid types must not be mixed."
+    },
+    "whyItMatters": {
+      "tr": "Sistem bilgisi ve güvenlik sorularında temel konudur.",
+      "en": "A basic topic in systems and safety questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Hidrolik sistemler hangi fizik prensibine dayanır?\"",
+      "en": "\"Which physical principle do hydraulic systems rely on?\""
+    },
+    "linkedQuestionIds": [
+      "agk-hyd-principle",
+      "agk-hyd-mix",
+      "agk-hyd-skin"
+    ],
+    "order": 6
+  },
+  {
+    "id": "db-agk-demand-pump",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 hydraulic pumps"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "aircraft-knowledge",
+    "title": {
+      "tr": "Talep pompası",
+      "en": "Demand pump"
+    },
+    "body": {
+      "tr": "Talep pompası, sistemin ihtiyacına göre akışı ayarlar ve basıncı korur. Yüksek sistem talebinde pompa daha fazla akış verir. Böylece güç kaybı azalır ve sistem kararlı kalır.",
+      "en": "A demand pump adjusts flow to system needs and maintains pressure. When system demand is high it delivers more flow. This reduces wasted power and keeps the system stable."
+    },
+    "whyItMatters": {
+      "tr": "Hidrolik sistem tasarımının verimlilik yönünü gösterir.",
+      "en": "It shows the efficiency side of hydraulic design."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Talep pompası ne işe yarar?\"",
+      "en": "\"What does a demand pump do?\""
+    },
+    "linkedQuestionIds": [
+      "agk-demand-pump",
+      "agk-hyd-principle",
+      "agk-hyd-skin"
+    ],
+    "order": 7
+  },
+  {
+    "id": "db-agk-gear",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 landing gear"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "aircraft-knowledge",
+    "title": {
+      "tr": "İniş takımı ve VLO",
+      "en": "Landing gear and VLO"
+    },
+    "body": {
+      "tr": "VLO, iniş takımının uzatılıp çekilebildiği maksimum operasyon hızıdır. Acil durumda iniş takımı alternatif yöntemlerle uzatılabilir. Bu prosedürler uçağa göre farklılık gösterir.",
+      "en": "VLO is the maximum speed at which the landing gear can be extended or retracted. In an emergency the gear can be extended by alternative methods. These procedures differ by aircraft type."
+    },
+    "whyItMatters": {
+      "tr": "Hız sınırları ve acil durum prosedürleri sorulur.",
+      "en": "Speed limits and emergency procedures are commonly asked."
+    },
+    "howAskedInInterview": {
+      "tr": "\"VLO ne anlama gelir?\"",
+      "en": "\"What does VLO mean?\""
+    },
+    "linkedQuestionIds": [
+      "agk-vlo",
+      "agk-gear-emergency",
+      "agk-antiskid"
+    ],
+    "order": 8
+  },
+  {
+    "id": "db-agk-brakes",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 brakes"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "aircraft-knowledge",
+    "title": {
+      "tr": "Frenler ve anti-skid",
+      "en": "Brakes and anti-skid"
+    },
+    "body": {
+      "tr": "Anti-skid, aşırı frenlemede tekerleğin kilitlenmesini önler; tekerlek hızını izler. Autobrake, iniş sonrası frenlemeyi seçilen seviyede otomatik uygular. Parking brake ve fren sıcaklık göstergesi de önemli parçalardır.",
+      "en": "Anti-skid prevents wheel lock-up during excessive braking by monitoring wheel speed. Autobrake applies braking automatically at a selected level after landing. The parking brake and brake temperature indicator are also important."
+    },
+    "whyItMatters": {
+      "tr": "Frenleme ve iniş performansı sorularının ana konusudur.",
+      "en": "It is a key topic in braking and landing performance questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Anti-skid sistemi nasıl çalışır?\"",
+      "en": "\"How does anti-skid work?\""
+    },
+    "linkedQuestionIds": [
+      "agk-antiskid",
+      "agk-autobrake",
+      "agk-fusible-plug"
+    ],
+    "order": 9
+  },
+  {
+    "id": "db-agk-tyres",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 tyres"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "aircraft-knowledge",
+    "title": {
+      "tr": "Lastikler ve termal plug",
+      "en": "Tyres and thermal plug"
+    },
+    "body": {
+      "tr": "Lastiklerin yer hızı sınırı vardır; aşırı hız ısınmaya ve hasara yol açar. Termal plug, aşırı ısıda lastik basıncını güvenli şekilde tahliye eder. Frenler ile lastik ısısı birbirine bağlıdır.",
+      "en": "Tyres have a ground-speed limit; excess speed causes heating and damage. A thermal plug releases tyre pressure safely at high temperature. Brake and tyre heat are linked."
+    },
+    "whyItMatters": {
+      "tr": "Kalkış ve iniş sonrası güvenlik prosedürlerinde çıkar.",
+      "en": "Comes up in post-landing safety procedures."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Termal plug ne işe yarar?\"",
+      "en": "\"What is a thermal plug for?\""
+    },
+    "linkedQuestionIds": [
+      "agk-tyre-speed",
+      "agk-fusible-plug",
+      "agk-antiskid"
+    ],
+    "order": 10
+  },
+  {
+    "id": "db-agk-pressurisation",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 pressurisation"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "aircraft-knowledge",
+    "title": {
+      "tr": "Basınçlandırma",
+      "en": "Pressurisation"
+    },
+    "body": {
+      "tr": "Basınçlandırma sistemi, yüksek irtifada kabin basıncını güvenli seviyede tutar. Motorlardan alınan bleed air sıkıştırılır ve sıcaklığı kontrol edilerek kabine verilir. Sıcak trim hava, kabin sıcaklığını ince ayarla kontrol eder.",
+      "en": "The pressurisation system keeps cabin pressure safe at altitude. Bleed air from the engines is compressed and conditioned before entering the cabin. Hot trim air fine-tunes cabin temperature."
+    },
+    "whyItMatters": {
+      "tr": "Yüksek irtifa uçuşunun insan fizyolojisiyle bağlantısını gösterir.",
+      "en": "It links high-altitude flight with human physiology."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Basınçlandırma sistemi ne işe yarar?\"",
+      "en": "\"What does the pressurisation system do?\""
+    },
+    "linkedQuestionIds": [
+      "agk-pressurisation",
+      "agk-hot-trim-air",
+      "agk-bleed-air"
+    ],
+    "order": 11
+  },
+  {
+    "id": "db-agk-pitot-static",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "022 pitot-static"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "aircraft-knowledge",
+    "title": {
+      "tr": "Pitot ve statik sistem",
+      "en": "Pitot and static systems"
+    },
+    "body": {
+      "tr": "Pitot basıncı hız göstergesini besler. Statik basınç altimetre, dikey hız ve hız göstergelerinde kullanılır. Tıkanma olursa hız veya irtifa yanlış okunur; alternatif statik kaynak bu durumda kullanılır.",
+      "en": "Pitot pressure feeds the airspeed indicator. Static pressure is used by the altimeter, vertical speed indicator and airspeed indicator. A blockage gives wrong airspeed or altitude; the alternate static source is used in that case."
+    },
+    "whyItMatters": {
+      "tr": "Uçuş bilgisi sorularında ve hata analizinde temel konudur.",
+      "en": "A basic topic in flight instrument and error analysis questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Pitot ve statik basınç hangi göstergeleri besler?\"",
+      "en": "\"Which indicators do pitot and static pressure feed?\""
+    },
+    "linkedQuestionIds": [
+      "agk-pitot-indicator",
+      "agk-static-indicators",
+      "agk-gyro-principles"
+    ],
+    "order": 12
+  },
+  {
+    "id": "db-agk-gyro",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "022 gyroscopic instruments"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "aircraft-knowledge",
+    "title": {
+      "tr": "Jiroskop",
+      "en": "Gyroscope"
+    },
+    "body": {
+      "tr": "Jiroskop, dönme ekseninin yönünü korur; bu özelliğe rijitlik denir. Dışarıdan bir kuvvet uygulandığında tepki, kuvvetin 90° sonrasında oluşur; buna presesyon denir. Suni ufuk ve yön göstergesi bu ilkelere dayanır.",
+      "en": "A gyroscope keeps its spin axis orientation; this is called rigidity. When a force is applied, its reaction appears 90° later; this is precession. The attitude and heading indicators rely on these principles."
+    },
+    "whyItMatters": {
+      "tr": "Uçuş göstergelerinin çalışma prensibini açıklamak için kullanılır.",
+      "en": "Used to explain how flight instruments work."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Jiroskopun rijitlik ve presesyon özellikleri nelerdir?\"",
+      "en": "\"What are the rigidity and precession properties of a gyroscope?\""
+    },
+    "linkedQuestionIds": [
+      "agk-gyro-principles",
+      "agk-static-indicators",
+      "agk-pitot-indicator"
+    ],
+    "order": 13
+  },
+  {
+    "id": "db-pof-lift",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "031 lift"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "flight-principles-performance",
+    "title": {
+      "tr": "Kaldırma denklemi",
+      "en": "Lift equation"
+    },
+    "body": {
+      "tr": "Kaldırma, ½ × yoğunluk × hız² × kanat alanı × kaldırma katsayısı ile bulunur. Hız iki katına çıktığında kaldırma dört katına çıkar.",
+      "en": "Lift equals ½ × density × speed² × wing area × lift coefficient. Doubling speed quadruples lift."
+    },
+    "whyItMatters": {
+      "tr": "Kalkış, tırmanış ve iniş hızlarının neden değiştiğini açıklar.",
+      "en": "It explains why take-off, climb and landing speeds change."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Kaldırmayı etkileyen parametreler nelerdir?\"",
+      "en": "\"Which parameters affect lift?\""
+    },
+    "linkedQuestionIds": [
+      "pof-lift-calc",
+      "pof-dynamic-pressure-calc",
+      "pof-bernoulli-total-pressure"
+    ],
+    "order": 1
+  },
+  {
+    "id": "db-pof-stall-load",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "031 stall"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "flight-principles-performance",
+    "title": {
+      "tr": "Stall hızı ve yük faktörü",
+      "en": "Stall speed and load factor"
+    },
+    "body": {
+      "tr": "Stall, kritik hücum açısının aşılmasıyla oluşur; hız değil açı belirleyicidir. Ağırlık arttıkça stall hızı yükselir. Yatış yaparken yük faktörü artar ve stall hızı da √n kadar artar.",
+      "en": "A stall occurs when the critical angle of attack is exceeded; angle, not speed, is the defining factor. Higher weight raises the stall speed. In a turn the load factor rises and stall speed increases by √n."
+    },
+    "whyItMatters": {
+      "tr": "Kalkış ve manevra sınırlarını anlamak için temeldir.",
+      "en": "This is essential for understanding take-off and manoeuvring limits."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Yatışta stall hızı neden artar?\"",
+      "en": "\"Why does stall speed increase in a turn?\""
+    },
+    "linkedQuestionIds": [
+      "pof-load-factor-calc",
+      "pof-stall-bank",
+      "pof-chord-line"
+    ],
+    "order": 2
+  },
+  {
+    "id": "db-pof-induced-drag",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "031 drag"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "flight-principles-performance",
+    "title": {
+      "tr": "İndüklenmiş sürüklenme",
+      "en": "Induced drag"
+    },
+    "body": {
+      "tr": "İndüklenmiş sürükleme kaldırmayla birlikte oluşur ve kaldırma katsayısının karesiyle artar. Uçuş hızı arttıkça azalır. Yüksek açıklık oranı bu sürüklenmeyi düşürür.",
+      "en": "Induced drag is produced by lift and grows with the square of the lift coefficient. It falls as speed increases. A high aspect ratio reduces it."
+    },
+    "whyItMatters": {
+      "tr": "Yakıt verimi ve uzun menzil uçuşunun temel konusudur.",
+      "en": "It is central to fuel efficiency and long-range flight."
+    },
+    "howAskedInInterview": {
+      "tr": "\"İndüklenmiş sürüklenme neye bağlıdır?\"",
+      "en": "\"What does induced drag depend on?\""
+    },
+    "linkedQuestionIds": [
+      "pof-induced-drag-cl-squared",
+      "pof-induced-drag-reduce",
+      "pof-aspect-ratio-calc"
+    ],
+    "order": 3
+  },
+  {
+    "id": "db-pof-min-drag",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "031 drag"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "flight-principles-performance",
+    "title": {
+      "tr": "Minimum sürükleme hızı",
+      "en": "Minimum drag speed"
+    },
+    "body": {
+      "tr": "Toplam sürükleme, parazit ve indüklenmiş sürüklemenin toplamıdır. Minimum toplam sürüklemede L/D en yüksektir; sakin havada bu, en iyi süzülme hızıdır.",
+      "en": "Total drag is the sum of parasite and induced drag. Total drag is minimum where L/D is highest; in still air that is the best glide speed."
+    },
+    "whyItMatters": {
+      "tr": "Motor arızası ve süzülme kararlarında kullanılır.",
+      "en": "Used in engine-failure and glide decisions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Minimum sürükleme hızında L/D neden en yüksektir?\"",
+      "en": "\"Why is L/D highest at minimum drag speed?\""
+    },
+    "linkedQuestionIds": [
+      "pof-min-drag-speed",
+      "pof-drag-sources",
+      "pof-induced-drag"
+    ],
+    "order": 4
+  },
+  {
+    "id": "db-pof-ground-effect",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "031 ground effect"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "flight-principles-performance",
+    "title": {
+      "tr": "Yer etkisi",
+      "en": "Ground effect"
+    },
+    "body": {
+      "tr": "Yer yakınında kanat sonundaki girdap azalır ve aşağı akış (downwash) bastırılır. Sonuç olarak indüklenmiş sürükleme düşer; kaldırma aynı açıda biraz artar. Etki kabaca kanat açıklığı kadar yükseklikte belirgindir.",
+      "en": "Near the ground the wingtip vortices and downwash are reduced. Induced drag falls and lift at the same angle increases slightly. The effect is noticeable up to about one wingspan of height."
+    },
+    "whyItMatters": {
+      "tr": "Kalkış ve iniş sırasında float ve hız kontrolünü açıklar.",
+      "en": "It explains float and speed control in take-off and landing."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Yer etkisi nedir ve sürüklemeye etkisi nedir?\"",
+      "en": "\"What is ground effect and how does it affect drag?\""
+    },
+    "linkedQuestionIds": [
+      "pof-ground-effect-induced",
+      "pof-downwash-behind-wing",
+      "pof-induced-drag-reduce"
+    ],
+    "order": 5
+  },
+  {
+    "id": "db-pof-ice",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "031 boundary layer"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "flight-principles-performance",
+    "title": {
+      "tr": "Buzlanma ve sınır tabaka",
+      "en": "Icing and the boundary layer"
+    },
+    "body": {
+      "tr": "Sınır tabaka, yüzey yakınındaki hız değişiminin olduğu katmandır; laminer ve türbülanslı olabilir. Kanat üzerindeki buz, hava akışını bozar, maksimum kaldırmayı düşürür ve stall hızını yükseltir.",
+      "en": "The boundary layer is the layer near the surface where speed changes; it can be laminar or turbulent. Ice on the wing disrupts airflow, reduces maximum lift and raises the stall speed."
+    },
+    "whyItMatters": {
+      "tr": "Kalkış öncesi buzdan arındırma kararının fiziksel temelidir.",
+      "en": "It is the physical basis of the pre-take-off de-icing decision."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Kanat üzerindeki buz stall hızını neden yükseltir?\"",
+      "en": "\"Why does ice on the wing raise the stall speed?\""
+    },
+    "linkedQuestionIds": [
+      "pof-ice-degrades-wing",
+      "pof-boundary-layer-types",
+      "pof-stagnation-point-alpha"
+    ],
+    "order": 6
+  },
+  {
+    "id": "db-pof-mach",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "031 compressibility"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "flight-principles-performance",
+    "title": {
+      "tr": "Mach sayısı ve Mcrit",
+      "en": "Mach number and Mcrit"
+    },
+    "body": {
+      "tr": "Mach sayısı, uçuş gerçek hızının ses hızına oranıdır. Kanat üzerinde yerel akış sesten hızlı olmaya başladığında Mcrit aşılmış olur ve dalga sürüklemesi oluşur.",
+      "en": "Mach number is true airspeed divided by the speed of sound. When local flow on the wing reaches supersonic speed, Mcrit is exceeded and wave drag appears."
+    },
+    "whyItMatters": {
+      "tr": "Yüksek irtifa kruvazörü ve hız sınırlarının temelidir.",
+      "en": "It is the basis for high-altitude cruise and speed limits."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Mcrit aşıldığında ne olur?\"",
+      "en": "\"What happens when Mcrit is exceeded?\""
+    },
+    "linkedQuestionIds": [
+      "pof-mach-number-calc",
+      "pof-mcrit-wave-drag",
+      "pof-ias-definition"
+    ],
+    "order": 7
+  },
+  {
+    "id": "db-pof-static-stability",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "031 stability"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "flight-principles-performance",
+    "title": {
+      "tr": "Statik kararlılık",
+      "en": "Static stability"
+    },
+    "body": {
+      "tr": "Pozitif statik kararlılıkta bir bozulmadan sonra uçak ilk durumuna dönme eğilimi gösterir. Kararlılık, ağırlık merkezi ile basınç merkezi arasındaki ilişkiye bağlıdır.",
+      "en": "With positive static stability an aircraft tends to return to its original state after a disturbance. Stability depends on the relationship between the centre of gravity and the centre of pressure."
+    },
+    "whyItMatters": {
+      "tr": "Pilotun kumanda girdisi ve trim ihtiyacını anlamak için gerekir.",
+      "en": "It is needed to understand control input and trim requirements."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Pozitif statik kararlılık ne demektir?\"",
+      "en": "\"What does positive static stability mean?\""
+    },
+    "linkedQuestionIds": [
+      "pof-static-stability-return",
+      "pof-centre-of-pressure",
+      "pof-yaw-control"
+    ],
+    "order": 8
+  },
+  {
+    "id": "db-pof-flaps",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "031 high-lift devices"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "flight-principles-performance",
+    "title": {
+      "tr": "Flap ve spoiler",
+      "en": "Flaps and spoilers"
+    },
+    "body": {
+      "tr": "Flaplar kaldırma katsayısını artırır, düşük hızda kaldırmayı sağlar; sürüklemeyi de artırır. Spoiler, iniş sonrası kaldırmayı azaltır ve frenlemeye yardım eder.",
+      "en": "Flaps increase the lift coefficient, allowing lift at lower speed, but also increase drag. Spoilers reduce lift after landing and assist braking."
+    },
+    "whyItMatters": {
+      "tr": "Kalkış ve iniş konfigürasyonlarının sorularında çıkar.",
+      "en": "Comes up in take-off and landing configuration questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Flap kalkışta neden kullanılır?\"",
+      "en": "\"Why are flaps used on take-off?\""
+    },
+    "linkedQuestionIds": [
+      "pof-flaps-takeoff",
+      "pof-spoiler-landing",
+      "pof-incidence-angle"
+    ],
+    "order": 9
+  },
+  {
+    "id": "db-pp-cg",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 mass and balance"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "flight-principles-performance",
+    "title": {
+      "tr": "Ağırlık merkezi ve MAC",
+      "en": "Centre of gravity and MAC"
+    },
+    "body": {
+      "tr": "CG, uçağın ağırlığının etkidiği noktadır ve MAC yüzdesi ile ifade edilir. CG arkaya kaydıkça boyuna kararlılık azalır; öne kaydıkça kumanda ihtiyacı ve stall hızı artar.",
+      "en": "CG is the point where the aircraft’s weight acts, expressed as a percentage of MAC. As CG moves aft, longitudinal stability falls; as it moves forward, control forces and stall speed rise."
+    },
+    "whyItMatters": {
+      "tr": "Yük planlaması ve trim hesaplarının temelidir.",
+      "en": "It is the basis for load planning and trim calculations."
+    },
+    "howAskedInInterview": {
+      "tr": "\"CG arkaya kayınca neden stabilite azalır?\"",
+      "en": "\"Why does stability fall as CG moves aft?\""
+    },
+    "linkedQuestionIds": [
+      "pp-cg-def",
+      "pp-aft-cg-stability",
+      "pp-percent-mac-calc"
+    ],
+    "order": 10
+  },
+  {
+    "id": "db-pp-mass-limits",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 mass limits"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "flight-principles-performance",
+    "title": {
+      "tr": "Kütle sınırları",
+      "en": "Mass limits"
+    },
+    "body": {
+      "tr": "MZFM, yakıt hariç maksimum kütledir. MTOM, kalkış için izin verilen maksimum kütledir. MLM ise iniş için izin verilen maksimum kütledir.",
+      "en": "MZFM is the maximum mass without usable fuel. MTOM is the maximum take-off mass. MLM is the maximum landing mass."
+    },
+    "whyItMatters": {
+      "tr": "Kalkış öncesi yük kontrolü sorularında doğrudan çıkar.",
+      "en": "Comes up directly in pre-take-off load checks."
+    },
+    "howAskedInInterview": {
+      "tr": "\"MZFM, MTOM ve MLM arasındaki fark nedir?\"",
+      "en": "\"What is the difference between MZFM, MTOM and MLM?\""
+    },
+    "linkedQuestionIds": [
+      "pp-mzfm-def",
+      "pp-mtom-def",
+      "pp-mlm-def"
+    ],
+    "order": 11
+  },
+  {
+    "id": "db-pp-takeoff",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 take-off performance"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "flight-principles-performance",
+    "title": {
+      "tr": "Kalkış performansı",
+      "en": "Take-off performance"
+    },
+    "body": {
+      "tr": "Baş rüzgârı kalkış yerden hızlanma mesafesini kısaltır; kuyruk rüzgârı uzatır. Pist eğimi yokuşsa kalkış mesafesi artar, inişse azalır. Flap konfigürasyonu da kalkış mesafesini etkiler.",
+      "en": "A headwind shortens the take-off ground roll; a tailwind lengthens it. An uphill runway increases take-off distance and a downhill slope reduces it. Flap configuration also affects distance."
+    },
+    "whyItMatters": {
+      "tr": "Kalkış ve performans sorularının en çok sorulan konusudur.",
+      "en": "It is among the most frequently asked take-off performance topics."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Baş rüzgâr kalkış mesafesini nasıl etkiler?\"",
+      "en": "\"How does a headwind affect take-off distance?\""
+    },
+    "linkedQuestionIds": [
+      "pp-headwind-takeoff",
+      "pp-flap-takeoff",
+      "pp-runway-slope"
+    ],
+    "order": 12
+  },
+  {
+    "id": "db-pp-climb",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 climb"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "flight-principles-performance",
+    "title": {
+      "tr": "Tırmanış ve menzil",
+      "en": "Climb and range"
+    },
+    "body": {
+      "tr": "En iyi tırmanma açısı Vx, en iyi tırmanma oranı Vy hızında elde edilir. Özgül menzil, yakıt başına kat edilen mesafedir. Dayanıklılık, yakıtla uçulabilecek toplam süredir.",
+      "en": "Best angle of climb is at Vx and best rate of climb at Vy. Specific range is distance per unit of fuel. Endurance is the total time that can be flown on the available fuel."
+    },
+    "whyItMatters": {
+      "tr": "Tırmanış profili ve yakıt planlamasında kullanılır.",
+      "en": "Used in climb profile and fuel planning."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Vx ile Vy arasındaki fark nedir?\"",
+      "en": "\"What is the difference between Vx and Vy?\""
+    },
+    "linkedQuestionIds": [
+      "pp-climb-gradient-calc",
+      "pp-sr-calc",
+      "pp-endurance-calc"
+    ],
+    "order": 13
+  },
+  {
+    "id": "db-al-chicago",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 ICAO"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "air-law-operations",
+    "title": {
+      "tr": "Chicago Sözleşmesi ve ICAO",
+      "en": "The Chicago Convention and ICAO"
+    },
+    "body": {
+      "tr": "Chicago Sözleşmesi 1944’te imzalandı ve ICAO’yu kurdu. ICAO standartlar ve tavsiye edilen uygulamalar (SARPs) yayımlar; ülkeler bunları ulusal mevzuata dönüştürür.",
+      "en": "The Chicago Convention was signed in 1944 and created ICAO. ICAO publishes Standards and Recommended Practices (SARPs), which states transpose into national rules."
+    },
+    "whyItMatters": {
+      "tr": "Hava hukukunun uluslararası zeminini açıklar.",
+      "en": "It explains the international basis of air law."
+    },
+    "howAskedInInterview": {
+      "tr": "\"ICAO’nun SARP’ları ne işe yarar?\"",
+      "en": "\"What are ICAO SARPs for?\""
+    },
+    "linkedQuestionIds": [
+      "al-chicago",
+      "al-icao-sarps",
+      "al-icao-hq"
+    ],
+    "order": 1
+  },
+  {
+    "id": "db-al-coa",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 aircraft certification"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "air-law-operations",
+    "title": {
+      "tr": "Uçuşa elverişlilik belgesi",
+      "en": "Certificate of airworthiness"
+    },
+    "body": {
+      "tr": "Uçuşa elverişlilik belgesi (CoA), uçağın uçuşa uygun olduğunu gösterir ve tescil devleti tarafından verilir. Belge olmadan uçağın uçuşu, koşullara bağlı olarak izin verilmez.",
+      "en": "The certificate of airworthiness (CoA) shows the aircraft is fit to fly and is issued by the state of registry. Without it the aircraft is not permitted to fly."
+    },
+    "whyItMatters": {
+      "tr": "Uçağın uçuşa hazır olduğunun ilk kanıtıdır.",
+      "en": "It is the first proof that the aircraft is ready to fly."
+    },
+    "howAskedInInterview": {
+      "tr": "\"CoA’yı kim verir ve olmadan uçuş yapılabilir mi?\"",
+      "en": "\"Who issues the CoA and can a flight be made without it?\""
+    },
+    "linkedQuestionIds": [
+      "al-coa-issuer",
+      "al-coa-required",
+      "al-nationality-registration"
+    ],
+    "order": 2
+  },
+  {
+    "id": "db-al-pic",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 PIC"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "air-law-operations",
+    "title": {
+      "tr": "Pilot in command yetkisi",
+      "en": "Pilot-in-command authority"
+    },
+    "body": {
+      "tr": "Uçuş komutanı (PIC), uçağın işletilmesi için nihai yetkiye sahiptir. Güvenliği etkileyen kararları alır ve gerektiğinde ATC talimatlarından ayrılabilir.",
+      "en": "The pilot in command (PIC) has final authority over the operation of the aircraft. They take safety decisions and may deviate from ATC instructions when required."
+    },
+    "whyItMatters": {
+      "tr": "Mülakatta sorumluluk ve karar hakkı sorularının temelidir.",
+      "en": "It is the basis of questions on responsibility and decision authority."
+    },
+    "howAskedInInterview": {
+      "tr": "\"PIC’in nihai yetkisi neyi kapsar?\"",
+      "en": "\"What does the PIC’s final authority cover?\""
+    },
+    "linkedQuestionIds": [
+      "al-pic-final-authority",
+      "op-commander",
+      "op-part1-aeroplanes"
+    ],
+    "order": 3
+  },
+  {
+    "id": "db-al-licences",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 licensing"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "air-law-operations",
+    "title": {
+      "tr": "Lisans ve tip yetkisi",
+      "en": "Licences and type rating"
+    },
+    "body": {
+      "tr": "Lisanslar, pilotun hangi uçakta ve hangi koşullarda uçabileceğini belirler. Tip yetkisi (type rating) olmadan ilgili tipte pilot olarak uçulamaz.",
+      "en": "Licences determine which aircraft and conditions a pilot may fly. Without a type rating the pilot may not act as pilot on that type."
+    },
+    "whyItMatters": {
+      "tr": "Kadro ve yetki sorularında sıkça karşımıza çıkar.",
+      "en": "Often appears in questions about crew qualification and authority."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Tip yetkisi olmadan hangi uçuş yapılamaz?\"",
+      "en": "\"Which flight is not possible without a type rating?\""
+    },
+    "linkedQuestionIds": [
+      "al-cpl-privilege",
+      "al-atpl-privilege",
+      "al-type-rating"
+    ],
+    "order": 4
+  },
+  {
+    "id": "db-al-medical",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 licensing"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "air-law-operations",
+    "title": {
+      "tr": "Tıbbi sertifika ve IFR yetki",
+      "en": "Medical certificate and IFR rating"
+    },
+    "body": {
+      "tr": "Pilot, geçerli tıbbi sertifikaya sahip olmalıdır. Aletli uçuş (IFR) için ayrıca IFR yetkisine ihtiyaç vardır. Uçuşa başlamadan önce belgeler uçakta bulundurulmalıdır.",
+      "en": "The pilot must hold a valid medical certificate. Instrument flight (IFR) additionally requires an IFR rating. Documents must be on board before flight."
+    },
+    "whyItMatters": {
+      "tr": "Uçuş öncesi uygunluk kontrolünün temelidir.",
+      "en": "It is the basis of pre-flight eligibility checks."
+    },
+    "howAskedInInterview": {
+      "tr": "\"IFR uçuş için hangi yetki gereklidir?\"",
+      "en": "\"Which rating is needed for IFR flight?\""
+    },
+    "linkedQuestionIds": [
+      "al-medical",
+      "al-ifr-rating",
+      "al-documents-onboard"
+    ],
+    "order": 5
+  },
+  {
+    "id": "db-al-sera",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 SERA"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "air-law-operations",
+    "title": {
+      "tr": "SERA ve seviyeler",
+      "en": "SERA and cruising levels"
+    },
+    "body": {
+      "tr": "SERA, Avrupa’daki hava kurallarını belirler. IFR’de manyetik rota 000–179 ise tek, 180–359 ise çift uçuş seviyesi kullanılır.",
+      "en": "SERA sets the rules of the air in Europe. Under IFR, a magnetic track of 000–179 uses odd flight levels and 180–359 uses even flight levels."
+    },
+    "whyItMatters": {
+      "tr": "Rota ve seviye seçimi sorularında temel kuraldır.",
+      "en": "It is the core rule for route and level choice questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Manyetik rota 090 ise hangi seviyeler kullanılır?\"",
+      "en": "\"Which levels are used for a magnetic track of 090?\""
+    },
+    "linkedQuestionIds": [
+      "al-sera",
+      "al-territorial",
+      "al-cruising-levels"
+    ],
+    "order": 6
+  },
+  {
+    "id": "db-al-flightplan",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 flight plan"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "air-law-operations",
+    "title": {
+      "tr": "Uçuş planı kapatma",
+      "en": "Closing the flight plan"
+    },
+    "body": {
+      "tr": "Uçuş planı iniş sonrası ilgili hava trafik servisine kapatılmalıdır. Kapatılmadığında arama-kurtarma süreci başlatılabilir.",
+      "en": "The flight plan must be closed with the air traffic service after landing. If it is not closed, a search and rescue process may be initiated."
+    },
+    "whyItMatters": {
+      "tr": "Operasyonel sorumluluk ve güvenlik süreçlerinin parçasıdır.",
+      "en": "It is part of operational responsibility and safety processes."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Uçuş planını neden kapatmak gerekir?\"",
+      "en": "\"Why must the flight plan be closed?\""
+    },
+    "linkedQuestionIds": [
+      "al-flight-plan-close",
+      "al-time-check",
+      "al-atc-clearance"
+    ],
+    "order": 7
+  },
+  {
+    "id": "db-al-lost-comms",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 communications failure"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "air-law-operations",
+    "title": {
+      "tr": "Telsiz kaybı",
+      "en": "Loss of radio communication"
+    },
+    "body": {
+      "tr": "Telsiz kaybında pilot, transponderı 7600 koduna ayarlar ve ICAO prosedürüne göre hareket eder. ATC, son onaylanan izne ve planlanan rotaya göre uçağa yol açar.",
+      "en": "On radio failure the pilot squawks 7600 and follows the ICAO procedure. ATC assumes the aircraft will follow the last acknowledged clearance and the flight plan."
+    },
+    "whyItMatters": {
+      "tr": "Acil durum ve iletişim sorularında sıkça sorulur.",
+      "en": "Frequently asked in emergency and communication questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Telsiz kaybında hangi transponder kodu kullanılır?\"",
+      "en": "\"Which transponder code is used on radio failure?\""
+    },
+    "linkedQuestionIds": [
+      "al-lost-comms",
+      "al-green-light",
+      "al-atc-clearance"
+    ],
+    "order": 8
+  },
+  {
+    "id": "db-al-passenger",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 liability"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "air-law-operations",
+    "title": {
+      "tr": "Yolcu sorumluluğu",
+      "en": "Passenger liability"
+    },
+    "body": {
+      "tr": "Montreal Sözleşmesi, uluslararası taşımada yolcu ölüm ve yaralanmalarında taşıyıcının sorumluluğunu düzenler. Bu sorumluluk, taşıyıcının kusur gösterilmesine bağlı olmayan sınırlar içerir.",
+      "en": "The Montreal Convention regulates the carrier’s liability for death and injury of passengers in international carriage. The liability includes limits that do not depend on proving fault."
+    },
+    "whyItMatters": {
+      "tr": "Hukuki sorumluluk sorularının temel kaynağıdır.",
+      "en": "It is the main source for legal liability questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Montreal Sözleşmesi neyi düzenler?\"",
+      "en": "\"What does the Montreal Convention regulate?\""
+    },
+    "linkedQuestionIds": [
+      "al-liability-passenger",
+      "al-montreal-convention",
+      "al-bilateral"
+    ],
+    "order": 9
+  },
+  {
+    "id": "db-op-rvr",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 RVR"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "air-law-operations",
+    "title": {
+      "tr": "RVR ve meteorolojik görüş",
+      "en": "RVR and meteorological visibility"
+    },
+    "body": {
+      "tr": "Meteorolojik görüş hava şartlarını tanımlar; RVR ise pist boyunca pilotun görebildiği mesafedir ve metre ile verilir. İniş minimumları RVR değerlerine göre belirlenir.",
+      "en": "Meteorological visibility describes the weather; RVR is the distance along the runway a pilot can see, reported in metres. Landing minima are set using RVR values."
+    },
+    "whyItMatters": {
+      "tr": "Hava şartı ve minimum kararlarında her gün kullanılır.",
+      "en": "Used every day in weather and minima decisions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"RVR ile meteorolojik görüş arasındaki fark nedir?\"",
+      "en": "\"What is the difference between RVR and meteorological visibility?\""
+    },
+    "linkedQuestionIds": [
+      "op-rvr",
+      "op-rvr-metres",
+      "op-rvr-classes"
+    ],
+    "order": 10
+  },
+  {
+    "id": "db-op-minima",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 approach minima"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "air-law-operations",
+    "title": {
+      "tr": "İniş minimumları",
+      "en": "Approach minima"
+    },
+    "body": {
+      "tr": "Karar yüksekliği (DH) ve karar irtifası (DA/H) minimumları, bir yaklaşmanın devam edilip edilemeyeceğini belirler. LVO, düşük görüş operasyonlarını ifade eder.",
+      "en": "Decision height (DH) and decision altitude/height (DA/H) minima determine whether an approach can continue. LVO stands for low visibility operations."
+    },
+    "whyItMatters": {
+      "tr": "Yaklaşma kararı ve operasyonel güvenlik sorularında çıkar.",
+      "en": "Comes up in approach decision and operational safety questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"DA/H ve LVO ne anlama gelir?\"",
+      "en": "\"What do DA/H and LVO mean?\""
+    },
+    "linkedQuestionIds": [
+      "op-ifr-minima",
+      "op-minima-table-navaids",
+      "op-lvo-def"
+    ],
+    "order": 11
+  },
+  {
+    "id": "db-op-acas",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 warning systems"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "air-law-operations",
+    "title": {
+      "tr": "ACAS ve GPWS uyarıları",
+      "en": "ACAS and GPWS alerts"
+    },
+    "body": {
+      "tr": "ACAS (TCAS), çarpışma riskine karşı trafik bilgisi ve çözüm tavsiyesi verir. GPWS, yer yaklaşma uyarısı verir; “PULL UP” gibi uyarılarda derhal kaçınma manevrası gerekir.",
+      "en": "ACAS (TCAS) gives traffic information and resolution advisories against collision risk. GPWS gives terrain warnings; alerts such as “PULL UP” require an immediate avoidance manoeuvre."
+    },
+    "whyItMatters": {
+      "tr": "Uyarı sistemlerine tepki sorularında sıkça sorulur.",
+      "en": "Often asked in questions about responses to warning systems."
+    },
+    "howAskedInInterview": {
+      "tr": "\"ACAS çözüm tavsiyesi geldiğinde ne yapılır?\"",
+      "en": "\"What is done when an ACAS resolution advisory is received?\""
+    },
+    "linkedQuestionIds": [
+      "op-acas",
+      "op-gpws",
+      "op-ground-prox-reaction"
+    ],
+    "order": 12
+  },
+  {
+    "id": "db-op-mel",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 MEL and alternates"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "air-law-operations",
+    "title": {
+      "tr": "MEL ve alternatif havalimanı",
+      "en": "MEL and alternate airport"
+    },
+    "body": {
+      "tr": "MEL, bir ekipman arızası ile sefer yapılabilmesine izin veren listedir. MMEL ana listedir. Alternatif havalimanı, uçuşun planlanan varışında iniş yapılamadığında seçilir ve yakıt planına dahil edilir.",
+      "en": "The MEL lists equipment that may be inoperative for dispatch. The MMEL is the master list. An alternate airport is chosen if landing at the planned destination is not possible and is included in fuel planning."
+    },
+    "whyItMatters": {
+      "tr": "Operasyonel karar ve yakıt planlaması sorularının bağlantısıdır.",
+      "en": "It links operational decisions with fuel planning questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Alternatif havalimanı yakıt planına nasıl dahil edilir?\"",
+      "en": "\"How is an alternate airport included in fuel planning?\""
+    },
+    "linkedQuestionIds": [
+      "op-mel-mmel",
+      "op-alternate",
+      "op-flight-time"
+    ],
+    "order": 13
+  },
+  {
+    "id": "db-hp-hypoxia",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 hypoxia"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "human-performance-crm",
+    "title": {
+      "tr": "Hipoksi ve eşikler",
+      "en": "Hypoxia and thresholds"
+    },
+    "body": {
+      "tr": "Hipoksi, dokuların yeterli oksijen alamamasıdır. Yükseklik arttıkça belirtiler erken ve belirsiz ortaya çıkar; bu yüzden pilot belirtileri tanımayı öğrenmelidir.",
+      "en": "Hypoxia is inadequate oxygen supply to tissues. As altitude increases, symptoms appear early and are vague, so pilots must learn to recognise them."
+    },
+    "whyItMatters": {
+      "tr": "Yüksek irtifa uçuşlarında güvenlik prosedürünün temelidir.",
+      "en": "It is the basis of high-altitude safety procedures."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Hipoksinin belirtileri neden geç fark edilir?\"",
+      "en": "\"Why are hypoxia symptoms noticed late?\""
+    },
+    "linkedQuestionIds": [
+      "hp-hypoxia-reaction-threshold",
+      "hp-hypoxia-critical-threshold",
+      "hp-hypoxia-above-10000"
+    ],
+    "order": 1
+  },
+  {
+    "id": "db-hp-tuc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 TUC"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "human-performance-crm",
+    "title": {
+      "tr": "Faydalı bilinç süresi (TUC)",
+      "en": "Time of useful consciousness (TUC)"
+    },
+    "body": {
+      "tr": "TUC, oksijensiz kalındığında pilotun görev yapabildiği süredir ve irtifa arttıkça kısalır. Basınç kaybında ilk yapılacak iş maskeyi takmak ve irtifayı düşürmektir.",
+      "en": "TUC is the time a pilot can perform tasks without oxygen, and it shortens as altitude increases. After a depressurisation the first action is to don the mask and descend."
+    },
+    "whyItMatters": {
+      "tr": "Basınç kaybı senaryolarında hızlı karar gerektirir.",
+      "en": "It requires fast decisions in depressurisation scenarios."
+    },
+    "howAskedInInterview": {
+      "tr": "\"TUC yükseklikle nasıl değişir?\"",
+      "en": "\"How does TUC change with altitude?\""
+    },
+    "linkedQuestionIds": [
+      "hp-tuc-definition",
+      "hp-tuc-30000-ft",
+      "hp-cabin-depressurisation-action"
+    ],
+    "order": 2
+  },
+  {
+    "id": "db-hp-hyperv",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 hyperventilation"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "human-performance-crm",
+    "title": {
+      "tr": "Hiperventilasyon",
+      "en": "Hyperventilation"
+    },
+    "body": {
+      "tr": "Stres ve kaygı, hızlı ve derin nefes almaya yol açabilir; bu hiperventilasyondur. Kan karbondioksit dengesi bozulur ve baş dönmesi gibi belirtiler görülür. Yavaş nefes almak düzeltir.",
+      "en": "Stress and anxiety can cause fast, deep breathing, which is hyperventilation. The carbon dioxide balance is disturbed and symptoms such as dizziness appear. Slow breathing corrects it."
+    },
+    "whyItMatters": {
+      "tr": "Acil durum ve yüksek stres altında karar verme konusunda çıkar.",
+      "en": "Comes up in emergency and high-stress decision-making."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Hiperventilasyon nasıl düzeltilir?\"",
+      "en": "\"How is hyperventilation corrected?\""
+    },
+    "linkedQuestionIds": [
+      "hp-hyperventilation-cause",
+      "hp-hyperventilation-slow-breathing",
+      "hp-carbon-monoxide-effect"
+    ],
+    "order": 3
+  },
+  {
+    "id": "db-hp-dcs",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 DCS"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "human-performance-crm",
+    "title": {
+      "tr": "Dekompresyon hastalığı",
+      "en": "Decompression sickness"
+    },
+    "body": {
+      "tr": "Dekompresyon hastalığı, yüksek irtifada veya dalıştan sonra vücuttaki çözünmüş gazların kabarcık oluşturmasıyla ortaya çıkar. Belirtiler saatler sonra da görülebilir.",
+      "en": "Decompression sickness occurs when dissolved gases form bubbles in the body after rapid pressure reduction. Symptoms can appear hours later."
+    },
+    "whyItMatters": {
+      "tr": "Uçuş öncesi dalış ve irtifa kısıtlarını açıklar.",
+      "en": "It explains pre-flight restrictions after diving and altitude exposure."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Dekompresyon hastalığı belirtileri ne zaman görülür?\"",
+      "en": "\"When do decompression sickness symptoms appear?\""
+    },
+    "linkedQuestionIds": [
+      "hp-dcs-24h-symptoms",
+      "hp-gas-phases",
+      "hp-cabin-low-humidity"
+    ],
+    "order": 4
+  },
+  {
+    "id": "db-hp-vision",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 vision"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "human-performance-crm",
+    "title": {
+      "tr": "Gece görüşü",
+      "en": "Night vision"
+    },
+    "body": {
+      "tr": "Gece görüşü çubuk hücrelerine dayanır. Çubuklar düşük ışıkta etkilidir ve renk algılamaz. Kör nokta ve doğrudan bakış dikkat dağıtabilir; gece uçuşunda bakışı hareket ettirmek yardımcı olur.",
+      "en": "Night vision depends on rod cells, which work in low light and do not detect colour. The blind spot and direct gaze can mislead; moving the gaze helps at night."
+    },
+    "whyItMatters": {
+      "tr": "Gece uçuşu ve trafik tespiti sorularında kullanılır.",
+      "en": "Used in night flying and traffic detection questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Gece görüşünü etkileyen faktörler nelerdir?\"",
+      "en": "\"What factors affect night vision?\""
+    },
+    "linkedQuestionIds": [
+      "hp-rod-cell-function",
+      "hp-blind-spot-traffic",
+      "hp-night-vision-factors"
+    ],
+    "order": 5
+  },
+  {
+    "id": "db-hp-swiss",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 CRM"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "human-performance-crm",
+    "title": {
+      "tr": "Swiss cheese modeli",
+      "en": "Swiss cheese model"
+    },
+    "body": {
+      "tr": "Swiss cheese modeli, kazaların birden fazla savunma katmanındaki deliklerin aynı anda hizalanmasıyla oluştuğunu söyler. Her katman bir hata engelleyici görevi görür.",
+      "en": "The Swiss cheese model says accidents occur when holes in several defence layers line up. Each layer acts as a barrier against errors."
+    },
+    "whyItMatters": {
+      "tr": "CRM ve olay analizi sorularının temel modelidir.",
+      "en": "It is the core model in CRM and incident analysis questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Swiss cheese modelinde delikler ne anlama gelir?\"",
+      "en": "\"What do the holes mean in the Swiss cheese model?\""
+    },
+    "linkedQuestionIds": [
+      "hp-swiss-cheese-model",
+      "hp-reason-five-components",
+      "hp-tem-components"
+    ],
+    "order": 6
+  },
+  {
+    "id": "db-hp-just",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 culture"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "human-performance-crm",
+    "title": {
+      "tr": "Adil kültür",
+      "en": "Just culture"
+    },
+    "body": {
+      "tr": "Adil kültürde hatalar öğrenme fırsatı sayılır; kasıtlı ihlaller ise ayrı değerlendirilir. Cezalandırıcı kültür bildirimi azaltır ve güvenliği zayıflatır.",
+      "en": "In a just culture errors are treated as learning opportunities; deliberate violations are assessed separately. A punitive culture reduces reporting and weakens safety."
+    },
+    "whyItMatters": {
+      "tr": "Ekip içi hata bildirimi ve liderlik sorularında çıkar.",
+      "en": "Comes up in questions on team error reporting and leadership."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Adil kültürle cezalandırıcı kültür arasındaki fark nedir?\"",
+      "en": "\"What is the difference between a just culture and a punitive culture?\""
+    },
+    "linkedQuestionIds": [
+      "hp-just-vs-nonpunitive",
+      "hp-open-vs-closed-culture",
+      "hp-hazardous-attitude-leadership"
+    ],
+    "order": 7
+  },
+  {
+    "id": "db-hp-automation",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 automation"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "human-performance-crm",
+    "title": {
+      "tr": "Otomasyon ve tatminsizlik",
+      "en": "Automation and complacency"
+    },
+    "body": {
+      "tr": "Otomasyon yükü azaltır ama durumsal farkındalığı düşürebilir; pilot sistemi izlemeyi bırakabilir. Tatminsizlik (complacency), tekrarlanan güvenli deneyimlerden doğar.",
+      "en": "Automation reduces workload but can lower situational awareness, as the pilot may stop monitoring. Complacency grows from repeated safe experiences."
+    },
+    "whyItMatters": {
+      "tr": "Modern uçuş güverte yönetimi sorularının temelidir.",
+      "en": "It is the basis of modern flight deck management questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Otomasyonun ironisi nedir?\"",
+      "en": "\"What is the irony of automation?\""
+    },
+    "linkedQuestionIds": [
+      "hp-complacency-definition",
+      "hp-automation-ironies",
+      "hp-habituation-safety"
+    ],
+    "order": 8
+  },
+  {
+    "id": "db-hp-fatigue",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 fatigue"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "human-performance-crm",
+    "title": {
+      "tr": "Yorgunluk ve FRMS",
+      "en": "Fatigue and FRMS"
+    },
+    "body": {
+      "tr": "Yorgunluk akut veya kronik olabilir. Yorgunluk yönetim sistemi (FRMS), yorgunluk riskini veri ve sürekli iyileştirmeyle izler. Uyku kalitesi ve dinlenme süresi performansı doğrudan etkiler.",
+      "en": "Fatigue can be acute or chronic. A Fatigue Risk Management System (FRMS) monitors fatigue risk through data and continuous improvement. Sleep quality and rest directly affect performance."
+    },
+    "whyItMatters": {
+      "tr": "Uçuş ve dinlenme süresi kısıtlarının gerekçesidir.",
+      "en": "It is the rationale behind flight time and rest limits."
+    },
+    "howAskedInInterview": {
+      "tr": "\"FRMS ne işe yarar?\"",
+      "en": "\"What is an FRMS for?\""
+    },
+    "linkedQuestionIds": [
+      "hp-fatigue-types",
+      "hp-frms-definition",
+      "hp-sensory-threshold"
+    ],
+    "order": 9
+  },
+  {
+    "id": "db-hp-radiation",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 environment"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "human-performance-crm",
+    "title": {
+      "tr": "Yüksek irtifada ozon ve radyasyon",
+      "en": "Ozone and radiation at altitude"
+    },
+    "body": {
+      "tr": "Yüksek irtifada kozmik ve güneş radyasyonu artar; ozon de belirli enlem ve irtifalarda birikebilir. Bu etkiler yolcu ve mürettebat için sınırlı ve yönetilebilir maruziyettir.",
+      "en": "Cosmic and solar radiation increase at altitude, and ozone can accumulate at certain latitudes and heights. These exposures are limited and managed for passengers and crew."
+    },
+    "whyItMatters": {
+      "tr": "Uçuş planlaması ve sağlık sınırları sorularında çıkar.",
+      "en": "Comes up in flight planning and health limit questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Yüksek irtifada hangi çevresel risk artar?\"",
+      "en": "\"Which environmental risk increases at altitude?\""
+    },
+    "linkedQuestionIds": [
+      "hp-ozone-high-altitude",
+      "hp-sun-storm-radiation",
+      "hp-acceleration-circulation"
+    ],
+    "order": 10
+  },
+  {
+    "id": "db-hp-tem",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 TEM"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "human-performance-crm",
+    "title": {
+      "tr": "Hata yönetimi (TEM)",
+      "en": "Threat and error management (TEM)"
+    },
+    "body": {
+      "tr": "TEM, tehditleri ve hataları tanımlayıp yönetmeyi amaçlar. Tehdit, uçuşu olumsuz etkileyebilecek dış durumdur; hata ise pilotun yaptığı istenmeyen eylemdir.",
+      "en": "TEM aims to identify and manage threats and errors. A threat is an external condition that can degrade the flight; an error is an unintended action by the crew."
+    },
+    "whyItMatters": {
+      "tr": "CRM değerlendirmesinde ve mülakatta sıkça sorulur.",
+      "en": "Frequently asked in CRM assessment and interviews."
+    },
+    "howAskedInInterview": {
+      "tr": "\"TEM’de tehdit ile hata arasındaki fark nedir?\"",
+      "en": "\"What is the difference between a threat and an error in TEM?\""
+    },
+    "linkedQuestionIds": [
+      "hp-tem-components",
+      "hp-reason-five-components",
+      "hp-hazardous-attitude-leadership"
+    ],
+    "order": 11
+  },
+  {
+    "id": "db-hp-attitude",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 attitudes"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "human-performance-crm",
+    "title": {
+      "tr": "Tehlikeli tutumlar",
+      "en": "Hazardous attitudes"
+    },
+    "body": {
+      "tr": "Tehlikeli tutumlar, pilotun riskli kararlara yönelmesine yol açan düşünce kalıplarıdır. Karşı tutumlar bu düşünceleri nötrleyen, güvenli davranışlara yönelten ifadelerdir.",
+      "en": "Hazardous attitudes are thought patterns that push a pilot toward risky decisions. Counter-attitudes are statements that neutralise these thoughts and lead to safer behaviour."
+    },
+    "whyItMatters": {
+      "tr": "Kişisel ve ekip liderliği sorularında kendinizi değerlendirmenize yardım eder.",
+      "en": "It helps you assess yourself in personal and team leadership questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Tehlikeli tutum nedir ve karşı tutum ne işe yarar?\"",
+      "en": "\"What is a hazardous attitude and what is a counter-attitude for?\""
+    },
+    "linkedQuestionIds": [
+      "hp-hazardous-attitude-leadership",
+      "hp-gas-phases",
+      "hp-just-vs-nonpunitive"
+    ],
+    "order": 12
+  },
+  {
+    "id": "db-hp-sensory",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 perception"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "human-performance-crm",
+    "title": {
+      "tr": "Duyusal eşik ve algı",
+      "en": "Sensory threshold and perception"
+    },
+    "body": {
+      "tr": "Duyusal eşik, bir uyaranın algılanabilmesi için gereken minimum şiddettir. Pilot, uzun süre değişmeyen uyaranlara alışabilir ve önemli değişiklikleri kaçırabilir.",
+      "en": "The sensory threshold is the minimum stimulus intensity needed to be perceived. A pilot can habituate to unchanging stimuli and miss important changes."
+    },
+    "whyItMatters": {
+      "tr": "Algı hatası ve durumsal farkındalık sorularının temeli.",
+      "en": "The basis of questions on perception errors and situational awareness."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Alışkanlık algıyı nasıl etkiler?\"",
+      "en": "\"How does habituation affect perception?\""
+    },
+    "linkedQuestionIds": [
+      "hp-sensory-threshold",
+      "hp-habituation-safety",
+      "hp-night-vision-factors"
+    ],
+    "order": 13
+  },
+  {
+    "id": "db-mix-fog",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 fog; 070 RVR"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "interview-mixed",
+    "title": {
+      "tr": "Sis oluşumu ve pilot kararı",
+      "en": "Fog formation and the pilot decision"
+    },
+    "body": {
+      "tr": "Radyasyon sisi açık ve rüzgârsız gecelerde oluşur; hava çiğ noktasına soğur. Sabah kalkışında görüş minimumlarını ve RVR’yi birlikte kontrol edersin.",
+      "en": "Radiation fog forms on clear, calm nights as air cools to its dew point. For a morning departure, check visibility minima and RVR together."
+    },
+    "whyItMatters": {
+      "tr": "Hava durumu ve operasyon kararlarını bir arada gösterir.",
+      "en": "It shows weather and operational decisions together."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Sabah sisinde kalkış kararını hangi verilerle verirsin?\"",
+      "en": "\"Which data do you use for a morning fog departure decision?\""
+    },
+    "linkedQuestionIds": [
+      "met-radiation-fog-conditions",
+      "op-rvr",
+      "op-ifr-minima"
+    ],
+    "order": 1
+  },
+  {
+    "id": "db-mix-dew",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 humidity"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "interview-mixed",
+    "title": {
+      "tr": "Çiğ noktası ve bağıl nem",
+      "en": "Dew point and relative humidity"
+    },
+    "body": {
+      "tr": "Çiğ noktası ile sıcaklık arasındaki fark küçüldükçe bağıl nem artar. Fark sıfır olduğunda hava doygundur ve sis ya da bulut oluşabilir.",
+      "en": "As the gap between temperature and dew point shrinks, relative humidity rises. At zero gap the air is saturated and fog or cloud can form."
+    },
+    "whyItMatters": {
+      "tr": "Her meteoroloji sorusunun temel değişkenidir.",
+      "en": "It is the basic variable in every meteorology question."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Sıcaklık ile çiğ noktası eşitlenince ne olur?\"",
+      "en": "\"What happens when temperature equals the dew point?\""
+    },
+    "linkedQuestionIds": [
+      "met-dew-point-definition",
+      "met-rh-dewpoint-gap",
+      "met-rh-temp-relation"
+    ],
+    "order": 2
+  },
+  {
+    "id": "db-mix-nm",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 units"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "interview-mixed",
+    "title": {
+      "tr": "Deniz mili ve enlem",
+      "en": "Nautical mile and latitude"
+    },
+    "body": {
+      "tr": "Bir deniz mili 1 852 metredir ve enlemde 1° yaklaşık 60 deniz miline karşılık gelir. Mesafe hesaplarında bu ilişki kolaylık sağlar.",
+      "en": "A nautical mile is 1 852 metres and one degree of latitude is about 60 nautical miles. This relation simplifies distance calculations."
+    },
+    "whyItMatters": {
+      "tr": "Navigasyon sorularında birimler sürekli kullanılır.",
+      "en": "Units are used constantly in navigation questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Bir deniz mili kaç metredir?\"",
+      "en": "\"How many metres is one nautical mile?\""
+    },
+    "linkedQuestionIds": [
+      "gn-nm-metres",
+      "gn-lat-diff-distance-calc",
+      "rn-speed-nm"
+    ],
+    "order": 3
+  },
+  {
+    "id": "db-mix-dme",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 DME"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "interview-mixed",
+    "title": {
+      "tr": "DME eğik mesafe",
+      "en": "DME slant range"
+    },
+    "body": {
+      "tr": "DME, uçağın yer istasyonuna olan eğik mesafesini ölçer. Eğik mesafe, yüksekliğe bağlı olarak yer mesafesinden büyüktür; yer mesafesine çevirmek için irtifa gerekir.",
+      "en": "DME measures the slant range to the ground station. Slant range is larger than ground distance and altitude is needed to convert it."
+    },
+    "whyItMatters": {
+      "tr": "Konum hattı ve mesafe kavramlarının birleşimidir.",
+      "en": "It combines position lines and distance concepts."
+    },
+    "howAskedInInterview": {
+      "tr": "\"DME eğik mesafesi yer mesafesine nasıl çevrilir?\"",
+      "en": "\"How is DME slant range converted to ground distance?\""
+    },
+    "linkedQuestionIds": [
+      "rn-dme-slant",
+      "rn-dme-ground-calc",
+      "rn-vor-band"
+    ],
+    "order": 4
+  },
+  {
+    "id": "db-mix-lift",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "031 + 070"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "interview-mixed",
+    "title": {
+      "tr": "Kaldırma ve hız",
+      "en": "Lift and speed"
+    },
+    "body": {
+      "tr": "Kaldırma, hızın karesi ile artar. Kalkış ve iniş hızları ağırlık, konfigürasyon ve yoğunluğa bağlıdır. Stall hızı, kritik hücum açısının aşıldığı hızdır.",
+      "en": "Lift increases with the square of speed. Take-off and landing speeds depend on weight, configuration and density. Stall speed is the speed at which the critical angle of attack is exceeded."
+    },
+    "whyItMatters": {
+      "tr": "Uçuş fiziği ve performans sorularının ortak noktasıdır.",
+      "en": "It is the common point of flight physics and performance questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Stall hızı ağırlıkla nasıl değişir?\"",
+      "en": "\"How does stall speed change with weight?\""
+    },
+    "linkedQuestionIds": [
+      "pof-lift-calc",
+      "pof-stall-bank",
+      "pp-mtom-def"
+    ],
+    "order": 5
+  },
+  {
+    "id": "db-mix-crosswind",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 wind"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "interview-mixed",
+    "title": {
+      "tr": "Yan rüzgâr",
+      "en": "Crosswind"
+    },
+    "body": {
+      "tr": "Yan rüzgâr, pistin eksenine dik bileşenidir ve kontrol gerektirir. Maksimum yan rüzgâr, uçağın ve pilotun güvenle kontrol edebildiği sınırdır.",
+      "en": "Crosswind is the component perpendicular to the runway centreline and requires control. Maximum crosswind is the limit the aircraft and pilot can control safely."
+    },
+    "whyItMatters": {
+      "tr": "Kalkış ve iniş kararı sorularında hemen çıkar.",
+      "en": "Comes up immediately in take-off and landing decision questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Yan rüzgâr bileşeni nasıl hesaplanır?\"",
+      "en": "\"How is the crosswind component calculated?\""
+    },
+    "linkedQuestionIds": [
+      "pp-crosswind-calc",
+      "pp-max-crosswind",
+      "pp-headwind-calc"
+    ],
+    "order": 6
+  },
+  {
+    "id": "db-mix-safelife",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 structural design"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "interview-mixed",
+    "title": {
+      "tr": "Güvenli ömür ve bakım",
+      "en": "Safe life and maintenance"
+    },
+    "body": {
+      "tr": "Güvenli ömürlü parçalar tanımlı çevrim veya saat sonunda değiştirilir. Bu, yorulma çatlağı oluşmadan önce uygulanan bir önlemdir ve bakım programının parçasıdır.",
+      "en": "Safe-life parts are replaced after a defined number of cycles or hours. This precaution acts before fatigue cracks develop and is part of the maintenance programme."
+    },
+    "whyItMatters": {
+      "tr": "Bakım ve yapısal güvenlik sorularında karşımıza çıkar.",
+      "en": "Comes up in maintenance and structural safety questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Güvenli ömür parçaları neden değiştirilir?\"",
+      "en": "\"Why are safe-life parts replaced?\""
+    },
+    "linkedQuestionIds": [
+      "agk-safe-life",
+      "agk-fatigue",
+      "agk-fail-safe"
+    ],
+    "order": 7
+  },
+  {
+    "id": "db-mix-antiskid",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 brakes"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "interview-mixed",
+    "title": {
+      "tr": "Anti-skid ve fren",
+      "en": "Anti-skid and brakes"
+    },
+    "body": {
+      "tr": "Anti-skid, frenleme sırasında tekerlek kilitlenmesini önler. Tekerlek hızını izleyerek fren basıncını ayarlar ve pistte kontrolü korur.",
+      "en": "Anti-skid prevents wheel lock-up during braking. It monitors wheel speed and adjusts brake pressure to keep control on the runway."
+    },
+    "whyItMatters": {
+      "tr": "İniş sonrası frenleme ve kayma sorularında çıkar.",
+      "en": "Comes up in post-landing braking and skid questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Anti-skid sistemi neyi izler?\"",
+      "en": "\"What does the anti-skid system monitor?\""
+    },
+    "linkedQuestionIds": [
+      "agk-antiskid",
+      "agk-autobrake",
+      "agk-tyre-speed"
+    ],
+    "order": 8
+  },
+  {
+    "id": "db-mix-hypoxia",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 hypoxia"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "interview-mixed",
+    "title": {
+      "tr": "Hipoksi ve güvenlik",
+      "en": "Hypoxia and safety"
+    },
+    "body": {
+      "tr": "Hipoksi belirtileri yavaş ve sinsi gelişebilir. Yüksek irtifada hızlı irtifa düşürme ve oksijen kullanımı temel önlemdir.",
+      "en": "Hypoxia symptoms can develop slowly and insidiously. At altitude, rapid descent and oxygen use are the basic measures."
+    },
+    "whyItMatters": {
+      "tr": "İnsan performansı ve acil durum sorularının ortak noktasıdır.",
+      "en": "It is the common point of human performance and emergency questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Hipoksiye karşı ilk önlem nedir?\"",
+      "en": "\"What is the first measure against hypoxia?\""
+    },
+    "linkedQuestionIds": [
+      "hp-hypoxia-critical-threshold",
+      "hp-cabin-depressurisation-action",
+      "hp-tuc-definition"
+    ],
+    "order": 9
+  },
+  {
+    "id": "db-mix-icao",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "010 ICAO"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "interview-mixed",
+    "title": {
+      "tr": "ICAO ve SARP",
+      "en": "ICAO and SARPs"
+    },
+    "body": {
+      "tr": "ICAO, uluslararası hava taşımacılığının standartlarını belirler. SARP’lar ülkelerin mevzuatına aktarılır ve uygulanır.",
+      "en": "ICAO sets standards for international air transport. SARPs are transposed into national regulations and applied."
+    },
+    "whyItMatters": {
+      "tr": "Her hava hukuku sorusunun uluslararası zemini.",
+      "en": "The international basis of every air law question."
+    },
+    "howAskedInInterview": {
+      "tr": "\"ICAO SARP’ları ülkelere nasıl uygulanır?\"",
+      "en": "\"How are ICAO SARPs applied by states?\""
+    },
+    "linkedQuestionIds": [
+      "al-chicago",
+      "al-icao-sarps",
+      "al-competent-authority"
+    ],
+    "order": 10
+  },
+  {
+    "id": "db-mix-crm",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "040 CRM"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "interview-mixed",
+    "title": {
+      "tr": "CRM ve ekip iletişimi",
+      "en": "CRM and team communication"
+    },
+    "body": {
+      "tr": "CRM, ekip içinde iletişim, liderlik ve karar verme becerilerini geliştirir. Etkili iletişim, hataların erken fark edilmesini ve düzeltilmesini sağlar.",
+      "en": "CRM develops communication, leadership and decision-making within the team. Effective communication allows errors to be noticed and corrected early."
+    },
+    "whyItMatters": {
+      "tr": "Mülakatta ekip çalışması ve liderlik sorularının temelidir.",
+      "en": "It is the basis of teamwork and leadership questions in interviews."
+    },
+    "howAskedInInterview": {
+      "tr": "\"Etkili ekip iletişimi neden önemlidir?\"",
+      "en": "\"Why is effective team communication important?\""
+    },
+    "linkedQuestionIds": [
+      "hp-swiss-cheese-model",
+      "hp-tem-components",
+      "hp-open-vs-closed-culture"
+    ],
+    "order": 11
+  },
+  {
+    "id": "db-mix-pof-cg",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 + 031"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "themeId": "interview-mixed",
+    "title": {
+      "tr": "Ağırlık merkezi ve kararlılık",
+      "en": "Centre of gravity and stability"
+    },
+    "body": {
+      "tr": "CG arkaya kaydıkça boyuna kararlılık azalır. Kütle ve denge kontrolü yapılmadan kalkış yapılmaz; sınırlar aşılırsa kumanda kontrolü zorlaşabilir.",
+      "en": "As CG moves aft, longitudinal stability falls. Mass and balance are checked before take-off; if limits are exceeded, control becomes harder."
+    },
+    "whyItMatters": {
+      "tr": "Yük planlaması ve performans sorularını birleştirir.",
+      "en": "It combines load planning and performance questions."
+    },
+    "howAskedInInterview": {
+      "tr": "\"CG arkaya kayınca kararlılığa ne olur?\"",
+      "en": "\"What happens to stability when CG moves aft?\""
+    },
+    "linkedQuestionIds": [
+      "pp-aft-cg-stability",
+      "pp-cg-calc",
+      "pof-static-stability-return"
+    ],
+    "order": 12
+  }
+]

@@ -5,8 +5,13 @@ import { HomePage } from '../features/home/HomePage';
 import { FlightDeckPage } from '../features/deck/FlightDeckPage';
 import { SettingsPage } from '../features/settings/SettingsPage';
 import { CheckridePage } from '../features/checkride/CheckridePage';
-import { CheckrideSessionPage, CheckrideReportPage } from '../features/checkride/CheckrideSessionPage';
+import {
+  CheckrideSessionPage,
+  CheckrideReportPage,
+} from '../features/checkride/CheckrideSessionPage';
 import { StoriesEditor } from '../features/checkride/StoriesEditor';
+import { BriefPage } from '../features/brief/BriefPage';
+import { BriefArchivePage } from '../features/brief/BriefArchivePage';
 
 /** Routes follow docs/03-mimari.md §3. Module screens are placeholders until their stage. */
 export const router = createHashRouter([
@@ -15,8 +20,8 @@ export const router = createHashRouter([
     element: <Layout />,
     children: [
       { index: true, element: <HomePage /> },
-      { path: 'brief', element: <PlaceholderPage titleKey="nav.brief" /> },
-      { path: 'brief/archive', element: <PlaceholderPage titleKey="nav.brief" /> },
+      { path: 'brief', element: <BriefPage /> },
+      { path: 'brief/archive', element: <BriefArchivePage /> },
       { path: 'checkride', element: <CheckridePage /> },
       { path: 'checkride/session/:sessionId', element: <CheckrideSessionPage /> },
       { path: 'checkride/report/:sessionId', element: <CheckrideReportPage /> },

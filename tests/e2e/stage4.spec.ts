@@ -4,15 +4,19 @@ test.use({ locale: 'en-US' });
 
 async function finishQuickRound(page: Page) {
   for (let i = 1; i <= 5; i += 1) {
-    await expect(page.getByText(`Question ${i} of 5`)).toBeVisible();
+    await expect(page.getByText(`Question ${String(i)} of 5`)).toBeVisible();
     await page.getByRole('button', { name: 'Finished' }).click();
     await page.getByRole('checkbox').first().check();
     await expect(page.getByText(/Suggested score: \d/)).toBeVisible();
-    await page.getByRole('button', { name: i === 5 ? 'Finish the round' : 'Next question' }).click();
+    await page
+      .getByRole('button', { name: i === 5 ? 'Finish the round' : 'Next question' })
+      .click();
   }
 }
 
-test('quick round: 5 questions, 90 s timer, report (AC-CR-4, AC-CR-7, AC-CR-8)', async ({ page }) => {
+test('quick round: 5 questions, 90 s timer, report (AC-CR-4, AC-CR-7, AC-CR-8)', async ({
+  page,
+}) => {
   await page.goto('./#/checkride');
   await page.getByRole('button', { name: 'Start' }).click();
   await expect(page.getByText('Question 1 of 5')).toBeVisible();

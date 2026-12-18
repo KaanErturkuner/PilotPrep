@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "id": "meteorology",
+    "name": {
+      "tr": "Meteoroloji",
+      "en": "Meteorology"
+    },
+    "weekday": 1
+  },
+  {
+    "id": "navigation",
+    "name": {
+      "tr": "Navigasyon",
+      "en": "Navigation"
+    },
+    "weekday": 2
+  },
+  {
+    "id": "aircraft-knowledge",
+    "name": {
+      "tr": "Uçak bilgisi",
+      "en": "Aircraft knowledge"
+    },
+    "weekday": 3
+  },
+  {
+    "id": "flight-principles-performance",
+    "name": {
+      "tr": "Uçuş prensipleri ve performans",
+      "en": "Flight principles and performance"
+    },
+    "weekday": 4
+  },
+  {
+    "id": "air-law-operations",
+    "name": {
+      "tr": "Hava hukuku ve operasyon",
+      "en": "Air law and operations"
+    },
+    "weekday": 5
+  },
+  {
+    "id": "human-performance-crm",
+    "name": {
+      "tr": "İnsan performansı ve CRM",
+      "en": "Human performance and CRM"
+    },
+    "weekday": 6
+  },
+  {
+    "id": "interview-mixed",
+    "name": {
+      "tr": "Mülakat günü: karma",
+      "en": "Interview day: mixed"
+    },
+    "weekday": 7
+  }
+]

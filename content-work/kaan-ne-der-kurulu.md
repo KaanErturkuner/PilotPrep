@@ -58,3 +58,17 @@ Aşağıdaki tahminler kodda uygulandı; Kaan değiştirmek isterse ilgili yer t
 - AK-25 uygulandı: tekrar listesi ayrı (`checkride.reviewList`).
 - **Sorun (Kaan’a sorulacak):** AK-15 tahmini teknik ve CRM sorularının kaynak göstermesini öngörüyordu; CRM soruları henüz kaynaksız. Bkz. `docs/test-reports/stage-4.md` §4.
 - **Sorun:** STAR alanları yerine tek cevap alanı var (docs/05 §4.1 sapması).
+
+## Uygulama notu (Aşama 5, 2026-12-18)
+
+Uygulanan tahminler:
+- AK-18: her kartta tam 3 bağlı RFW sorusu.
+- AK-19: Pzt meteoroloji, Sal navigasyon, Çar uçak bilgisi, Per uçuş prensipleri+performans, Cum hava hukuku+operasyon, Cmt insan performansı+CRM, Pzr karma (12 kart; diğer temalar 13).
+- AK-29: açılmayan gün için kart atanmaz.
+- AK-30: "Öğrendim" mini test olmadan işaretlenebilir.
+- AK-31: aktif gün = "Öğrendim" işareti veya en az bir cevaplanan soru.
+
+Sorunlar (sizin kararınız gerekir):
+- Kartlar AI öz-kontrolüyle `reviewed` işaretlendi; bağımsız fact-check yapılmadı. Onaylamak ister misiniz?
+- Cuma kartları `communications` konusuna bağlı değil (o konu içerik boş).
+- Mini test yalnızca mcq / doğru-yanlış / sabit cevaplı hesap soruları gösteriyor.
