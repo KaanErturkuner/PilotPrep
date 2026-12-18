@@ -102,3 +102,5 @@ Sorunlar (sizin kararınız gerekir):
 - Tenerife 1977 vakası eklendi: kaynak İspanya Sivil Havacılık Sekreterliği raporunun sonuç bölümü (FAA kopyası). Hollanda 1979 raporu kullanılmadı.
 - AK-15: CRM sorularına `src-faa-ac-120-51e` (FAA AC 120-51E) atandı. Her soru daireye birebir karşılık gelmeyebilir; bağımsız inceleme gerekir.
 - Lighthouse yapıldı (bkz. `docs/test-reports/stage-7.md`).
+
+- AK-26 kapatıldı (9 konu hazır). AK-32: 11 vaka kabul. AK-34: rolleriyle. AK-36 (günlük plan zaman sınırı): Kaan kararı bekleniyor; varsayılan günlük hedef 20 dk, 14 günden az kala 40 dk.
