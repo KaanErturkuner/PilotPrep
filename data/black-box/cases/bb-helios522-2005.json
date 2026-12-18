@@ -1,0 +1,175 @@
+{
+  "id": "bb-helios522-2005",
+  "status": "draft",
+  "sourceIds": [
+    "src-aaiasb-11-2006-helios522"
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "src-aaiasb-11-2006-helios522",
+      "locator": "Özet ve bulgular bölümleri"
+    }
+  ],
+  "author": "content-writer",
+  "updatedAt": "2026-12-18",
+  "version": 1,
+  "title": {
+    "tr": "Helios 522 — kabin basıncı ve hipoksi",
+    "en": "Helios 522 — cabin pressure and hypoxia"
+  },
+  "year": 2005,
+  "aircraftAndOperation": {
+    "tr": "Boeing 737-300, Atina yakınları, tırmanış ve yüksek irtifa seyri",
+    "en": "Boeing 737-300, climb and high-altitude cruise near Athens"
+  },
+  "summary": {
+    "tr": "Kalkış öncesi kontrollerde basınçlandırma seçicisinin konumu fark edilmedi. Tırmanışta kabin irtifası yükseldi; mürettebat hipoksi nedeniyle görevini yürütemez hale geldi.",
+    "en": "During pre-flight checks the position of the pressurisation selector was not noticed. During the climb the cabin altitude rose and the crew became incapacitated by hypoxia."
+  },
+  "timeline": [
+    {
+      "step": 1,
+      "text": {
+        "tr": "Kalkış öncesi kontrollerde basınçlandırma seçicisinin konumu fark edilmez.",
+        "en": "During pre-flight checks the position of the pressurisation selector is not noticed."
+      }
+    },
+    {
+      "step": 2,
+      "text": {
+        "tr": "Tırmanışta kabin irtifası artar ve uyarılar oluşur.",
+        "en": "During the climb the cabin altitude increases and warnings appear."
+      }
+    },
+    {
+      "step": 3,
+      "text": {
+        "tr": "Maskeler devreye girer, ancak bilgi kokpite hemen ulaşmaz.",
+        "en": "Masks deploy, but the information does not reach the flight deck immediately."
+      }
+    },
+    {
+      "step": 4,
+      "text": {
+        "tr": "Mürettebat hipoksi nedeniyle yeterince karar veremez hale gelir.",
+        "en": "The crew becomes unable to make adequate decisions because of hypoxia."
+      }
+    },
+    {
+      "step": 5,
+      "text": {
+        "tr": "Uçak otomatik sistemle uçmaya devam eder; yakıt tükenince kaza olur.",
+        "en": "The aircraft continues on autopilot until fuel is exhausted and the accident occurs."
+      }
+    }
+  ],
+  "decisionPoints": [
+    {
+      "id": "bb-helios522-2005-dp1",
+      "afterTimelineStep": 1,
+      "prompt": {
+        "tr": "Kontrol listesinde basınçlandırma konusunda belirsizlik var. Ne yaparsın?",
+        "en": "The checklist shows uncertainty about pressurisation. What do you do?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "tr": "Seçici konumunu kontrol eder ve doğrularım.",
+            "en": "Check the selector position and confirm it."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "tr": "Prosedürün normal olduğunu varsayarım.",
+            "en": "Assume the procedure is normal."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "tr": "Kabin ekibine sorarım, onlar ayarlar.",
+            "en": "Ask the cabin crew; they will set it."
+          }
+        }
+      ],
+      "whatHappened": {
+        "tr": "Seçici kontrolü yeterince doğrulanmadı.",
+        "en": "The selector was not verified well enough."
+      },
+      "discussion": {
+        "tr": "Kontrol listesi doğrulamasında “gördüm” ile “doğruladım” arasındaki fark nedir?",
+        "en": "What is the difference between “I saw it” and “I verified it” in checklist work?"
+      }
+    },
+    {
+      "id": "bb-helios522-2005-dp2",
+      "afterTimelineStep": 3,
+      "prompt": {
+        "tr": "Kabinden maskelerin açıldığı bilgisi geldi. Ne yaparsın?",
+        "en": "The cabin reports that masks have deployed. What do you do?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "tr": "Acil prosedürü hemen başlatır, oksijen maskemi takar ve alçalırım.",
+            "en": "Start the emergency procedure at once, put on my oxygen mask and descend."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "tr": "Kabin ekibinin bilgisini bekler, sonra karar veririm.",
+            "en": "Wait for more from the cabin, then decide."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "tr": "Uçağın durumunu bir süre gözlemlerim.",
+            "en": "Observe the aircraft for a while."
+          }
+        }
+      ],
+      "whatHappened": {
+        "tr": "Kabin bilgisi kokpite geç ulaştı; acil prosedür gecikti.",
+        "en": "The cabin information reached the flight deck late; the emergency procedure was delayed."
+      },
+      "discussion": {
+        "tr": "Kabin–kokpit iletişiminde bilgiyi neden hemen paylaşmak gerekir?",
+        "en": "Why must cabin–flight deck information be shared immediately?"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "tr": "Rapor, basınçlandırma seçicisinin manuel konumda olduğunun kalkış öncesi kontrollerde fark edilmemesini ilk doğrudan neden olarak belirtir.",
+      "en": "The report names the failure to notice the pressurisation selector in manual during pre-flight checks as the first direct cause."
+    },
+    {
+      "tr": "Uyarıların gözden kaçması ve mürettebatın hipoksi nedeniyle görevini yürütememesi temel bulgulardır.",
+      "en": "Missed warnings and the crew’s incapacitation by hypoxia are key findings."
+    }
+  ],
+  "crmSkills": [
+    "communication",
+    "situational-awareness"
+  ],
+  "crmLessons": [
+    {
+      "tr": "Kontrol listelerini doğrulayarak uygulayın; her kritik öğeyi okuyarak teyit edin.",
+      "en": "Apply checklists by verifying; read and confirm each critical item."
+    },
+    {
+      "tr": "Kabin acil durum bilgisi (maske, basınç) kokpite anında iletilmelidir.",
+      "en": "Cabin emergency information (masks, pressure) must reach the flight deck instantly."
+    }
+  ],
+  "oneMinuteExample": {
+    "tr": "2005’te Helios 522’de basınçlandırma seçicisi kalkıştan önce doğrulanmadı; maskeler açıldığında bilgi geç ulaştı. Dersim: kritik kontrol öğelerini doğrula; kabin bilgisini anında paylaş.",
+    "en": "In 2005 on Helios 522 the pressurisation selector was not verified before take-off; when masks deployed the information reached the flight deck late. For my practice: verify critical checklist items and share cabin information at once."
+  },
+  "reportSourceId": "src-aaiasb-11-2006-helios522"
+}

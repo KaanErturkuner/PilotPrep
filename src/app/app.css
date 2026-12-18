@@ -87,3 +87,7 @@
 .brief-visual { white-space: pre-wrap; font-size: 0.9rem; }
 .brief-calc input { display: block; margin-top: 0.25rem; }
 .brief-archive { list-style: none; padding: 0; }
+
+/* Black Box (Stage 6) */
+.bb-list { list-style: none; padding: 0; }
+.bb-case .hint { font-size: 0.9rem; opacity: 0.8; }

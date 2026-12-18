@@ -1,0 +1,183 @@
+{
+  "id": "bb-united173-1978",
+  "status": "draft",
+  "sourceIds": [
+    "src-ntsb-aar-79-07-united173"
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "src-ntsb-aar-79-07-united173",
+      "locator": "Özet ve bulgular bölümleri"
+    }
+  ],
+  "author": "content-writer",
+  "updatedAt": "2026-12-18",
+  "version": 1,
+  "title": {
+    "tr": "United 173 — yakıt tükenmesi",
+    "en": "United 173 — fuel exhaustion"
+  },
+  "year": 1978,
+  "aircraftAndOperation": {
+    "tr": "DC-8-61, Portland (Oregon) iniş yaklaşması",
+    "en": "DC-8-61, approach to Portland, Oregon"
+  },
+  "summary": {
+    "tr": "Bir iniş takımı göstergesi belirsizliği nedeniyle uçak uzun süre bekleme yaptı. Yakıt azalırken ekip bu durumu ortak olarak yeterince değerlendirmedi ve motorlar yakıt yetersizliğinden durdu.",
+    "en": "An uncertain landing gear indication kept the aircraft in holding for a long time. As fuel fell, the crew did not share a common picture of the fuel state, and the engines stopped from fuel exhaustion."
+  },
+  "timeline": [
+    {
+      "step": 1,
+      "text": {
+        "tr": "Yaklaşmada iniş takımı göstergesinde belirsizlik fark edilir.",
+        "en": "On approach, the landing gear indication is uncertain."
+      }
+    },
+    {
+      "step": 2,
+      "text": {
+        "tr": "Uçak sorunu çözmek için pistin çevresinde bekleme yapar.",
+        "en": "The aircraft holds near the airport while the problem is worked."
+      }
+    },
+    {
+      "step": 3,
+      "text": {
+        "tr": "Uçuş mühendisi yakıt seviyesi konusunda uyarı verir.",
+        "en": "The flight engineer raises a concern about fuel level."
+      }
+    },
+    {
+      "step": 4,
+      "text": {
+        "tr": "Kaptanın dikkati iniş takımı sorununa yoğunlaşır; yakıt uyarısı ayrıntılı tartışılmaz.",
+        "en": "The captain focuses on the landing gear; the fuel concern is not discussed in detail."
+      }
+    },
+    {
+      "step": 5,
+      "text": {
+        "tr": "Motorlar yakıt tükenmesi nedeniyle durur.",
+        "en": "The engines stop from fuel exhaustion."
+      }
+    },
+    {
+      "step": 6,
+      "text": {
+        "tr": "Uçak, pist öncesinde yerleşim alanına düşer.",
+        "en": "The aircraft crashes in a residential area short of the runway."
+      }
+    }
+  ],
+  "decisionPoints": [
+    {
+      "id": "bb-united173-1978-dp1",
+      "afterTimelineStep": 1,
+      "prompt": {
+        "tr": "Gösterge belirsizken önce ne yaparsın?",
+        "en": "The indication is uncertain. What do you do first?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "tr": "Sorunu çözmeye devam eder, bekleme süresini uzatırım.",
+            "en": "Keep troubleshooting and extend the holding."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "tr": "Ekiple yakıt ve alternatif planını hemen konuşurum.",
+            "en": "Brief the crew on fuel and an alternate plan now."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "tr": "Sorunu tek bir kişiye bırakır, iniş hazırlığına geçerim.",
+            "en": "Give the problem to one person and prepare to land."
+          }
+        }
+      ],
+      "whatHappened": {
+        "tr": "Gerçekte ekip bekleme sırasında sorunun çözümüne odaklandı; yakıt durumu yeterince paylaşılmadı.",
+        "en": "In reality the crew focused on the gear; the fuel state was not shared enough."
+      },
+      "discussion": {
+        "tr": "Önceliklerin dağılması ve yakıt gibi kısıtların periyodik olarak yeniden kontrol edilmesi bu vakanın merkezindedir.",
+        "en": "Priority tunnelling and periodic re-checks of hard limits such as fuel are central here."
+      }
+    },
+    {
+      "id": "bb-united173-1978-dp2",
+      "afterTimelineStep": 3,
+      "prompt": {
+        "tr": "Uçuş mühendisi yakıt uyarısı verdi. Ne dersin?",
+        "en": "The flight engineer raises a fuel concern. What do you do?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "tr": "Yakıtın kritik olduğunu açıkça söyler, durumun hemen kontrol edilmesini isterim.",
+            "en": "State clearly that fuel is critical and ask for an immediate check."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "tr": "Konuyu biraz sonra, uygun bir zamanda konuşurum.",
+            "en": "Raise it later, at a better moment."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "tr": "Uyarının önemli olmadığını düşünür, bekleme planına devam ederim.",
+            "en": "Assume the warning is not important and continue the plan."
+          }
+        }
+      ],
+      "whatHappened": {
+        "tr": "Uyarı kaptana net biçimde ulaşmadı; yakıt durumu kritik olarak görülmedi.",
+        "en": "The warning did not reach the captain clearly; fuel was not treated as critical."
+      },
+      "discussion": {
+        "tr": "Yakıt gibi yüksek öncelikli bir bilgi nasıl açık ve eylem odaklı iletilir?",
+        "en": "How do you pass on a high-priority fact such as fuel in a clear, action-oriented way?"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "tr": "Rapor, kaptanın yakıt durumunu izleyememesini ve düşük yakıt uyarılarına uygun tepki verememesini ana neden olarak sayar.",
+      "en": "The report names the captain’s failure to monitor fuel state and respond to low-fuel warnings as the probable cause."
+    },
+    {
+      "tr": "Diğer uçuş ekibi üyelerinin kaygısını yeterince iletememesi de katkıda bulunan faktörlerdendir.",
+      "en": "The other crew members did not convey their concern effectively; this is a contributing factor."
+    }
+  ],
+  "crmSkills": [
+    "decision-making",
+    "communication",
+    "situational-awareness"
+  ],
+  "crmLessons": [
+    {
+      "tr": "Yakıt, en yüksek öncelikli bilgidir; uyarı kısa, net ve eylem odaklı iletilmelidir.",
+      "en": "Fuel is top-priority information; warnings should be short, clear and action-oriented."
+    },
+    {
+      "tr": "Bir sorunla uğraşırken uçuşun temel kısıtlarını (yakıt, alternatif) periyodik olarak yeniden kontrol edin.",
+      "en": "While working a problem, re-check the hard limits (fuel, alternate) at regular intervals."
+    }
+  ],
+  "oneMinuteExample": {
+    "tr": "1978’de Portland’da iniş takımı sorunu ekibi meşgul etti; yakıt uyarıları yeterince net tartışılmadı. Benim pratiğim için dersim: kritik uyarıyı “yakıt kritik” gibi açık bir ifadeyle ve bir eylemle iletmek.",
+    "en": "In 1978 at Portland a landing gear problem absorbed the crew; fuel warnings were not discussed clearly. For my practice: state critical warnings plainly, such as “fuel is critical”, and attach an action."
+  },
+  "reportSourceId": "src-ntsb-aar-79-07-united173"
+}

@@ -12,6 +12,8 @@ import {
 import { StoriesEditor } from '../features/checkride/StoriesEditor';
 import { BriefPage } from '../features/brief/BriefPage';
 import { BriefArchivePage } from '../features/brief/BriefArchivePage';
+import { BlackBoxListPage } from '../features/blackbox/BlackBoxListPage';
+import { BlackBoxCasePage } from '../features/blackbox/BlackBoxCasePage';
 
 /** Routes follow docs/03-mimari.md §3. Module screens are placeholders until their stage. */
 export const router = createHashRouter([
@@ -29,8 +31,8 @@ export const router = createHashRouter([
       { path: 'rfw', element: <PlaceholderPage titleKey="nav.rfw" /> },
       { path: 'rfw/session/:sessionId', element: <PlaceholderPage titleKey="nav.rfw" /> },
       { path: 'rfw/summary/:sessionId', element: <PlaceholderPage titleKey="nav.rfw" /> },
-      { path: 'blackbox', element: <PlaceholderPage titleKey="nav.blackbox" /> },
-      { path: 'blackbox/:caseId', element: <PlaceholderPage titleKey="nav.blackbox" /> },
+      { path: 'blackbox', element: <BlackBoxListPage /> },
+      { path: 'blackbox/:caseId', element: <BlackBoxCasePage /> },
       { path: 'deck', element: <FlightDeckPage /> },
       { path: 'settings', element: <SettingsPage /> },
       { path: '*', element: <Navigate to="/" replace state={{ notFound: true }} /> },

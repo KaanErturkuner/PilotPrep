@@ -1,0 +1,183 @@
+{
+  "id": "bb-united232-1989",
+  "status": "draft",
+  "sourceIds": [
+    "src-ntsb-aar-90-06-united232"
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "src-ntsb-aar-90-06-united232",
+      "locator": "Özet ve bulgular bölümleri"
+    }
+  ],
+  "author": "content-writer",
+  "updatedAt": "2026-12-18",
+  "version": 1,
+  "title": {
+    "tr": "United 232 — motor disk arızası ve hidrolik kaybı",
+    "en": "United 232 — engine disk failure and hydraulic loss"
+  },
+  "year": 1989,
+  "aircraftAndOperation": {
+    "tr": "DC-10-10, Sioux City (Iowa) acil iniş",
+    "en": "DC-10-10, emergency landing at Sioux City, Iowa"
+  },
+  "summary": {
+    "tr": "Kuyruk motorunun fan diski seyir sırasında kırıldı; parçalar üç hidrolik sistemi de etkiledi. Kontrolü kısıtlanan uçakta ekip ve kabin, iniş için ortak bir yöntem kurmak zorunda kaldı.",
+    "en": "The fan disc of the tail engine failed in cruise; debris damaged all three hydraulic systems. With restricted control, the flight and cabin crews had to build a shared method to land."
+  },
+  "timeline": [
+    {
+      "step": 1,
+      "text": {
+        "tr": "Seyir sırasında kuyruk motorunda şiddetli bir arıza olur.",
+        "en": "In cruise, the tail engine suffers a severe failure."
+      }
+    },
+    {
+      "step": 2,
+      "text": {
+        "tr": "Hidrolik sistemlerde ciddi kayıp oluşur ve uçuş kontrolleri kısıtlanır.",
+        "en": "Hydraulic systems are severely degraded and flight controls are restricted."
+      }
+    },
+    {
+      "step": 3,
+      "text": {
+        "tr": "Ekip, motor itkilerini farklılaştırarak yönlendirmeyi dener.",
+        "en": "The crew tries to steer using differential engine thrust."
+      }
+    },
+    {
+      "step": 4,
+      "text": {
+        "tr": "Kabin ve kokpit ekipleri iniş hazırlığını ve iletişimi koordine eder.",
+        "en": "Cabin and flight deck crews coordinate landing preparation and communication."
+      }
+    },
+    {
+      "step": 5,
+      "text": {
+        "tr": "Uçak sınırlı kontrolle pist yakınına yaklaşır, kontrolü tam sağlayamaz.",
+        "en": "The aircraft approaches the runway with limited control."
+      }
+    },
+    {
+      "step": 6,
+      "text": {
+        "tr": "Uçak pist kenarında parçalanarak durur; yolcuların bir bölümü hayatta kalır.",
+        "en": "The aircraft breaks apart beside the runway; some passengers survive."
+      }
+    }
+  ],
+  "decisionPoints": [
+    {
+      "id": "bb-united232-1989-dp1",
+      "afterTimelineStep": 2,
+      "prompt": {
+        "tr": "Kontroller kısıtlandı. Ne yaparsın?",
+        "en": "Controls are restricted. What do you do?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "tr": "Tek başıma kontrol denemesi yaparım.",
+            "en": "Try to control the aircraft on my own."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "tr": "Ekibi ve mevcut kaynakları devreye alır, rolleri netleştirip ortak bir plan yaparım.",
+            "en": "Bring in the crew and resources, define roles and make a shared plan."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "tr": "Prosedür olmadığı için bekler, sonraki talimatı beklerim.",
+            "en": "Wait for a procedure or instruction."
+          }
+        }
+      ],
+      "whatHappened": {
+        "tr": "Ekip, bu durum için hazır bir prosedürü olmayan bir yöntemi birlikte kurdu; rol dağılımı ve iletişim sürdü.",
+        "en": "The crew built a method together for a situation with no ready procedure; roles and communication were maintained."
+      },
+      "discussion": {
+        "tr": "Prosedürün olmadığı durumda ekip kaynaklarını nasıl kullanır?",
+        "en": "How does a crew use its resources when no procedure exists?"
+      }
+    },
+    {
+      "id": "bb-united232-1989-dp2",
+      "afterTimelineStep": 4,
+      "prompt": {
+        "tr": "Kabin hazırlığı ve iniş için zaman kısıtlı. Neyi önceliklendirirsin?",
+        "en": "Time is short for cabin preparation and landing. What do you prioritise?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "tr": "Kabin hazırlığını ve yolcu bilgilendirmesini kısa ve net tutarım.",
+            "en": "Keep the cabin preparation and passenger briefing short and clear."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "tr": "Kontrole odaklanır, iletişimi en aza indiririm.",
+            "en": "Focus on control and minimise communication."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "tr": "Kabin ekibinin ne yaptığını kontrol etmem.",
+            "en": "Not check what the cabin crew is doing."
+          }
+        }
+      ],
+      "whatHappened": {
+        "tr": "Kabin ekibi iniş hazırlığını yürüttü; kokpit–kabin iletişimi sürdü.",
+        "en": "The cabin crew carried out the landing preparation; flight deck–cabin communication continued."
+      },
+      "discussion": {
+        "tr": "Çok sayıda görev aynı anda sürerken öncelik nasıl belirlenir?",
+        "en": "How do you set priorities when many tasks run at once?"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "tr": "Rapor, motor diskindeki yorulma çatlağının ve bakım muayene süreçlerindeki insan faktörü eksikliklerinin rolünü değerlendirir.",
+      "en": "The report assesses the role of a fatigue crack in the engine disc and human-factors gaps in maintenance inspection."
+    },
+    {
+      "tr": "Kokpit ve kabin ekiplerinin koordinasyonu, kurtarmada önemli bir faktör olarak öne çıkar.",
+      "en": "Coordination between flight deck and cabin crews is highlighted as important for survival."
+    }
+  ],
+  "crmSkills": [
+    "workload-management",
+    "leadership",
+    "communication"
+  ],
+  "crmLessons": [
+    {
+      "tr": "Beklenmeyen bir durumda rolleri hızla netleştirip ortak bir plan kurmak ekip performansını artırır.",
+      "en": "In an unexpected situation, quickly defining roles and building a shared plan improves team performance."
+    },
+    {
+      "tr": "Kabin ve kokpit arasında kısa, net ve düzenli iletişim işin parçasıdır.",
+      "en": "Short, clear, regular communication between cabin and flight deck is part of the job."
+    }
+  ],
+  "oneMinuteExample": {
+    "tr": "1989’da Sioux City’de motor arızası hidrolik kaybına yol açtı; ekip prosedürsüz bir durumda rollerini netleştirip ortak bir plan yaptı. Dersim: yeni bir durumda önce rolleri, sonra önceliği konuşmak.",
+    "en": "In 1989 at Sioux City an engine failure caused hydraulic loss; without a ready procedure the crew defined roles and made a shared plan. For my practice: in a new situation, talk about roles first, then priorities."
+  },
+  "reportSourceId": "src-ntsb-aar-90-06-united232"
+}

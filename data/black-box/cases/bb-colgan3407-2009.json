@@ -1,0 +1,176 @@
+{
+  "id": "bb-colgan3407-2009",
+  "status": "draft",
+  "sourceIds": [
+    "src-ntsb-aar-10-01-colgan3407"
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "src-ntsb-aar-10-01-colgan3407",
+      "locator": "Özet ve bulgular bölümleri"
+    }
+  ],
+  "author": "content-writer",
+  "updatedAt": "2026-12-18",
+  "version": 1,
+  "title": {
+    "tr": "Colgan 3407 — stick shaker’a verilen tepki",
+    "en": "Colgan 3407 — response to the stick shaker"
+  },
+  "year": 2009,
+  "aircraftAndOperation": {
+    "tr": "Bombardier DHC-8-400, Buffalo (New York) aletli yaklaşma",
+    "en": "Bombardier DHC-8-400, instrument approach to Buffalo, New York"
+  },
+  "summary": {
+    "tr": "Buzlanma koşullarında yapılan aletli yaklaşmada stick shaker uyarısına verilen tepki aerodinamik stall’a yol açtı. Ekip hız izleme ve iletişim disiplininde zayıflık gösterdi.",
+    "en": "On an icing approach, the response to the stick shaker warning led to an aerodynamic stall. The crew showed weaknesses in airspeed monitoring and communication discipline."
+  },
+  "timeline": [
+    {
+      "step": 1,
+      "text": {
+        "tr": "Buz koşullarında aletli yaklaşma sürer; hız düşer.",
+        "en": "The instrument approach continues in icing; airspeed falls."
+      }
+    },
+    {
+      "step": 2,
+      "text": {
+        "tr": "Kokpitte hız ve buz konularından ayrı sohbetler sürer.",
+        "en": "Conversation unrelated to airspeed and icing continues in the cockpit."
+      }
+    },
+    {
+      "step": 3,
+      "text": {
+        "tr": "Stick shaker uyarısı aktif olur.",
+        "en": "The stick shaker activates."
+      }
+    },
+    {
+      "step": 4,
+      "text": {
+        "tr": "Kaptan uyarıya uygun olmayan bir tepki verir; burun yukarı çekilir.",
+        "en": "The captain responds inappropriately to the warning and the nose is raised."
+      }
+    },
+    {
+      "step": 5,
+      "text": {
+        "tr": "Uçak stall’a girer ve kurtarılamaz; bir eve çarpar.",
+        "en": "The aircraft stalls and cannot recover; it strikes a house."
+      }
+    }
+  ],
+  "decisionPoints": [
+    {
+      "id": "bb-colgan3407-2009-dp1",
+      "afterTimelineStep": 3,
+      "prompt": {
+        "tr": "Stick shaker çalışıyor. Ne yaparsın?",
+        "en": "The stick shaker is active. What do you do?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "tr": "Stall kurtarma prosedürünü uygularım: burnu indirir, güç eklerim.",
+            "en": "Apply stall recovery: lower the nose and add power."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "tr": "Otopilotu açıp yönü ona bırakırım.",
+            "en": "Engage the autopilot and leave the aircraft to it."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "tr": "Hızı artırmak için burnu yukarı çekerim.",
+            "en": "Raise the nose to gain speed."
+          }
+        }
+      ],
+      "whatHappened": {
+        "tr": "Kaptan burnu yukarı çekti; stall derinleşti.",
+        "en": "The captain raised the nose; the stall deepened."
+      },
+      "discussion": {
+        "tr": "Stick shaker’a tepkinin doğru prosedürü neden eğitimle pekiştirilmelidir?",
+        "en": "Why must the correct stick shaker response be reinforced through training?"
+      }
+    },
+    {
+      "id": "bb-colgan3407-2009-dp2",
+      "afterTimelineStep": 2,
+      "prompt": {
+        "tr": "Hız düşüyor ve buz var. Ekibe ne dersin?",
+        "en": "Airspeed is falling and there is ice. What do you tell the crew?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "tr": "Hız ve buz prosedürünü birlikte kontrol eder, açıkça seslendiririm.",
+            "en": "Check the speed and ice procedure together and call it out clearly."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "tr": "Yaklaşmaya devam eder, ATC’ye bilgi vermem.",
+            "en": "Continue the approach and not inform ATC."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "tr": "Konuşmaları keser, dikkati otopilota veririm.",
+            "en": "Stop the conversation and leave attention to the autopilot."
+          }
+        }
+      ],
+      "whatHappened": {
+        "tr": "Ekip hız ve prosedür kontrolünü yeterince paylaşmadı; sohbet dikkati böldü.",
+        "en": "The crew did not share speed and procedure checks enough; conversation distracted attention."
+      },
+      "discussion": {
+        "tr": "Steril kokpit kuralı bu durumda nasıl bir fark yaratır?",
+        "en": "How does the sterile cockpit rule make a difference here?"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "tr": "Rapor, kaptanın stick shaker uyarısına verdiği tepkinin stall’a yol açtığını ve kurtarılamadığını belirtir.",
+      "en": "The report states that the captain’s response to the stick shaker led to a stall from which the aircraft did not recover."
+    },
+    {
+      "tr": "Hız izleme, steril kokpit disiplini ve ekip iletişimi katkıda bulunan faktörler olarak ele alınır.",
+      "en": "Airspeed monitoring, sterile cockpit discipline and team communication are treated as contributing factors."
+    }
+  ],
+  "crmSkills": [
+    "situational-awareness",
+    "communication",
+    "leadership"
+  ],
+  "crmLessons": [
+    {
+      "tr": "Uyarı sistemine verilen tepki prosedürle eşleşmeli ve ekipte sesli doğrulanmalıdır.",
+      "en": "The response to a warning must match the procedure and be confirmed aloud by the crew."
+    },
+    {
+      "tr": "Hız ve buz gibi kritik göstergeler ekipte açıkça seslendirilir.",
+      "en": "Critical indications such as speed and ice are called out clearly."
+    }
+  ],
+  "oneMinuteExample": {
+    "tr": "2009’da Buffalo’da stick shaker’a verilen tepki stall’a yol açtı. Dersim: uyarı geldiğinde prosedürü uygulamak ve ekiple bunu sesli doğrulamak.",
+    "en": "In 2009 at Buffalo the response to the stick shaker led to a stall. For my practice: apply the procedure when a warning sounds and confirm it aloud with the crew."
+  },
+  "reportSourceId": "src-ntsb-aar-10-01-colgan3407"
+}

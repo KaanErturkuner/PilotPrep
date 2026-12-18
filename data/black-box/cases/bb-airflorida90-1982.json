@@ -1,0 +1,183 @@
+{
+  "id": "bb-airflorida90-1982",
+  "status": "draft",
+  "sourceIds": [
+    "src-ntsb-aar-82-08-airflorida90"
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "src-ntsb-aar-82-08-airflorida90",
+      "locator": "Özet ve bulgular bölümleri"
+    }
+  ],
+  "author": "content-writer",
+  "updatedAt": "2026-12-18",
+  "version": 1,
+  "title": {
+    "tr": "Air Florida 90 — kalkış öncesi buz",
+    "en": "Air Florida 90 — ice before take-off"
+  },
+  "year": 1982,
+  "aircraftAndOperation": {
+    "tr": "Boeing 737-222, kalkış, Washington National Havalimanı",
+    "en": "Boeing 737-222, take-off, Washington National Airport"
+  },
+  "summary": {
+    "tr": "Kar yağışı altında kanatlardaki kar ve buz tam olarak giderilmedi. Kalkış sırasında performans beklenenden düşük kaldı ve uçak köprüye çarptı. Rapor ekip kararlarını ve iletişimi ana konular olarak ele alır.",
+    "en": "Under snowfall, snow and ice on the wings were not fully removed. Take-off performance stayed below expectations and the aircraft struck a bridge. The report focuses on crew decisions and communication."
+  },
+  "timeline": [
+    {
+      "step": 1,
+      "text": {
+        "tr": "Kar yağışı altında uçak kalkış sırasını bekler.",
+        "en": "In snowfall the aircraft waits for its take-off slot."
+      }
+    },
+    {
+      "step": 2,
+      "text": {
+        "tr": "Kanatlardaki kar ve buz kontrolü yapılır; kalıntı üzerine tartışma sürer.",
+        "en": "Wings are checked for snow and ice; the residue is discussed."
+      }
+    },
+    {
+      "step": 3,
+      "text": {
+        "tr": "Kalkış için itki hazırlanır; ekip kalkışa karar verir.",
+        "en": "Thrust is set and the crew commits to take-off."
+      }
+    },
+    {
+      "step": 4,
+      "text": {
+        "tr": "Kalkış sırasında performans beklenenden düşük görünür.",
+        "en": "Take-off performance looks lower than expected."
+      }
+    },
+    {
+      "step": 5,
+      "text": {
+        "tr": "Uçak düşük irtifada hızını koruyamaz.",
+        "en": "The aircraft cannot hold speed at low altitude."
+      }
+    },
+    {
+      "step": 6,
+      "text": {
+        "tr": "Uçak köprüye çarpar.",
+        "en": "The aircraft strikes the bridge."
+      }
+    }
+  ],
+  "decisionPoints": [
+    {
+      "id": "bb-airflorida90-1982-dp1",
+      "afterTimelineStep": 2,
+      "prompt": {
+        "tr": "Kanatlarda kar kalıntısı gördün. Ne yaparsın?",
+        "en": "You see snow residue on the wings. What do you do?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "tr": "Kalkışı ertelerim ve buz giderme işlemini tekrarlarım.",
+            "en": "Delay the departure and repeat the de-icing."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "tr": "Kontrolü başka birine bırakır, kalkışa devam ederim.",
+            "en": "Hand the check to someone else and continue the departure."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "tr": "Havalanınca bakarım, şimdi kalkışa devam ederim.",
+            "en": "Look again after takeoff and continue now."
+          }
+        }
+      ],
+      "whatHappened": {
+        "tr": "Uçak kalkışa hazırlandı; kanatlardaki kar ve buz tam olarak giderilmemiş kaldı.",
+        "en": "The aircraft prepared for take-off with snow and ice not fully removed."
+      },
+      "discussion": {
+        "tr": "Kalkış öncesi kontrolün zamanı ve sorumluluğu, zaman baskısında da kısaltılmamalıdır.",
+        "en": "The timing and ownership of the pre-take-off check should not be cut short under time pressure."
+      }
+    },
+    {
+      "id": "bb-airflorida90-1982-dp2",
+      "afterTimelineStep": 3,
+      "prompt": {
+        "tr": "Kalkış performansı beklenenden düşük görünüyor. Ne dersin?",
+        "en": "Take-off performance looks low. What do you say?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "tr": "Kalkışı hemen iptal eder, güvenli biçimde durmaya çalışırım.",
+            "en": "Reject the take-off now and stop safely."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "tr": "Hız ve itkiyi ekiple birlikte kontrol edip net bir karar alırım.",
+            "en": "Check speed and thrust with the crew and make a clear decision."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "tr": "Düzelir diye düşünür, kalkışa devam ederim.",
+            "en": "Assume it will improve and continue."
+          }
+        }
+      ],
+      "whatHappened": {
+        "tr": "Ekip performans uyarısını yeterince net ele almadı; kalkış sürdürüldü.",
+        "en": "The crew did not treat the performance signal clearly enough; the take-off continued."
+      },
+      "discussion": {
+        "tr": "Belirsiz bir durumda iptal ya da devam kararı baştan nasıl netleştirilir?",
+        "en": "How do you define in advance when to reject or continue?"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "tr": "Rapor, kanatlardaki buzun giderilmemesini ve kalkış sırasında performans göstergelerine yeterince tepki verilmemesini ana konular arasında ele alır.",
+      "en": "The report discusses wing ice not being removed and the crew not responding adequately to performance indications during take-off."
+    },
+    {
+      "tr": "Ekip içi iletişim ve karar verme süreçleri de incelenir.",
+      "en": "Team communication and decision-making processes are also examined."
+    }
+  ],
+  "crmSkills": [
+    "decision-making",
+    "workload-management",
+    "communication"
+  ],
+  "crmLessons": [
+    {
+      "tr": "Kalkış öncesi kontroller zaman baskısı altında bile atlanmaz.",
+      "en": "Pre-take-off checks are not skipped even under time pressure."
+    },
+    {
+      "tr": "Belirsiz performans uyarıları, önceden tanımlanmış bir iptal/devam kuralıyla ele alınmalıdır.",
+      "en": "Ambiguous performance signals should be handled with a pre-agreed reject/continue rule."
+    }
+  ],
+  "oneMinuteExample": {
+    "tr": "1982’de Washington’da kalkış öncesi buz kontrolü yeterince titiz değildi. Dersim: zaman baskısı kontrolleri kısaltmamalı; belirsiz durumda iptal ya da devam kuralını önceden konuşmak.",
+    "en": "In 1982 in Washington the pre-take-off ice check was not thorough enough. For my practice: time pressure must not shorten checks; agree the reject/continue rule in advance."
+  },
+  "reportSourceId": "src-ntsb-aar-82-08-airflorida90"
+}

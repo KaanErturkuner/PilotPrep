@@ -72,3 +72,15 @@ Sorunlar (sizin kararınız gerekir):
 - Kartlar AI öz-kontrolüyle `reviewed` işaretlendi; bağımsız fact-check yapılmadı. Onaylamak ister misiniz?
 - Cuma kartları `communications` konusuna bağlı değil (o konu içerik boş).
 - Mini test yalnızca mcq / doğru-yanlış / sabit cevaplı hesap soruları gösteriyor.
+
+## Uygulama notu (Aşama 6, 2026-12-18)
+
+Uygulanan tahminler:
+- AK-33: karar noktaları puanlanmaz; yalnızca seçim ve yazı kaydedilir.
+- AK-34: kişiler isimle değil rolle anılır (kaptan, ikinci pilot, mühendis).
+- AK-32: 10 vaka listesi uygulandı, Tenerife yerine Helios 522 kullanıldı.
+
+Sorunlar (sizin kararınız gerekir):
+- Vakalar `draft` durumunda; tam raporlarla doğrulama ve vaka incelemesi (A6-07) sizden bekleniyor.
+- Tenerife 1977 resmi rapor sürümleri tutarsız olduğu için alınmadı. Geri eklemek ister misiniz?
+- 1 dakikalık alıştırmada sesli kayıt yok; yazılı cevap var.

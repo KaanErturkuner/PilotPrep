@@ -110,6 +110,8 @@ export const ProgressState = z.object({
           z.object({ optionId: z.string().optional(), freeText: z.string().optional() }),
         ),
         oneMinuteText: z.string().optional(),
+        /** Screen index where the user left off (AC-BB-6). */
+        step: z.number().int().nonnegative().optional(),
       }),
     ),
   }),
