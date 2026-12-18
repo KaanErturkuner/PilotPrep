@@ -1,0 +1,176 @@
+{
+  "id": "bb-asiana214-2013",
+  "status": "draft",
+  "sourceIds": [
+    "src-ntsb-aar-14-01-asiana214"
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "src-ntsb-aar-14-01-asiana214",
+      "locator": "Özet ve bulgular bölümleri"
+    }
+  ],
+  "author": "content-writer",
+  "updatedAt": "2026-12-18",
+  "version": 1,
+  "title": {
+    "tr": "Asiana 214 — stabilize olmayan yaklaşma",
+    "en": "Asiana 214 — unstabilised approach"
+  },
+  "year": 2013,
+  "aircraftAndOperation": {
+    "tr": "Boeing 777-200ER, San Francisco, görsel yaklaşma (pist 28L)",
+    "en": "Boeing 777-200ER, San Francisco, visual approach to runway 28L"
+  },
+  "summary": {
+    "tr": "Görsel yaklaşmada iniş eğimi düştü ve hız yönetimi bozuldu. Otomatik hız kontrolünün istenmeden devre dışı kalması ve go-around kararının gecikmesi, uçağın deniz duvarına çarpmasına katkıda bulundu.",
+    "en": "On a visual approach the glidepath was lost and speed management broke down. The unintended disconnection of automatic airspeed control and a delayed go-around decision contributed to the impact with the seawall."
+  },
+  "timeline": [
+    {
+      "step": 1,
+      "text": {
+        "tr": "Görsel yaklaşmada uçak standart iniş eğiminin altına iner.",
+        "en": "On the visual approach the aircraft descends below the standard glidepath."
+      }
+    },
+    {
+      "step": 2,
+      "text": {
+        "tr": "Otomatik hız kontrolü beklenmedik biçimde devre dışı kalır.",
+        "en": "Automatic airspeed control unexpectedly disengages."
+      }
+    },
+    {
+      "step": 3,
+      "text": {
+        "tr": "Ekip hız ve eğim sapmasını yeterince erken fark etmez.",
+        "en": "The crew does not notice the speed and glidepath deviation early enough."
+      }
+    },
+    {
+      "step": 4,
+      "text": {
+        "tr": "Go-around için karar gecikmeli alınır.",
+        "en": "The go-around decision comes late."
+      }
+    },
+    {
+      "step": 5,
+      "text": {
+        "tr": "Uçak pistin önünde deniz duvarına çarpar.",
+        "en": "The aircraft strikes the seawall short of the runway."
+      }
+    }
+  ],
+  "decisionPoints": [
+    {
+      "id": "bb-asiana214-2013-dp1",
+      "afterTimelineStep": 2,
+      "prompt": {
+        "tr": "Hızın beklenmedik biçimde düştüğünü görüyorsun. Ne yaparsın?",
+        "en": "You see the airspeed falling unexpectedly. What do you do?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "tr": "Hızı manuel düzeltir, ekiple açık bir çağrı yaparım.",
+            "en": "Correct the speed manually and make a clear call to the crew."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "tr": "Otomatik hız kontrolünü tekrar açmayı denerim.",
+            "en": "Try to re-engage automatic airspeed control."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "tr": "Birkaç saniye gözlemlemek için beklerim.",
+            "en": "Wait a few seconds to observe."
+          }
+        }
+      ],
+      "whatHappened": {
+        "tr": "Ekipte hız sapması net paylaşılmadı; düzeltme gecikti.",
+        "en": "The speed deviation was not clearly shared in the crew; the correction was delayed."
+      },
+      "discussion": {
+        "tr": "Stabilize yaklaşma kriterleri ve go-around çağrısı neden önemlidir?",
+        "en": "Why do stabilised approach criteria and the go-around call matter?"
+      }
+    },
+    {
+      "id": "bb-asiana214-2013-dp2",
+      "afterTimelineStep": 4,
+      "prompt": {
+        "tr": "Yaklaşma stabilize değil ve go-around sınırı aşılıyor. Ne dersin?",
+        "en": "The approach is not stabilised and the go-around limit is passed. What do you say?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "tr": "Hemen go-around başlatırım.",
+            "en": "Start the go-around immediately."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "tr": "Son bir düzeltme yapıp iniş için devam ederim.",
+            "en": "Make one more correction and continue to land."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "tr": "Ekibin onayını bekler, sonra karar veririm.",
+            "en": "Wait for the crew’s agreement, then decide."
+          }
+        }
+      ],
+      "whatHappened": {
+        "tr": "Go-around kararı geç alındı ve uçak deniz duvarına çarptı.",
+        "en": "The go-around decision came late and the aircraft struck the seawall."
+      },
+      "discussion": {
+        "tr": "Go-around için hangi eşikleri önceden ekiple konuşursunuz?",
+        "en": "Which thresholds do you agree with the crew in advance for a go-around?"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "tr": "Rapor, mürettebatın iniş eğimini ve hız yönetimini bozmasını, hız izleme eksikliğini ve go-around’un gecikmesini ana faktörler olarak sayar.",
+      "en": "The report lists the crew mismanaging the descent and speed, inadequate airspeed monitoring and the delayed go-around as main factors."
+    },
+    {
+      "tr": "Otomatik hız kontrolünün istenmeden devre dışı kalması da bulgular arasındadır.",
+      "en": "The unintended disconnection of automatic airspeed control is among the findings."
+    }
+  ],
+  "crmSkills": [
+    "situational-awareness",
+    "decision-making",
+    "workload-management"
+  ],
+  "crmLessons": [
+    {
+      "tr": "Stabilize yaklaşma kriterleri aşılırsa erken ve net go-around kararı verilmelidir.",
+      "en": "If stabilised approach criteria are not met, make an early and clear go-around decision."
+    },
+    {
+      "tr": "Otomasyon modlarını, özellikle hız modunu, çağrıyla doğrulama alışkanlığı kazanın.",
+      "en": "Build the habit of confirming automation modes, especially speed mode, with a callout."
+    }
+  ],
+  "oneMinuteExample": {
+    "tr": "2013’te San Francisco’da stabilize olmayan görsel yaklaşmada go-around gecikti. Dersim: stabilize kriterleri aşılınca “go-around” diye net bir karar.",
+    "en": "In 2013 at San Francisco a go-around was delayed on an unstabilised visual approach. For my practice: when stabilisation criteria are missed, make a clear go-around call."
+  },
+  "reportSourceId": "src-ntsb-aar-14-01-asiana214"
+}

@@ -1,1 +1,1292 @@
-[]
+[
+  {
+    "id": "crm-captain-error",
+    "section": "crm",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Kaptan bir hata yaparsa ne yaparsın?",
+      "en": "What do you do if the captain makes an error?"
+    },
+    "hints": [
+      {
+        "tr": "Kademeli ve saygılı bir müdahale planı anlat.",
+        "en": "Describe a graduated and respectful intervention plan."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Hatayı net ve kısa söyle.",
+        "en": "State the error clearly and briefly."
+      },
+      {
+        "tr": "Önerini bir çözümle birlikte sun.",
+        "en": "Offer a suggestion with a solution."
+      },
+      {
+        "tr": "Gerekirse yükseltme yap.",
+        "en": "Escalate if necessary."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Kaptan yine de devam ederse?",
+        "en": "What if the captain still continues?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-fo-disagreement",
+    "section": "crm",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Yardımcı pilot olarak kaptanla fikir ayrılığında ne yaparsın?",
+      "en": "As a first officer, what do you do when you disagree with the captain?"
+    },
+    "hints": [
+      {
+        "tr": "Görüşünü gerekçeyle ve saygıyla ifade et.",
+        "en": "Express your view with reasons and respect."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Verileri paylaş.",
+        "en": "Share the data."
+      },
+      {
+        "tr": "Ortak karar arayışını göster.",
+        "en": "Show you seek a shared decision."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Kaptan kararını değiştirmezse?",
+        "en": "If the captain does not change the decision?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-fatigue-crew",
+    "section": "crm",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Ekip arkadaşın çok yorgun görünüyorsa ne yaparsın?",
+      "en": "What do you do if a crew member looks very tired?"
+    },
+    "hints": [
+      {
+        "tr": "Gözlem, konuşma ve bildirim adımlarını anlat.",
+        "en": "Describe observing, talking and reporting steps."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Durumu nazikçe konuş.",
+        "en": "Talk about it gently."
+      },
+      {
+        "tr": "Gerekirse amirine bildir.",
+        "en": "Report to a supervisor if necessary."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Yorgunluğu kabul etmezse?",
+        "en": "If they do not accept they are tired?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-workload-high",
+    "section": "crm",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "İş yükü çok arttığında ekip olarak nasıl dengeyi kurarsın?",
+      "en": "How do you rebalance the team when the workload spikes?"
+    },
+    "hints": [
+      {
+        "tr": "Görev dağılımı ve önceliklendirme.",
+        "en": "Task distribution and prioritisation."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Yükü açıkça paylaştır.",
+        "en": "Share the load explicitly."
+      },
+      {
+        "tr": "Sessiz kalmadan iletişim kur.",
+        "en": "Communicate instead of staying silent."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Hangi görevi ilk devredersin?",
+        "en": "Which task would you delegate first?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-situational-awareness",
+    "section": "crm",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Durumsal farkındalığını nasıl korursun?",
+      "en": "How do you maintain situational awareness?"
+    },
+    "hints": [
+      {
+        "tr": "Sürekli izleme ve bilgi paylaşımı.",
+        "en": "Continuous monitoring and information sharing."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Gösterge ve çevreyi düzenli kontrol et.",
+        "en": "Check instruments and surroundings regularly."
+      },
+      {
+        "tr": "Ekiple \"neler oluyor\" bilgisini paylaş.",
+        "en": "Share \"what is happening\" with the team."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Yanlış bir durum fark edersen?",
+        "en": "If you notice a wrong situation?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-hazard-in-cabin",
+    "section": "crm",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Kabinde bir sorun fark edersen ekibe nasıl iletirsin?",
+      "en": "How do you communicate a cabin issue you notice to the team?"
+    },
+    "hints": [
+      {
+        "tr": "Net, zamanında ve kısa bildirim.",
+        "en": "Clear, timely and brief notification."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Konu, yer ve etkiyi söyle.",
+        "en": "State the issue, location and effect."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Ekip bunu ciddiye almazsa?",
+        "en": "If the team does not take it seriously?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-authority-gradient",
+    "section": "crm",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Otorite farkı (authority gradient) olan bir ekipte nasıl konuşursun?",
+      "en": "How do you speak up in a team with a steep authority gradient?"
+    },
+    "hints": [
+      {
+        "tr": "Gerekçeli, yapılandırılmış ve kısa iletişim.",
+        "en": "Reasoned, structured and brief communication."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Endişeni somut verilerle belirt.",
+        "en": "State your concern with concrete data."
+      },
+      {
+        "tr": "Bir itiraz kelimesi kullan.",
+        "en": "Use a clear challenge phrase."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bu yaklaşım neden önemli?",
+        "en": "Why is this approach important?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-decision-making-crew",
+    "section": "crm",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Ekipte hızlı karar gerektiğinde nasıl karar verirsin?",
+      "en": "How do you make a quick decision when the crew needs one?"
+    },
+    "hints": [
+      {
+        "tr": "Durumu hızlıca değerlendir ve karar modeli kullan.",
+        "en": "Assess the situation quickly and use a decision model."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Seçenekleri hızlıca sırala.",
+        "en": "List the options quickly."
+      },
+      {
+        "tr": "Kararı açıkça duyur.",
+        "en": "Announce the decision clearly."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Karar yanlış çıkarsa?",
+        "en": "If the decision turns out wrong?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-task-saturation",
+    "section": "crm",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Görev yoğunluğu altında bir hata gördüğünde ne yaparsın?",
+      "en": "What do you do when you see an error under task saturation?"
+    },
+    "hints": [
+      {
+        "tr": "Önceliği güvenliğe ver ve kısa müdahale et.",
+        "en": "Prioritise safety and intervene briefly."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Hatayı hemen belirt.",
+        "en": "State the error immediately."
+      },
+      {
+        "tr": "Ekibe bir görev paylaştır.",
+        "en": "Delegate a task to the team."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bu anı nasıl önlersin?",
+        "en": "How do you prevent this moment?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-communication-breakdown",
+    "section": "crm",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "İletişim kesildiğinde ne yaparsın?",
+      "en": "What do you do when communication breaks down?"
+    },
+    "hints": [
+      {
+        "tr": "Yeniden doğrulama ve netleştirme.",
+        "en": "Re-verify and clarify."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Bilgiyi tekrar iste.",
+        "en": "Ask for the information again."
+      },
+      {
+        "tr": "Bir kontrol listesi kullan.",
+        "en": "Use a checklist."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Dil bariyeri varsa?",
+        "en": "If there is a language barrier?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-cultural-differences-crew",
+    "section": "crm",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Kültürel farklılıkların olduğu bir ekipte güvenliği nasıl korursun?",
+      "en": "How do you keep safety in a crew with cultural differences?"
+    },
+    "hints": [
+      {
+        "tr": "Açık iletişim ve standart prosedür.",
+        "en": "Open communication and standard procedures."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Standart terminoloji kullan.",
+        "en": "Use standard terminology."
+      },
+      {
+        "tr": "Beklentileri baştan konuş.",
+        "en": "Discuss expectations at the start."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bir yanlış anlaşılma olursa?",
+        "en": "If a misunderstanding happens?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-complacency",
+    "section": "crm",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Rutin uçuşlarda gevşeme (complacency) nasıl önlenir?",
+      "en": "How can complacency be avoided on routine flights?"
+    },
+    "hints": [
+      {
+        "tr": "Dikkati canlı tutma ve sorgulama.",
+        "en": "Keeping attention alive and questioning."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Kontrol listelerine saygı göster.",
+        "en": "Respect the checklists."
+      },
+      {
+        "tr": "Ekibi birbirini sorgulamaya teşvik et.",
+        "en": "Encourage the team to question each other."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Hiç hata yapmadığını düşünürsen?",
+        "en": "If you think you never make mistakes?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-stress-contagion",
+    "section": "crm",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Ekipteki panik yayıldığında ne yaparsın?",
+      "en": "What do you do when panic spreads in the crew?"
+    },
+    "hints": [
+      {
+        "tr": "Sakin bir ses olmak ve yapılandırılmış ilerleme.",
+        "en": "Be a calm voice and proceed in a structured way."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Net talimat ver.",
+        "en": "Give clear instructions."
+      },
+      {
+        "tr": "Kendi nefesini kontrol et.",
+        "en": "Control your own breathing."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Panik sürerse?",
+        "en": "If the panic continues?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-information-sharing",
+    "section": "crm",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Bilgiyi ekiple nasıl paylaşırsın?",
+      "en": "How do you share information with the team?"
+    },
+    "hints": [
+      {
+        "tr": "Zamanında, net ve tekrar alınan bilgiyle.",
+        "en": "Timely, clear and with read-back."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Önemli bilgiyi ilk vur.",
+        "en": "Lead with the important information."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Ne zaman bilgi paylaşmazsın?",
+        "en": "When would you not share information?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-briefing-quality",
+    "section": "crm",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Uçuş öncesi brifingi neden önemlidir?",
+      "en": "Why is a pre-flight briefing important?"
+    },
+    "hints": [
+      {
+        "tr": "Ortak zihinsel model oluşturma.",
+        "en": "Building a shared mental model."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Plan ve olası sorunları konuş.",
+        "en": "Discuss the plan and possible problems."
+      },
+      {
+        "tr": "Herkesin soru sormasını teşvik et.",
+        "en": "Encourage everyone to ask questions."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Brifingde ne eksik kalırsa?",
+        "en": "If something is missing from the briefing?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-leadership-crm",
+    "section": "crm",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Sen komutansan ekibe nasıl liderlik edersin?",
+      "en": "If you are the captain, how do you lead the crew?"
+    },
+    "hints": [
+      {
+        "tr": "Açıklık, saygı ve karar sorumluluğu.",
+        "en": "Openness, respect and decision responsibility."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Ekip görüşünü davet et.",
+        "en": "Invite the team’s views."
+      },
+      {
+        "tr": "Son kararı net bildir.",
+        "en": "Communicate the final decision clearly."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Ekip sana karşı çıkarsa?",
+        "en": "If the team challenges you?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-follower-role",
+    "section": "crm",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Takipçi (follower) rolünde iyi bir ekip üyesi nasıl olursun?",
+      "en": "How do you become a good team member in a follower role?"
+    },
+    "hints": [
+      {
+        "tr": "Proaktif destek ve saygılı itiraz.",
+        "en": "Proactive support and respectful challenge."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Liderin kararını destekle.",
+        "en": "Support the leader’s decisions."
+      },
+      {
+        "tr": "Gerektiğinde sesini yükselt.",
+        "en": "Raise your voice when needed."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Lider yanlış yönlendirirse?",
+        "en": "If the leader gives wrong guidance?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-error-disclosure",
+    "section": "crm",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Kendi hatanı ekibe nasıl bildirirsin?",
+      "en": "How do you disclose your own error to the team?"
+    },
+    "hints": [
+      {
+        "tr": "Açık ve zamanında bildirim.",
+        "en": "Open and timely disclosure."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Hatayı, etkisini ve planını söyle.",
+        "en": "State the error, its effect and your plan."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bunu bildirmekten korkarsan?",
+        "en": "If you fear reporting it?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-monitoring-partner",
+    "section": "crm",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Partnerinin çalışmasını nasıl izlersin?",
+      "en": "How do you monitor your partner’s work?"
+    },
+    "hints": [
+      {
+        "tr": "Karşılıklı kontrol ve nazik sorgulama.",
+        "en": "Mutual checking and gentle questioning."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Hataları saygıyla söyle.",
+        "en": "State errors respectfully."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Partner kontrolünü kabul etmezse?",
+        "en": "If the partner does not accept checks?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-handover-crm",
+    "section": "crm",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Vardiya devrinde neler önemlidir?",
+      "en": "What matters during a shift handover?"
+    },
+    "hints": [
+      {
+        "tr": "Eksiksiz bilgi aktarımı.",
+        "en": "Complete transfer of information."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Açık işleri ve riskleri söyle.",
+        "en": "State open items and risks."
+      },
+      {
+        "tr": "Geri bildirim iste.",
+        "en": "Ask for feedback."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bir şey atlanırsa?",
+        "en": "If something is skipped?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-passenger-pressure",
+    "section": "crm",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Yolcu veya kabin ekibi baskı yaparak kalkışı hızlandırmanı isterse ne yaparsın?",
+      "en": "What do you do if passengers or cabin crew pressure you to speed up departure?"
+    },
+    "hints": [
+      {
+        "tr": "Güvenlik prosedürlerini koru.",
+        "en": "Keep safety procedures."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Nedenini açıkla.",
+        "en": "Explain the reason."
+      },
+      {
+        "tr": "Kabin ekibiyle iletişim kur.",
+        "en": "Communicate with the cabin crew."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Baskı devam ederse?",
+        "en": "If pressure continues?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-night-ops-crm",
+    "section": "crm",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Gece operasyonunda ekip iletişimini nasıl güçlendirirsin?",
+      "en": "How do you strengthen team communication during night operations?"
+    },
+    "hints": [
+      {
+        "tr": "Net sesli doğrulama.",
+        "en": "Clear verbal confirmation."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Tekrar et ve onayla.",
+        "en": "Repeat and confirm."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Yorgunlukta iletişim nasıl etkilenir?",
+        "en": "How is communication affected by fatigue?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-new-colleague",
+    "section": "crm",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Yeni bir ekip arkadaşıyla ilk uçuşunda neler yaparsın?",
+      "en": "What do you do on the first flight with a new colleague?"
+    },
+    "hints": [
+      {
+        "tr": "Tanışma, beklenti ve brifing.",
+        "en": "Introduction, expectations and briefing."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Rollerinizi netleştirin.",
+        "en": "Clarify your roles."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "İlk uçuşta bir anlaşmazlık olursa?",
+        "en": "If a disagreement happens on the first flight?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-mistake-reporting-crm",
+    "section": "crm",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Bir olayı raporlamak yerine gizlemek istediğini hissedersen ne yaparsın?",
+      "en": "What do you do if you feel like hiding an incident instead of reporting it?"
+    },
+    "hints": [
+      {
+        "tr": "Raporlamanın güvenlik değerini vurgula.",
+        "en": "Emphasise the safety value of reporting."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Raporlama kültürüne bağlı kal.",
+        "en": "Stay committed to reporting culture."
+      },
+      {
+        "tr": "Destek iste.",
+        "en": "Ask for support."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bu hissi nasıl yönetirsin?",
+        "en": "How do you manage this feeling?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-priority-conflict",
+    "section": "crm",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Güvenlik ile zaman baskısı çatıştığında hangisini seçersin?",
+      "en": "What do you choose when safety conflicts with time pressure?"
+    },
+    "hints": [
+      {
+        "tr": "Güvenliği önceliklendir.",
+        "en": "Prioritise safety."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Gecikmeyi açıkla.",
+        "en": "Explain the delay."
+      },
+      {
+        "tr": "Alternatif çözümleri değerlendir.",
+        "en": "Assess alternative solutions."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Gecikme yolcuları etkilerse?",
+        "en": "If the delay affects passengers?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-ops-pressure-weather",
+    "section": "crm",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Hava durumu sınırda ve şirket uçuş kararı baskısı yaparsa ne yaparsın?",
+      "en": "If weather is marginal and there is pressure to fly, what do you do?"
+    },
+    "hints": [
+      {
+        "tr": "Bağımsız ve güvenlik temelli karar ver.",
+        "en": "Make an independent, safety-based decision."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Verileri kayda geçir.",
+        "en": "Record the data."
+      },
+      {
+        "tr": "Kararını gerekçelendir.",
+        "en": "Justify your decision."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Karar reddedilirse?",
+        "en": "If the decision is rejected?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-receiving-feedback-crm",
+    "section": "crm",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Ekip içinde bir geri bildirim aldığında nasıl tepki verirsin?",
+      "en": "How do you respond when you receive feedback within the team?"
+    },
+    "hints": [
+      {
+        "tr": "Açık dinleme ve uygulama.",
+        "en": "Open listening and application."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Teşekkür et ve planını anlat.",
+        "en": "Thank them and describe your plan."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Geri bildirim adil değilse?",
+        "en": "If the feedback is unfair?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-team-trust",
+    "section": "crm",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Ekipte güven nasıl kurulur?",
+      "en": "How is trust built in a team?"
+    },
+    "hints": [
+      {
+        "tr": "Tutarlılık, dürüstlük ve birlikte çalışma.",
+        "en": "Consistency, honesty and working together."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Küçük davranışların etkisini anlat.",
+        "en": "Describe the effect of small behaviours."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Güven kaybolursa?",
+        "en": "If trust is lost?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-ops-emergency-crm",
+    "section": "crm",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Bir acil durumda ekibin rollerini nasıl dağıtırsın?",
+      "en": "How do you distribute roles in an emergency?"
+    },
+    "hints": [
+      {
+        "tr": "Net görev paylaşımı ve iletişim.",
+        "en": "Clear task sharing and communication."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Her kişinin görevini adıyla söyle.",
+        "en": "Name each person’s task."
+      },
+      {
+        "tr": "Bilgi akışını kontrol et.",
+        "en": "Control the information flow."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bir görev tamamlanmazsa?",
+        "en": "If a task is not completed?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "crm-professional-attitude",
+    "section": "crm",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Profesyonel tutum sence neyi gerektirir?",
+      "en": "What does professional attitude require in your view?"
+    },
+    "hints": [
+      {
+        "tr": "Sorumluluk, saygı ve öğrenme isteği.",
+        "en": "Responsibility, respect and willingness to learn."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Bir davranış örneği ver.",
+        "en": "Give a behavioural example."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bu tutumu nasıl gösterirsin?",
+        "en": "How do you show this attitude?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  }
+]

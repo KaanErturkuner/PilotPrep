@@ -1,1 +1,1506 @@
-[]
+[
+  {
+    "id": "agk-safe-life",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (01) structural design"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 2,
+    "tags": [
+      "yapı"
+    ],
+    "classic": true,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Yorulma ömrünü sınırlayarak tasarlanan ve belirli saat/çevrimde değiştirilen yapısal yaklaşım hangisidir?",
+      "en": "Which structural approach limits fatigue life and requires replacement at a set number of hours or cycles?"
+    },
+    "explanation": {
+      "tr": "Safe-life tasarımında parça, tanımlı ömür sonunda değiştirilir.",
+      "en": "Safe-life design replaces the part at its defined life limit."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Güvenli ömür (safe-life)",
+          "en": "Safe-life"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Sürekli hasar toleransı (damage tolerance)",
+          "en": "Damage tolerance"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Kendini onaran yapı",
+          "en": "Self-healing structure"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Yedekli kanat tasarımı",
+          "en": "Redundant wing design"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "agk-fail-safe",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (01) safety objectives"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 2,
+    "tags": [
+      "yapı"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Fail-safe tasarımda bir yapısal eleman arızalandığında yük diğer elemanlara aktarılır.",
+      "en": "In fail-safe design, when one structural element fails, the load is transferred to other elements."
+    },
+    "explanation": {
+      "tr": "Fail-safe ilkesi, tek bir elemanın arızasının yapıyı tehlikeye atmamasını hedefler.",
+      "en": "The fail-safe principle ensures a single element failure does not endanger the structure."
+    },
+    "answer": true
+  },
+  {
+    "id": "agk-redundancy",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (03) redundancy"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 2,
+    "tags": [
+      "yapı"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Bazı sistemler güvenlik için iki veya üç kez çoğaltılır (duplicated/triplicated).",
+      "en": "Some systems are duplicated or triplicated for safety."
+    },
+    "explanation": {
+      "tr": "LO (03): bazı sistemler yedeklilik için çoğaltılır.",
+      "en": "LO (03): some systems are duplicated or triplicated for redundancy."
+    },
+    "answer": true
+  },
+  {
+    "id": "agk-stress",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (01) stress and strain"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 1,
+    "tags": [
+      "yapı"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Gerilme (stress) nedir?",
+      "en": "What is stress?"
+    },
+    "explanation": {
+      "tr": "Gerilme, birim alana düşen iç kuvvettir; uzama ise gerilme sonucu oluşan deformasyondur.",
+      "en": "Stress is internal force per unit area; strain is the resulting deformation."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Birim alan başına düşen iç kuvvet",
+          "en": "Internal force per unit area"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Birim kütle başına enerji",
+          "en": "Energy per unit mass"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Birim zamanda uzama",
+          "en": "Elongation per unit time"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Birim hacim başına kütle",
+          "en": "Mass per unit volume"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "agk-fatigue",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (02) fatigue"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 2,
+    "tags": [
+      "yapı"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Yorulma (fatigue) hasarının temel nedeni nedir?",
+      "en": "What is the main cause of fatigue damage?"
+    },
+    "explanation": {
+      "tr": "Yorulma, tekrarlanan değişken gerilmeler altında oluşan çatlak büyümesidir.",
+      "en": "Fatigue is crack growth under repeated varying stresses."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Tekrarlayan değişken yükler",
+          "en": "Repeated varying loads"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Tek bir büyük darbe",
+          "en": "A single large impact"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Sadece sıcaklık",
+          "en": "Temperature alone"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Boya kalınlığı",
+          "en": "Paint thickness"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "agk-corrosive-fluids",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (06) corrosion"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 1,
+    "tags": [
+      "yapı"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Uçaktaki bazı sıvılar (ör. akü elektroliti) aşındırıcıdır.",
+      "en": "Some fluids carried on aircraft, such as battery electrolyte, are corrosive."
+    },
+    "explanation": {
+      "tr": "LO (06): uçakta aşındırıcı sıvılar bulunur.",
+      "en": "LO (06): aircraft carry highly corrosive fluids."
+    },
+    "answer": true
+  },
+  {
+    "id": "agk-alloys",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (03) materials"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 2,
+    "tags": [
+      "yapı"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Saf metal yerine alaşım kullanılmasının temel nedeni nedir?",
+      "en": "What is the main reason for using alloys rather than pure metals?"
+    },
+    "explanation": {
+      "tr": "LO (03): alaşımlar, saf metallere göre daha iyi mekanik özellikler sağlar.",
+      "en": "LO (03): alloys give better mechanical properties than pure metals."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Mukavemet ve sertliği artırmak",
+          "en": "To increase strength and hardness"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Ağırlığı artırmak",
+          "en": "To increase weight"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Elektrik iletkenliğini sıfırlamak",
+          "en": "To make it non-conductive"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Maliyeti sıfırlamak",
+          "en": "To reduce cost to zero"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "agk-flutter",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (03) flutter"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 3,
+    "tags": [
+      "yapı"
+    ],
+    "classic": true,
+    "type": "true-false",
+    "prompt": {
+      "tr": "Flutter, aerodinamik kuvvetler ile yapısal esneklik arasındaki etkileşimle oluşan kendi kendini besleyen bir titreşimdir.",
+      "en": "Flutter is a self-sustaining vibration caused by interaction between aerodynamic forces and structural flexibility."
+    },
+    "explanation": {
+      "tr": "LO (03): flutter ilkesi ve sönümleme açıklanır.",
+      "en": "LO (03): the principle of flutter and its damping are explained."
+    },
+    "answer": true
+  },
+  {
+    "id": "agk-primary-control",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (01) primary flight control"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 1,
+    "tags": [
+      "uçuş kontrol"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Birincil uçuş kontrolleri hangi eksenleri kontrol eder?",
+      "en": "Which axes do the primary flight controls govern?"
+    },
+    "explanation": {
+      "tr": "LO (01): birincil kontroller pitch (yunuslama), roll (yalpa) ve yaw (sapma) eksenlerini kontrol eder.",
+      "en": "LO (01): primary controls govern pitch, roll and yaw."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Pitch, roll ve yaw",
+          "en": "Pitch, roll and yaw"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Sadece roll",
+          "en": "Roll only"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Yalnızca flap ve slat",
+          "en": "Flaps and slats only"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Sadece hız",
+          "en": "Airspeed only"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "agk-secondary-control",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (01) secondary flight control"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 1,
+    "tags": [
+      "uçuş kontrol"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Aşağıdakilerden hangisi ikincil uçuş kontrolüdür?",
+      "en": "Which of these is a secondary flight control?"
+    },
+    "explanation": {
+      "tr": "LO (01): flap, slat, spoiler ve trim ikincil kontrollerdir.",
+      "en": "LO (01): flaps, slats, spoilers and trim are secondary controls."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Flap",
+          "en": "Flap"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Aileron",
+          "en": "Aileron"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Elevatör",
+          "en": "Elevator"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Rudder",
+          "en": "Rudder"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "agk-feel-powered",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (02)–(03) control systems"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 2,
+    "tags": [
+      "uçuş kontrol"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Tam güçlü (fully powered) kontrol sisteminde pilotun kuvvet hissi için bir hissetme (feel) sistemi gereklidir.",
+      "en": "A fully powered control system requires a feel system to give the pilot force feedback."
+    },
+    "explanation": {
+      "tr": "LO (03): tam güçlü sistemde feel sistemi gereklidir; kısmi güçlüde gerekmeyebilir (LO (02)).",
+      "en": "LO (03): a fully powered system needs a feel system; a partially powered one may not (LO (02))."
+    },
+    "answer": true
+  },
+  {
+    "id": "agk-fbw-irreversible",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (03) FBW"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 3,
+    "tags": [
+      "uçuş kontrol"
+    ],
+    "classic": true,
+    "type": "true-false",
+    "prompt": {
+      "tr": "Fly-by-wire (FBW) sistemi, yapısı gereği her zaman geri dönüşsüz (irreversible) bir kontrol sistemidir.",
+      "en": "A fly-by-wire (FBW) system is always irreversible by design."
+    },
+    "explanation": {
+      "tr": "LO (03): FBW sistemi her zaman geri dönüşsüzdür.",
+      "en": "LO (03): an FBW system is always irreversible."
+    },
+    "answer": true
+  },
+  {
+    "id": "agk-pitch-trim",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (14) trim system"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 2,
+    "tags": [
+      "uçuş kontrol"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Pitch trim’in işlevi nedir?",
+      "en": "What is the function of pitch trim?"
+    },
+    "explanation": {
+      "tr": "Trim, kumanda kuvvetini sıfırlayacak şekilde yüzey konumunu ayarlar.",
+      "en": "Trim adjusts a surface position to reduce control force."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Kumanda kuvvetini azaltacak şekilde yunuslama dengesini ayarlamak",
+          "en": "Adjusting pitch balance to reduce control force"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Motor gücünü artırmak",
+          "en": "Increasing engine power"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Freni devreye sokmak",
+          "en": "Applying brakes"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Kabin sıcaklığını ayarlamak",
+          "en": "Setting cabin temperature"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "agk-hyd-principle",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (01) hydraulics"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 1,
+    "tags": [
+      "hidrolik"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Hidrolik sistemler hangi temel fizik prensibine dayanır?",
+      "en": "Which physical principle do hydraulic systems rely on?"
+    },
+    "explanation": {
+      "tr": "LO (01): hidromekanik, Pascal prensibine dayanır; sıkıştırılamaz sıvı basıncı her yöne iletilir.",
+      "en": "LO (01): hydromechanics is based on Pascal’s principle; pressure in an incompressible fluid is transmitted equally in all directions."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Pascal prensibi",
+          "en": "Pascal’s principle"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Bernoulli prensibi",
+          "en": "Bernoulli’s principle"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Ohm yasası",
+          "en": "Ohm’s law"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Newton’un üçüncü yasası",
+          "en": "Newton’s third law"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "agk-hyd-mix",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (04) hydraulic fluids"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 2,
+    "tags": [
+      "hidrolik"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Farklı tip hidrolik sıvılar birbirine karıştırılmamalıdır.",
+      "en": "Different types of hydraulic fluid must not be mixed."
+    },
+    "explanation": {
+      "tr": "LO (04): farklı hidrolik sıvı tipleri karıştırılamaz.",
+      "en": "LO (04): different hydraulic fluid types cannot be mixed."
+    },
+    "answer": true
+  },
+  {
+    "id": "agk-hyd-skin",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (02) hydraulic fluids"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 2,
+    "tags": [
+      "hidrolik"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Hidrolik sıvılar cilt ve göz için tahriş edicidir.",
+      "en": "Hydraulic fluids irritate skin and eyes."
+    },
+    "explanation": {
+      "tr": "LO (02): hidrolik sıvılar cilt ve gözü tahriş eder.",
+      "en": "LO (02): hydraulic fluids are irritating to skin and eyes."
+    },
+    "answer": true
+  },
+  {
+    "id": "agk-demand-pump",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (14) hydraulic pumps"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 2,
+    "tags": [
+      "hidrolik"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Talep pompası (demand pump) ne yapar?",
+      "en": "What does a demand pump do?"
+    },
+    "explanation": {
+      "tr": "LO (14): talep pompası, sistemin ihtiyacına göre akışı ayarlar ve basıncı korur.",
+      "en": "LO (14): a demand pump adjusts flow to system needs and maintains pressure."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Sistem talebine göre akışı ayarlayıp basıncı korur",
+          "en": "Adjusts flow to system demand and maintains pressure"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Sürekli maksimum akış verir",
+          "en": "Always delivers maximum flow"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Yalnızca yakıt pompalar",
+          "en": "Pumps only fuel"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Hava filtreler",
+          "en": "Filters air"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "agk-vlo",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (07) landing gear speeds"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 2,
+    "tags": [
+      "iniş takımı"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "VLO, iniş takımı için hangi hızı ifade eder?",
+      "en": "What does VLO mean for landing gear?"
+    },
+    "explanation": {
+      "tr": "LO (07): VLO, iniş takımı çalışma hızı sınırıdır.",
+      "en": "LO (07): VLO is the landing gear operating speed limit."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "İniş takımının uzatılıp çekilebildiği maksimum operasyon hızı",
+          "en": "Maximum speed for extending/retracting the landing gear"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Minimum tırmanma hızı",
+          "en": "Minimum climb speed"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Yatay uçuşta maksimum hız",
+          "en": "Maximum level speed"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Stall hızı",
+          "en": "Stall speed"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "agk-gear-emergency",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (09) emergency gear extension"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 2,
+    "tags": [
+      "iniş takımı"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Acil durumda iniş takımı alternatif yöntemlerle (ör. yerçekimi veya yedek basınç) uzatılabilir.",
+      "en": "In an emergency, the landing gear can be extended by alternative methods such as gravity or a backup pressure source."
+    },
+    "explanation": {
+      "tr": "LO (09): acil iniş takımı uzatma yöntemleri vardır.",
+      "en": "LO (09): emergency gear extension methods exist."
+    },
+    "answer": true
+  },
+  {
+    "id": "agk-antiskid",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (01) anti-skid"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 1,
+    "tags": [
+      "fren"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Anti-skid sistemi ne yapar?",
+      "en": "What does the anti-skid system do?"
+    },
+    "explanation": {
+      "tr": "LO (01): anti-skid, aşırı frenlemede tekerlek kaymasını/kilitlenmesini önler.",
+      "en": "LO (01): anti-skid prevents excessive braking that would lock the wheel."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Aşırı frenlemede tekerleğin kilitlenmesini önler",
+          "en": "Prevents wheel lock-up during excessive braking"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Frenleri sürekli sıkı tutar",
+          "en": "Keeps brakes permanently applied"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Lastik basıncını artırır",
+          "en": "Increases tyre pressure"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Kanat açısını ayarlar",
+          "en": "Adjusts wing angle"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "agk-autobrake",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (01) autobrake"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 2,
+    "tags": [
+      "fren"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Autobrake sistemi, iniş sonrası frenlemeyi pilotun seçtiği seviyeye göre otomatik uygular.",
+      "en": "Autobrake applies braking automatically after landing at the level selected by the pilot."
+    },
+    "explanation": {
+      "tr": "LO (01): autobrake, seçilen seviyeye göre otomatik fren uygular.",
+      "en": "LO (01): autobrake applies braking automatically at the selected level."
+    },
+    "answer": true
+  },
+  {
+    "id": "agk-fusible-plug",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (03) tyres"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 2,
+    "tags": [
+      "lastik"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Termal (fusible) plug ne işe yarar?",
+      "en": "What is a thermal (fusible) plug for?"
+    },
+    "explanation": {
+      "tr": "LO (03): termal plug, aşırı ısıda lastiği güvenli şekilde tahliye eder.",
+      "en": "LO (03): a thermal plug releases tyre pressure safely when overheated."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Aşırı ısınmada lastik basıncını tahliye eder",
+          "en": "Releases tyre pressure when overheated"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Frenleri soğutur",
+          "en": "Cools the brakes"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Motoru durdurur",
+          "en": "Shuts down the engine"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Yakıt sızıntısını önler",
+          "en": "Prevents fuel leaks"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "agk-tyre-speed",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (05) tyres"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 2,
+    "tags": [
+      "lastik"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Lastiklerin azami yer hızı sınırı vardır; aşırı hız lastiği ısıtıp hasar verebilir.",
+      "en": "Tyres have a ground-speed limit; excess speed can overheat and damage them."
+    },
+    "explanation": {
+      "tr": "LO (05): lastiklerin yer hızı sınırlıdır.",
+      "en": "LO (05): tyre ground speed is limited."
+    },
+    "answer": true
+  },
+  {
+    "id": "agk-pressurisation",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (07) pressurisation"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 1,
+    "tags": [
+      "klima"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Basınçlandırma sisteminin temel amacı nedir?",
+      "en": "What is the main purpose of the pressurisation system?"
+    },
+    "explanation": {
+      "tr": "LO (07): basınçlandırma, yüksek irtifada kabin basıncını güvenli tutar.",
+      "en": "LO (07): pressurisation keeps cabin pressure safe at altitude."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Yüksek irtifada kabin basıncını güvenli seviyede tutmak",
+          "en": "To keep cabin pressure at a safe level at altitude"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Yakıt basıncını artırmak",
+          "en": "To increase fuel pressure"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Hidrolik basıncı ayarlamak",
+          "en": "To set hydraulic pressure"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Pitot basıncını ölçmek",
+          "en": "To measure pitot pressure"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "agk-hot-trim-air",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (05) air conditioning"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 2,
+    "tags": [
+      "klima"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Sıcak trim hava (hot trim air) ne için kullanılır?",
+      "en": "What is hot trim air used for?"
+    },
+    "explanation": {
+      "tr": "LO (05): sıcak trim hava, kabin sıcaklığını ince ayar ile kontrol eder.",
+      "en": "LO (05): hot trim air fine-tunes cabin temperature."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Kabin sıcaklığını ince ayarlamak",
+          "en": "Fine-tuning cabin temperature"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Yağmur sensörünü ısıtmak",
+          "en": "Heating the rain sensor"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Pitot tüpünü ısıtmak",
+          "en": "Heating the pitot tube"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Motor yağını ısıtmak",
+          "en": "Heating engine oil"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "agk-bleed-air",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (02)–(04) bleed air"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 2,
+    "tags": [
+      "klima"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Motorlardan alınan bleed air, kabin basınçlandırma ve klima için kullanılabilir.",
+      "en": "Bleed air taken from the engines can be used for pressurisation and air conditioning."
+    },
+    "explanation": {
+      "tr": "LO (02)/(04): bir uçakta bleed air kaynağı basınçlandırma ve klimaya sağlanır.",
+      "en": "LO (02)/(04): on an aeroplane bleed air supplies pressurisation and air conditioning."
+    },
+    "answer": true
+  },
+  {
+    "id": "agk-pitot-indicator",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "022 pitot-static"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 1,
+    "tags": [
+      "pitot-statik"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Pitot basıncı hangi göstergeyi besler?",
+      "en": "Which indicator is fed by pitot pressure?"
+    },
+    "explanation": {
+      "tr": "Pitot basıncı hız göstergesine (ASI) bağlanır.",
+      "en": "Pitot pressure is connected to the airspeed indicator."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Hız göstergesi (ASI)",
+          "en": "Airspeed indicator (ASI)"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Pusula",
+          "en": "Compass"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Suni ufuk",
+          "en": "Attitude indicator"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Sıcaklık göstergesi",
+          "en": "Temperature gauge"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "agk-static-indicators",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "022 pitot-static"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 2,
+    "tags": [
+      "pitot-statik"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Statik basınç hangi göstergelerde kullanılır?",
+      "en": "Static pressure is used in which indicators?"
+    },
+    "explanation": {
+      "tr": "Statik basınç altimetre, dikey hız ve hız göstergesi için kullanılır.",
+      "en": "Static pressure feeds the altimeter, vertical speed indicator and airspeed indicator."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Altimetre ve dikey hız göstergesi",
+          "en": "Altimeter and vertical speed indicator"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Sadece motor göstergesi",
+          "en": "Engine indicator only"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Yakıt miktarı göstergesi",
+          "en": "Fuel quantity gauge"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Pusula",
+          "en": "Compass"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "agk-gyro-principles",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "022 gyroscopic instruments"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 2,
+    "tags": [
+      "jiroskop"
+    ],
+    "classic": true,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Jiroskopun temel özellikleri hangileridir?",
+      "en": "What are the basic properties of a gyroscope?"
+    },
+    "explanation": {
+      "tr": "Jiroskop, dönme ekseninin yönünü koruma (rijitlik) ve uygulanan kuvvete dik yönde tepki verme (presesyon) özelliklerine sahiptir.",
+      "en": "A gyroscope keeps its spin axis orientation (rigidity) and reacts at 90° to an applied force (precession)."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Rijitlik (rigidity) ve presesyon (precession)",
+          "en": "Rigidity and precession"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Manyetik çekim ve endüksiyon",
+          "en": "Magnetic attraction and induction"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Kapasitans ve direnç",
+          "en": "Capacitance and resistance"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Termal genleşme ve sürtünme",
+          "en": "Thermal expansion and friction"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "agk-aileron-axis",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 LO (01) primary flight control"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "agk",
+    "difficulty": 1,
+    "tags": [
+      "uçuş kontrol"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Kanat ucu kanatçıkları (aileron) hangi eksende kontrol sağlar?",
+      "en": "About which axis do ailerons provide control?"
+    },
+    "explanation": {
+      "tr": "Aileronlar roll (yalpa) ekseninde kontrol sağlar.",
+      "en": "Ailerons control roll."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Roll (yalpa) ekseni",
+          "en": "Roll axis"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Pitch (yunuslama) ekseni",
+          "en": "Pitch axis"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Yaw (sapma) ekseni",
+          "en": "Yaw axis"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Düşey eksen",
+          "en": "Vertical axis only"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  }
+]

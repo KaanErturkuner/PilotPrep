@@ -1,1 +1,125 @@
-{ "sources": [] }
+{
+  "sources": [
+    {
+      "id": "src-easa-ed2018-001r-appendix1",
+      "type": "regulation",
+      "title": "Appendix to Annex I to ED Decision 2018/001/R — AMC & GM to Part-FCL (ATPL syllabus, subjects 050, 081)",
+      "publisher": "EASA",
+      "edition": "ED Decision 2018/001/R (kullanıcının sağladığı PDF kopyası, 979 sayfa)",
+      "url": "https://www.easa.europa.eu/",
+      "accessedAt": "2026-12-17",
+      "license": "EASA belgesi, yalnızca bilgi amaçlı; metin kopyalanmaz, yalnızca atıf ve kendi cümlelerimiz",
+      "notes": "Sayfa aralıkları: 050 Meteorology s.540–565; 081 Principles of Flight s.860–935 (\"Page X of 979\"). Tam belge URL’si kaydedilmedi; yayıncı ana sayfası yazıldı."
+    },
+    {
+      "id": "src-ntsb-aar-79-07-united173",
+      "type": "accident-report",
+      "title": "United Airlines Flight 173, DC-8-61, Portland, Oregon, 28 Dec 1978 (NTSB/AAR-79/07)",
+      "publisher": "NTSB",
+      "edition": "NTSB/AAR-79/07, 1979",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR7907.pdf",
+      "accessedAt": "2026-12-18",
+      "license": "Resmi kaza raporu (kamuya açık); metin kopyalanmaz, yalnızca atıf ve kendi cümlelerimiz",
+      "notes": "Bağlantı arama sonucundan. Bulgular tam metinden doğrulanmalı (A6-06)."
+    },
+    {
+      "id": "src-ntsb-aar-82-08-airflorida90",
+      "type": "accident-report",
+      "title": "Air Florida Boeing 737-222 N62AF, collision with 14th Street Bridge near Washington National Airport (NTSB/AAR-82-08)",
+      "publisher": "NTSB",
+      "edition": "NTSB/AAR-82-08, 1982",
+      "url": "https://www.faa.gov/sites/faa.gov/files/AAR82-08.pdf",
+      "accessedAt": "2026-12-18",
+      "license": "Resmi kaza raporu (kamuya açık); metin kopyalanmaz, yalnızca atıf ve kendi cümlelerimiz",
+      "notes": "FAA barındığı kopya. Tarih/sayfa sayısı kaynaklarda farklı görünüyor; tam metin doğrulanmalı."
+    },
+    {
+      "id": "src-ntsb-aar-90-06-united232",
+      "type": "accident-report",
+      "title": "United Airlines Flight 232, McDonnell Douglas DC-10-10, Sioux City, Iowa, 19 Jul 1989 (NTSB/AAR-90/06)",
+      "publisher": "NTSB",
+      "edition": "NTSB/AAR-90/06, 1990",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR-90-06.pdf",
+      "accessedAt": "2026-12-18",
+      "license": "Resmi kaza raporu (kamuya açık); metin kopyalanmaz, yalnızca atıf ve kendi cümlelerimiz",
+      "notes": "Bağlantı arama sonucundan. Probable cause ifadesi tam metinden doğrulanmalı."
+    },
+    {
+      "id": "src-aaib-4-1990-kegworth",
+      "type": "accident-report",
+      "title": "AAIB Accident Report 4/90, Boeing 737-400 G-OBME, Kegworth, 8 Jan 1989",
+      "publisher": "UK AAIB",
+      "edition": "AAIB Report 4/90, 1990",
+      "url": "https://www.gov.uk/government/organisations/air-accidents-investigation-branch",
+      "accessedAt": "2026-12-18",
+      "license": "Resmi kaza raporu (kamuya açık); metin kopyalanmaz, yalnızca atıf ve kendi cümlelerimiz",
+      "notes": "Sayfa AAIB ana sayfası; rapor PDF’i bu sayfadan bulunmalı."
+    },
+    {
+      "id": "src-ntsb-aar-10-03-usairways1549",
+      "type": "accident-report",
+      "title": "Loss of Thrust in Both Engines After Encountering a Flock of Birds and Subsequent Ditching on the Hudson River, US Airways 1549 (NTSB/AAR-10/03)",
+      "publisher": "NTSB",
+      "edition": "NTSB/AAR-10/03, 2010",
+      "url": "https://www.ntsb.gov/investigations/accidentreports/reports/aar1003.pdf",
+      "accessedAt": "2026-12-18",
+      "license": "Resmi kaza raporu (kamuya açık); metin kopyalanmaz, yalnızca atıf ve kendi cümlelerimiz",
+      "notes": "Bağlantı arama sonucundan. Bulgular tam metinden doğrulanmalı."
+    },
+    {
+      "id": "src-bea-af447-final-2012",
+      "type": "accident-report",
+      "title": "Accident on 1st June 2009 to the Airbus A330-203 F-GZCP, Final Report",
+      "publisher": "BEA",
+      "edition": "Final report, 5 July 2012 (English)",
+      "url": "https://bea.aero/uploads/tx_elyextendttnews/presentation.rapport.final.05juillet2012.en_02.pdf",
+      "accessedAt": "2026-12-18",
+      "license": "Resmi kaza raporu (kamuya açık); metin kopyalanmaz, yalnızca atıf ve kendi cümlelerimiz",
+      "notes": "Bağlantı arama sonucundan (BEA). Bulgular tam metinden doğrulanmalı."
+    },
+    {
+      "id": "src-ntsb-aar-10-01-colgan3407",
+      "type": "accident-report",
+      "title": "Loss of Control on Approach, Colgan Air Inc. (Continental Connection 3407), Bombardier DHC-8-400, Clarence Center NY (NTSB/AAR-10/01)",
+      "publisher": "NTSB",
+      "edition": "NTSB/AAR-10/01, 2010",
+      "url": "https://www.ntsb.gov/investigations/accidentreports/reports/aar1001.pdf",
+      "accessedAt": "2026-12-18",
+      "license": "Resmi kaza raporu (kamuya açık); metin kopyalanmaz, yalnızca atıf ve kendi cümlelerimiz",
+      "notes": "Bağlantı arama sonucundan. Tavsiye sayısı kaynaklarda farklı; tam metin doğrulanmalı."
+    },
+    {
+      "id": "src-ntsb-aar-14-01-asiana214",
+      "type": "accident-report",
+      "title": "Descent Below Visual Glidepath and Impact With Seawall, Asiana Airlines 214, Boeing 777-200ER HL7742 (NTSB/AAR-14/01)",
+      "publisher": "NTSB",
+      "edition": "NTSB/AAR-14/01, 2014",
+      "url": "https://www.ntsb.gov/investigations/accidentreports/reports/aar1401.pdf",
+      "accessedAt": "2026-12-18",
+      "license": "Resmi kaza raporu (kamuya açık); metin kopyalanmaz, yalnızca atıf ve kendi cümlelerimiz",
+      "notes": "Bağlantı arama sonucundan. Probable cause ifadesi tam metinden doğrulanmalı."
+    },
+    {
+      "id": "src-atsb-ao-2010-089-qantas32",
+      "type": "accident-report",
+      "title": "In-flight uncontained engine failure, Airbus A380-842 VH-OQA, Batam Island, 4 Nov 2010 (AO-2010-089)",
+      "publisher": "ATSB",
+      "edition": "Final report, 27 June 2013",
+      "url": "https://www.atsb.gov.au/investigations/ao-2010-089",
+      "accessedAt": "2026-12-18",
+      "license": "Resmi kaza raporu (kamuya açık); metin kopyalanmaz, yalnızca atıf ve kendi cümlelerimiz",
+      "notes": "Bağlantı arama sonucundan. Motor modeli kaynaklarda tutarsız; tam rapordan doğrulanmalı."
+    },
+    {
+      "id": "src-aaiasb-11-2006-helios522",
+      "type": "accident-report",
+      "title": "Helios Airways HCY522, Boeing 737-300, Grammatiko, Greece, 14 Aug 2005 (AAIASB Report 11/2006)",
+      "publisher": "AAIASB (Yunanistan)",
+      "edition": "Report 11/2006, 2006",
+      "url": "https://web.archive.org/web/20250818215756/https://www.aaiasb.eu/reports/522/aaiasb-11-2006-final-report-english-language.pdf",
+      "accessedAt": "2026-12-18",
+      "license": "Resmi kaza raporu (kamuya açık); metin kopyalanmaz, yalnızca atıf ve kendi cümlelerimiz",
+      "notes": "Arşiv kopyası. Resmi site bağlantısı ve yayın tarihi (Ekim/Kasım 2006) doğrulanmalı."
+    }
+  ]
+}

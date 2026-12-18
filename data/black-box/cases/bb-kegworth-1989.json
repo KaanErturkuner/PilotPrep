@@ -1,0 +1,182 @@
+{
+  "id": "bb-kegworth-1989",
+  "status": "draft",
+  "sourceIds": [
+    "src-aaib-4-1990-kegworth"
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "src-aaib-4-1990-kegworth",
+      "locator": "Özet ve bulgular bölümleri"
+    }
+  ],
+  "author": "content-writer",
+  "updatedAt": "2026-12-18",
+  "version": 1,
+  "title": {
+    "tr": "Kegworth — yanlış motorun kapatılması",
+    "en": "Kegworth — the wrong engine was shut down"
+  },
+  "year": 1989,
+  "aircraftAndOperation": {
+    "tr": "Boeing 737-400, Kegworth (İngiltere) yakınında, tırmanış ve iniş yaklaşması",
+    "en": "Boeing 737-400, climb and approach near Kegworth, England"
+  },
+  "summary": {
+    "tr": "Tırmanışta bir motorda titreşim ve uyarılar görüldü. Ekip arızalı motoru yanlış tanımlayıp çalışmaya devam eden motoru kapattı; uçak otoyol yakınında yere çarptı.",
+    "en": "Vibration and warnings appeared on one engine during the climb. The crew misidentified the failed engine and shut down the other, working engine; the aircraft struck the ground near a motorway."
+  },
+  "timeline": [
+    {
+      "step": 1,
+      "text": {
+        "tr": "Tırmanış sırasında bir motorda titreşim ve kokpit uyarıları görülür.",
+        "en": "During the climb, vibration and cockpit warnings appear on one engine."
+      }
+    },
+    {
+      "step": 2,
+      "text": {
+        "tr": "Ekip bir motoru arızalı olarak tanımlar ve durdurma işlemine başlar.",
+        "en": "The crew identifies one engine as failed and begins the shutdown."
+      }
+    },
+    {
+      "step": 3,
+      "text": {
+        "tr": "Gösterge ayrıntıları ve kabin bilgileri, karar öncesinde yeterince karşılaştırılmaz.",
+        "en": "Instrument details and cabin information are not compared sufficiently before the decision."
+      }
+    },
+    {
+      "step": 4,
+      "text": {
+        "tr": "Çalışmaya devam eden motor kapatılır; arızalı motor gücünü sürdürür.",
+        "en": "The working engine is shut down; the damaged engine keeps producing power."
+      }
+    },
+    {
+      "step": 5,
+      "text": {
+        "tr": "Uçak iniş için yaklaşır; güç yetersiz kalır.",
+        "en": "The aircraft approaches to land; power is insufficient."
+      }
+    },
+    {
+      "step": 6,
+      "text": {
+        "tr": "Uçak pist öncesinde otoyol yakınına çarpar.",
+        "en": "The aircraft strikes the ground short of the runway, near a motorway."
+      }
+    }
+  ],
+  "decisionPoints": [
+    {
+      "id": "bb-kegworth-1989-dp1",
+      "afterTimelineStep": 2,
+      "prompt": {
+        "tr": "Hangi motorun arızalı olduğundan emin değilsin. Ne yaparsın?",
+        "en": "You are not sure which engine has failed. What do you do?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "tr": "Göstergeleri ve belirtileri ekiple tekrar karşılaştırır, sonra karar veririm.",
+            "en": "Compare the gauges and symptoms again with the crew, then decide."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "tr": "İlk duyduğum motoru hemen kapatırım.",
+            "en": "Shut down the first engine I noticed, immediately."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "tr": "Zaman kazanmak için en hızlı kararı uygularım.",
+            "en": "Apply the fastest decision to save time."
+          }
+        }
+      ],
+      "whatHappened": {
+        "tr": "Ekip belirtileri göstergelerle yeterince karşılaştırmadan karar verdi.",
+        "en": "The crew decided without comparing symptoms with the gauges enough."
+      },
+      "discussion": {
+        "tr": "Belirsizlikte doğrulama ile hız arasında nasıl bir denge kurulur?",
+        "en": "How do you balance verification and speed under uncertainty?"
+      }
+    },
+    {
+      "id": "bb-kegworth-1989-dp2",
+      "afterTimelineStep": 3,
+      "prompt": {
+        "tr": "Kabinden yeni bir bilgi geldi. Ne yaparsın?",
+        "en": "New information arrives from the cabin. What do you do?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "tr": "Yeni bilgiyle kararı yeniden değerlendirir, ekibe aktarırım.",
+            "en": "Re-evaluate the decision with the new information and share it with the crew."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "tr": "Mevcut kararı değiştirmem; yeniden değerlendirmek zaman alır.",
+            "en": "Keep the current decision; re-evaluating takes time."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "tr": "Yeni bilgiyi yalnızca kendim değerlendiririm.",
+            "en": "Assess the new information on my own."
+          }
+        }
+      ],
+      "whatHappened": {
+        "tr": "Ek bilgi ekip içinde yeterince aktarılmadı; karar değişmedi.",
+        "en": "The additional information was not shared well in the crew; the decision did not change."
+      },
+      "discussion": {
+        "tr": "Kabin ve ATC gibi dış kaynaklardan gelen bilgi kararlara nasıl dahil edilir?",
+        "en": "How is information from outside sources such as the cabin or ATC included in decisions?"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "tr": "Rapor, ekibin arızalı motoru doğru tanımlayamamasını ve gösterge bilgilerini tam değerlendiremediğini ana konular arasında ele alır.",
+      "en": "The report discusses the crew’s failure to identify the failed engine correctly and to fully assess the indications."
+    },
+    {
+      "tr": "Kabin ile kokpit arasındaki bilgi akışındaki eksikler de incelenir.",
+      "en": "Gaps in information flow between the cabin and the flight deck are also examined."
+    }
+  ],
+  "crmSkills": [
+    "situational-awareness",
+    "decision-making"
+  ],
+  "crmLessons": [
+    {
+      "tr": "Belirtileri gösterge ve kabin bilgileriyle birlikte doğrulamak kararı güçlendirir.",
+      "en": "Verifying symptoms together with instrument and cabin information strengthens the decision."
+    },
+    {
+      "tr": "Yeni bilgi geldiğinde kararı yeniden değerlendirme alışkanlığı kazanın.",
+      "en": "Build the habit of re-evaluating the decision when new information arrives."
+    }
+  ],
+  "oneMinuteExample": {
+    "tr": "1989’da Kegworth’ta ekip arızalı motoru yanlış tanımladı. Dersim: karar öncesi gösterge ve belirtileri doğrulamak; yeni bilgi geldiğinde kararı yeniden açmak.",
+    "en": "In 1989 at Kegworth the crew misidentified the failed engine. For my practice: verify symptoms against the gauges before deciding, and reopen the decision when new information arrives."
+  },
+  "reportSourceId": "src-aaib-4-1990-kegworth"
+}

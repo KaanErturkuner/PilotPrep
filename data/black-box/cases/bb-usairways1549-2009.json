@@ -1,0 +1,176 @@
+{
+  "id": "bb-usairways1549-2009",
+  "status": "draft",
+  "sourceIds": [
+    "src-ntsb-aar-10-03-usairways1549"
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "src-ntsb-aar-10-03-usairways1549",
+      "locator": "Özet ve bulgular bölümleri"
+    }
+  ],
+  "author": "content-writer",
+  "updatedAt": "2026-12-18",
+  "version": 1,
+  "title": {
+    "tr": "US Airways 1549 — kuş sürüsü ve Hudson’a iniş",
+    "en": "US Airways 1549 — bird strike and Hudson River ditching"
+  },
+  "year": 2009,
+  "aircraftAndOperation": {
+    "tr": "Airbus A320, New York, Hudson Nehri",
+    "en": "Airbus A320, New York, Hudson River"
+  },
+  "summary": {
+    "tr": "Tırmanış sırasında iki motor kuş sürüsüyle çarpışmanın ardından itkisini kaybetti. Pilotlar havaalanına dönmek yerine nehre iniş kararını verdi; kabin ekibi ve yolcular tahliyeyi yürüttü.",
+    "en": "During the climb both engines lost thrust after a bird strike. The pilots chose to land on the river rather than return to an airport; the cabin crew and passengers carried out the evacuation."
+  },
+  "timeline": [
+    {
+      "step": 1,
+      "text": {
+        "tr": "Tırmanışta iki motora kuş girer; itki kaybı oluşur.",
+        "en": "During the climb, birds are ingested by both engines; thrust is lost."
+      }
+    },
+    {
+      "step": 2,
+      "text": {
+        "tr": "Ekip kontrol listelerini ve dönüş seçeneklerini değerlendirir.",
+        "en": "The crew works through checklists and return options."
+      }
+    },
+    {
+      "step": 3,
+      "text": {
+        "tr": "Havaalanına ulaşılamayacağı anlaşılır; nehirde iniş kararı verilir.",
+        "en": "It becomes clear that an airport cannot be reached; the river landing is decided."
+      }
+    },
+    {
+      "step": 4,
+      "text": {
+        "tr": "Kabin ekibi yolcuları hazırlar ve tahliye prosedürünü uygular.",
+        "en": "The cabin crew prepares passengers and runs the evacuation procedure."
+      }
+    },
+    {
+      "step": 5,
+      "text": {
+        "tr": "Uçak nehre iner; tahliye sürer.",
+        "en": "The aircraft lands on the river; evacuation continues."
+      }
+    }
+  ],
+  "decisionPoints": [
+    {
+      "id": "bb-usairways1549-2009-dp1",
+      "afterTimelineStep": 2,
+      "prompt": {
+        "tr": "Her iki motor da itkisini kaybetti. Hangi seçeneği tercih edersin?",
+        "en": "Both engines have lost thrust. Which option do you choose?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "tr": "Yakın bir havaalanına dönmeye çalışırım.",
+            "en": "Try to return to a nearby airport."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "tr": "Motorları yeniden çalıştırmayı deneyip sonucuna göre yön belirlerim.",
+            "en": "Try to restart the engines and decide direction based on the result."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "tr": "En uygun düz alanı, gerekirse nehri seçerim.",
+            "en": "Choose the best flat area, or the river if needed."
+          }
+        }
+      ],
+      "whatHappened": {
+        "tr": "Ekip kısıtlı zamanda motorları yeniden çalıştırmayı denedi ve nehir kararına geçti.",
+        "en": "With limited time the crew tried to restart the engines and then moved to the river decision."
+      },
+      "discussion": {
+        "tr": "Zaman kısıtında iki seçeneği hızla nasıl karşılaştırırsınız?",
+        "en": "How do you compare two options quickly when time is short?"
+      }
+    },
+    {
+      "id": "bb-usairways1549-2009-dp2",
+      "afterTimelineStep": 4,
+      "prompt": {
+        "tr": "Yolcular kabin hazırlığına tam uymuyor. Ne yaparsın?",
+        "en": "Passengers are not fully following the preparation. What do you do?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "tr": "Hazırlık talimatını hızlı ve net biçimde tekrarlarım.",
+            "en": "Repeat the preparation instructions quickly and clearly."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "tr": "Kontrolü kokpitte tutarım, kabine yalnızca kısa bilgi veririm.",
+            "en": "Keep control in the cockpit and give the cabin only brief information."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "tr": "Hazırlığın gerekmediğini düşünürüm.",
+            "en": "Assume preparation is not needed."
+          }
+        }
+      ],
+      "whatHappened": {
+        "tr": "Kabin ekibi talimatları tekrarladı; bazı yolcular briefingi tam izlememişti.",
+        "en": "The cabin crew repeated the instructions; some passengers had not fully followed the briefing."
+      },
+      "discussion": {
+        "tr": "Kısa bir briefing ile yolcu hazırlığı arasındaki fark nedir?",
+        "en": "What is the difference between a short briefing and real passenger readiness?"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "tr": "Rapor, iki motorun kuş alımı nedeniyle itkisini kaybettiğini ve nehre iniş kararının hayatta kalma olasılığını artırdığını belirtir.",
+      "en": "The report states that both engines lost thrust after bird ingestion and that the river landing gave the best chance of survival."
+    },
+    {
+      "tr": "Yolcu bilgilendirmesi ve tahliye sırasında kullanılan donanım üzerine öneriler verilir.",
+      "en": "Recommendations are made on passenger briefing and equipment used during evacuation."
+    }
+  ],
+  "crmSkills": [
+    "decision-making",
+    "leadership",
+    "communication"
+  ],
+  "crmLessons": [
+    {
+      "tr": "Acil durumda ekip, zamanı ve seçenekleri hızla paylaşmalıdır.",
+      "en": "In an emergency the crew must share time and options quickly."
+    },
+    {
+      "tr": "Kabin ve yolcu hazırlığı, kokpit kararı kadar güvenlik açısından önemlidir.",
+      "en": "Cabin and passenger preparation matters for safety as much as the flight deck decision."
+    }
+  ],
+  "oneMinuteExample": {
+    "tr": "2009’da Hudson’da iki motor itkisini kaybetti; ekip havaalanı yerine nehri seçti. Dersim: sınırlı zamanda iki seçeneği hızla karşılaştırmak ve kabinle açık iletişim kurmak.",
+    "en": "In 2009 over the Hudson both engines lost thrust; the crew chose the river over an airport. For my practice: compare two options quickly under time pressure and keep open contact with the cabin."
+  },
+  "reportSourceId": "src-ntsb-aar-10-03-usairways1549"
+}

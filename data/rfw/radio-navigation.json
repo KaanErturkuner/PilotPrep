@@ -1,1 +1,1395 @@
-[]
+[
+  {
+    "id": "rn-speed-nm",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 01 01 01 (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 1,
+    "tags": [
+      "temel"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Radyo dalgalarının hızı yaklaşık kaç NM/s’dir?",
+      "en": "Approximately how fast do radio waves travel, in NM/s?"
+    },
+    "explanation": {
+      "tr": "LO (01): 300 000 km/s ≈ 162 000 NM/s.",
+      "en": "LO (01): 300 000 km/s ≈ 162 000 NM/s."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "162 000 NM/s",
+          "en": "162 000 NM/s"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "300 000 NM/s",
+          "en": "300 000 NM/s"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "186 000 NM/s",
+          "en": "186 000 NM/s"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "1 852 NM/s",
+          "en": "1 852 NM/s"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "rn-wavelength-400khz",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 01 01 02 (04)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 2,
+    "tags": [
+      "temel"
+    ],
+    "type": "calc",
+    "prompt": {
+      "tr": "400 kHz frekanslı bir NDB’nin dalga boyu kaç metredir? (λ = 300 000 / kHz)",
+      "en": "What is the wavelength in metres of an NDB at 400 kHz? (λ = 300 000 / kHz)"
+    },
+    "explanation": {
+      "tr": "λ = 300 000 / 400 = 750 m.",
+      "en": "λ = 300 000 / 400 = 750 m."
+    },
+    "answer": 750,
+    "unit": "m",
+    "tolerance": 1
+  },
+  {
+    "id": "rn-wavelength-1mhz",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 01 01 02 (04)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 2,
+    "tags": [
+      "temel"
+    ],
+    "classic": true,
+    "type": "calc",
+    "prompt": {
+      "tr": "1 MHz frekanslı bir taşıyıcının dalga boyu kaç metredir? (λ = 300 000 / kHz)",
+      "en": "What is the wavelength in metres of a 1 MHz carrier? (λ = 300 000 / kHz)"
+    },
+    "explanation": {
+      "tr": "1 MHz = 1 000 kHz; λ = 300 000 / 1 000 = 300 m.",
+      "en": "1 MHz = 1 000 kHz; λ = 300 000 / 1 000 = 300 m."
+    },
+    "answer": 300,
+    "unit": "m",
+    "tolerance": 0.5
+  },
+  {
+    "id": "rn-hf-band",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 01 01 03 (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 1,
+    "tags": [
+      "bant"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "HF (yüksek frekans) bandı 3–30 MHz aralığındadır.",
+      "en": "The HF band spans 3–30 MHz."
+    },
+    "explanation": {
+      "tr": "LO 062 01 01 03 (01): HF 3–30 MHz.",
+      "en": "LO 062 01 01 03 (01): HF 3–30 MHz."
+    },
+    "answer": true
+  },
+  {
+    "id": "rn-uhf-band-false",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 01 01 03 (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 1,
+    "tags": [
+      "bant"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "UHF bandı 30–300 MHz aralığındadır.",
+      "en": "The UHF band spans 30–300 MHz."
+    },
+    "explanation": {
+      "tr": "UHF 300–3 000 MHz’dir; 30–300 MHz VHF’dir.",
+      "en": "UHF is 300–3 000 MHz; 30–300 MHz is VHF."
+    },
+    "answer": false
+  },
+  {
+    "id": "rn-voice-hf-modulation",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 01 01 03 (03)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 2,
+    "tags": [
+      "modülasyon"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "HF ile VOLMET ve iki yönlü HF iletişimde hangi yayın türü kullanılır?",
+      "en": "Which transmission type is used for HF VOLMET and two-way HF communication?"
+    },
+    "explanation": {
+      "tr": "LO (03): HF VOLMET ve iki yönlü HF iletişim tek yan bant kullanır.",
+      "en": "LO (03): HF VOLMET and two-way HF use single sideband."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Tek yan bant (single sideband)",
+          "en": "Single sideband"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Çift yan bant (double sideband)",
+          "en": "Double sideband"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Frekans modülasyonu (FM)",
+          "en": "Frequency modulation"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Darbe kodlu modülasyon",
+          "en": "Pulse code modulation"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "rn-a3e",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 01 01 03 (04)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 2,
+    "tags": [
+      "modülasyon"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "ITU sınıflandırmasında A3E ne anlama gelir?",
+      "en": "What does A3E mean in the ITU classification?"
+    },
+    "explanation": {
+      "tr": "LO (04): A3E, VHF-COM için genlik modülasyonlu konuşmadır.",
+      "en": "LO (04): A3E is amplitude-modulated speech used for VHF-COM."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Genlik modülasyonlu konuşma (VHF-COM)",
+          "en": "Amplitude-modulated speech (VHF-COM)"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Morse kodu ile kesilmiş taşıyıcı",
+          "en": "Keyed Morse code carrier"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Modülasyonsuz taşıyıcı",
+          "en": "Unmodulated carrier"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Frekans modülasyonlu veri",
+          "en": "Frequency-modulated data"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "rn-n0n-ndb",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 01 01 03 (04)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 2,
+    "tags": [
+      "modülasyon"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "N0N sınıflandırması, modüle edilmemiş taşıyıcıdır ve NDB’lerde kullanılır.",
+      "en": "N0N denotes an unmodulated carrier used by NDBs."
+    },
+    "explanation": {
+      "tr": "LO (04): N0N, NDB’ler tarafından kullanılan modülasyonsuz taşıyıcıdır.",
+      "en": "LO (04): N0N is the unmodulated carrier used by NDBs."
+    },
+    "answer": true
+  },
+  {
+    "id": "rn-dipole-half",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 01 02 01 (02)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 2,
+    "tags": [
+      "anten"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Basit bir dipol anten, dalga boyunun yarısı uzunluğunda bir telden oluşur.",
+      "en": "A simple dipole antenna is a wire of half the wavelength."
+    },
+    "explanation": {
+      "tr": "LO (02): en basit anten türü, dalga boyunun yarısı uzunluğunda bir dipoldür.",
+      "en": "LO (02): the simplest antenna is a dipole of half-wavelength length."
+    },
+    "answer": true
+  },
+  {
+    "id": "rn-eh-perp",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 01 02 01 (05)–(06)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 2,
+    "tags": [
+      "anten"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Elektromagnetik dalgada E ve H alanları birbirine diktir ve ikisi de yayılma yönüne diktir.",
+      "en": "In an electromagnetic wave the E and H fields are perpendicular to each other and to the direction of propagation."
+    },
+    "explanation": {
+      "tr": "LO (05)–(06): E ve H alanları birbirine diktir; salınımlar yayılma yönüne diktir.",
+      "en": "LO (05)–(06): E and H are perpendicular; the oscillations are perpendicular to the direction of propagation."
+    },
+    "answer": true
+  },
+  {
+    "id": "rn-phase-angle",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 01 01 02 (05)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 2,
+    "tags": [
+      "temel"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Faz açısı nasıl tanımlanır?",
+      "en": "How is phase angle defined?"
+    },
+    "explanation": {
+      "tr": "LO (05): faz açısı, bir dalga boyunun 000°–360° arasında derece cinsinden kesridir.",
+      "en": "LO (05): phase angle is the fraction of one wavelength in degrees from 000° to 360°."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Bir dalga boyunun derece cinsinden kesri (000°–360°)",
+          "en": "The fraction of one wavelength in degrees (000°–360°)"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Saniyedeki döngü sayısı",
+          "en": "Cycles per second"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Dalganın fiziksel yayılma mesafesi",
+          "en": "Physical distance travelled in one cycle"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Tepe genliği",
+          "en": "Peak amplitude"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "rn-gps-phase",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 01 01 06 (04)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 2,
+    "tags": [
+      "modülasyon"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "GPS’te taşıyıcı dalganın fazının tersine çevrildiği modülasyon hangisidir?",
+      "en": "Which modulation reverses the phase of the carrier wave, as used in GPS?"
+    },
+    "explanation": {
+      "tr": "LO (04): GPS’te faz modülasyonu kullanılır.",
+      "en": "LO (04): GPS uses phase modulation."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Faz modülasyonu",
+          "en": "Phase modulation"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Genlik modülasyonu",
+          "en": "Amplitude modulation"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Frekans modülasyonu",
+          "en": "Frequency modulation"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Darbe modülasyonu",
+          "en": "Pulse modulation"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "rn-ndb-band",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 02 02 01 (05)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 1,
+    "tags": [
+      "ndb"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "NDB hangi frekans bandlarında çalışır?",
+      "en": "Which frequency bands does an NDB operate in?"
+    },
+    "explanation": {
+      "tr": "LO (05): NDB, LF ve MF bandlarında çalışır.",
+      "en": "LO (05): NDBs operate in the LF and MF bands."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "LF ve MF",
+          "en": "LF and MF"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "VHF",
+          "en": "VHF"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "UHF",
+          "en": "UHF"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "HF",
+          "en": "HF"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "rn-adf-airborne",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 02 02 01 (03)–(04)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 1,
+    "tags": [
+      "ndb"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "ADF sisteminin uçakta bulunan parçası hangisidir?",
+      "en": "Which part of the ADF system is airborne?"
+    },
+    "explanation": {
+      "tr": "LO (03)–(04): NDB yer parçası, ADF ise uçak parçasıdır.",
+      "en": "LO (03)–(04): the NDB is the ground part, the ADF the airborne part."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "ADF alıcısı",
+          "en": "ADF receiver"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "NDB verici istasyonu",
+          "en": "NDB transmitter station"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Yer anteni",
+          "en": "Ground antenna"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Lokalizer",
+          "en": "Localiser"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "rn-cone-silence",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 02 02 01 (14)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 2,
+    "tags": [
+      "ndb"
+    ],
+    "classic": true,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Bir NDB’nin tam üzerinden geçerken ADF göstergesinde ne beklenir?",
+      "en": "What is expected on the ADF when flying directly over an NDB?"
+    },
+    "explanation": {
+      "tr": "LO (14): sessizlik konisi, NDB’nin tam üzerinde ADF yönünün belirsizleşmesidir.",
+      "en": "LO (14): the cone of silence is the area directly over the NDB where the ADF gives an unreliable indication."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Gösterge belirsizleşir (sessizlik konisi)",
+          "en": "Indicator becomes unreliable (cone of silence)"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Gösterge tam 090° gösterir",
+          "en": "Indicator shows exactly 090°"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "ADF tamamen kapanır",
+          "en": "ADF switches off"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Gösterge sabit kalır",
+          "en": "Indicator stays fixed"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "rn-night-effect",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 02 02 05 LO (03)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 2,
+    "tags": [
+      "ndb"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "NDB’de gece etkisi (night effect) özellikle gün batımı ve gündoğumu çevresinde en belirgindir.",
+      "en": "Night effect on an NDB is most pronounced around dusk and dawn."
+    },
+    "explanation": {
+      "tr": "LO (03): gece etkisi alacakaranlık çevresinde baskındır.",
+      "en": "LO (03): night effect predominates around dusk and dawn."
+    },
+    "answer": true
+  },
+  {
+    "id": "rn-quadrantal",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 02 02 03 LO (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 2,
+    "tags": [
+      "ndb"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Quadrantal error (çeyrek hatası) nedir?",
+      "en": "What is quadrantal error?"
+    },
+    "explanation": {
+      "tr": "LO (01): çeyrek hatası, gelen dalganın uçak yapısı nedeniyle bozulmasıdır.",
+      "en": "LO (01): quadrantal error is distortion of the incoming wave caused by the aircraft structure."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Gelen radyo dalgasının uçağın gövdesi nedeniyle bozulması",
+          "en": "Distortion of the incoming wave by the aircraft structure"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Pusula sapmasının sıfır olması",
+          "en": "Zero compass deviation"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "İki NDB arasındaki mesafe hatası",
+          "en": "Range error between two NDBs"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Sinyalin kesilmesi",
+          "en": "Signal loss"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "rn-vor-components",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 02 03 01 (06)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 2,
+    "tags": [
+      "vor"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "VOR’un uçaktaki üç ana bileşeni anten, alıcı ve göstergedir.",
+      "en": "The three main airborne components of a VOR are the antenna, receiver and indicator."
+    },
+    "explanation": {
+      "tr": "LO (06): anten, alıcı ve gösterge.",
+      "en": "LO (06): antenna, receiver and indicator."
+    },
+    "answer": true
+  },
+  {
+    "id": "rn-vor-band",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 02 03 01 (02)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 2,
+    "tags": [
+      "vor"
+    ],
+    "classic": true,
+    "type": "mcq",
+    "prompt": {
+      "tr": "VOR hangi frekans bandında çalışır?",
+      "en": "In which frequency band does a VOR operate?"
+    },
+    "explanation": {
+      "tr": "LO (02): VOR, VHF bandında 108–117,95 MHz’de çalışır.",
+      "en": "LO (02): VOR operates in the VHF band 108–117.95 MHz."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "108–117,95 MHz (VHF)",
+          "en": "108–117.95 MHz (VHF)"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "960–1 215 MHz (UHF)",
+          "en": "960–1 215 MHz (UHF)"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "118–137 MHz (VHF)",
+          "en": "118–137 MHz (VHF)"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "30–300 kHz (LF)",
+          "en": "30–300 kHz (LF)"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "rn-dvor-site",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 02 03 04 LO (03)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 3,
+    "tags": [
+      "vor"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "DVOR, CVOR’a göre saha (site) hatasına karşı daha az duyarlıdır.",
+      "en": "DVOR is less sensitive to site error than CVOR."
+    },
+    "explanation": {
+      "tr": "LO (03): DVOR, CVOR’a göre saha hatasına daha az duyarlıdır.",
+      "en": "LO (03): DVOR is less sensitive to site error than CVOR."
+    },
+    "answer": true
+  },
+  {
+    "id": "rn-vot",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 02 03 01 (04)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 2,
+    "tags": [
+      "vor"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "VOT (test VOR) ne amaçla kullanılır?",
+      "en": "What is a VOT (test VOR) used for?"
+    },
+    "explanation": {
+      "tr": "LO (04): VOT, uçak VOR ekipmanını test etmek için sinyal yayınlar.",
+      "en": "LO (04): a VOT emits a signal to test airborne VOR equipment."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Uçak VOR ekipmanını kontrol etmek için sabit bir sinyal yayınlamak",
+          "en": "Emitting a signal to check airborne VOR equipment"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Yolcu iletişimi",
+          "en": "Passenger communication"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Pist ışıklarını yönetmek",
+          "en": "Controlling runway lights"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Radar kapsamını artırmak",
+          "en": "Extending radar coverage"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "rn-dme-band",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 02 04 01 (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 1,
+    "tags": [
+      "dme"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "DME, UHF bandında (960–1 215 MHz) çalışır.",
+      "en": "DME operates in the UHF band (960–1 215 MHz)."
+    },
+    "explanation": {
+      "tr": "LO (01): DME, UHF bandında 960–1 215 MHz arasında çalışır.",
+      "en": "LO (01): DME operates in the UHF band between 960 and 1 215 MHz."
+    },
+    "answer": true
+  },
+  {
+    "id": "rn-dme-ground-calc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 02 04 02 (02)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 3,
+    "tags": [
+      "dme"
+    ],
+    "classic": true,
+    "type": "calc",
+    "prompt": {
+      "tr": "DME eğik mesafesi 10 NM, uçuş irtifası 6 000 ft ise yatay (yer) mesafe kaç NM’dir? (ground² = slant² − h²; 1 NM = 6 076 ft)",
+      "en": "The DME slant range is 10 NM and the altitude is 6 000 ft. What is the ground distance in NM? (ground² = slant² − h²; 1 NM = 6 076 ft)"
+    },
+    "explanation": {
+      "tr": "h = 6 000 / 6 076 ≈ 0,987 NM; ground = √(10² − 0,987²) ≈ √99,03 ≈ 9,95 NM.",
+      "en": "h = 6 000 / 6 076 ≈ 0.987 NM; ground = √(10² − 0.987²) ≈ √99.03 ≈ 9.95 NM."
+    },
+    "answer": 9.95,
+    "unit": "NM",
+    "tolerance": 0.05
+  },
+  {
+    "id": "rn-dme-50us",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 02 04 01 (03)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 3,
+    "tags": [
+      "dme"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "DME yer transponderi, sorgu darbesinden yaklaşık 50 mikrosaniye sonra yanıt verir.",
+      "en": "The DME ground transponder replies about 50 microseconds after the interrogation pulse."
+    },
+    "explanation": {
+      "tr": "LO (03): DME’de 50 mikrosaniyelik gecikme süresi kullanılır.",
+      "en": "LO (03): DME uses a 50-microsecond delay time."
+    },
+    "answer": true
+  },
+  {
+    "id": "rn-dme-slant",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 02 04 01 (04)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 2,
+    "tags": [
+      "dme"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "DME ile ölçülen mesafe hangi türdedir?",
+      "en": "What kind of distance does DME measure?"
+    },
+    "explanation": {
+      "tr": "LO (04): DME ile ölçülen mesafe eğik (slant) mesafedir.",
+      "en": "LO (04): the DME distance is slant distance."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Eğik (slant) mesafe",
+          "en": "Slant distance"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Yatay yer mesafesi",
+          "en": "Horizontal ground distance"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Dikey irtifa",
+          "en": "Vertical altitude"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Yay uzunluğu",
+          "en": "Arc length"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "rn-ils-components",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 02 05 01 (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 1,
+    "tags": [
+      "ils"
+    ],
+    "classic": true,
+    "type": "mcq",
+    "prompt": {
+      "tr": "ILS’in üç ana bileşeni hangileridir?",
+      "en": "What are the three main components of an ILS?"
+    },
+    "explanation": {
+      "tr": "LO (01): ILS, lokalizer, süzülme yolu ve mesafe bilgisinden (işaretler veya DME) oluşur.",
+      "en": "LO (01): the ILS consists of localiser, glide path and range information (markers or DME)."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Lokalizer, süzülme yolu (glide path) ve mesafe bilgisi (işaret/DME)",
+          "en": "Localiser, glide path and range information (markers/DME)"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "VOR, NDB ve DME",
+          "en": "VOR, NDB and DME"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Radar, transponder ve ADF",
+          "en": "Radar, transponder and ADF"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Anten, alıcı ve gösterge",
+          "en": "Antenna, receiver and indicator"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "rn-ndb-ident",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 02 02 01 (13)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 2,
+    "tags": [
+      "ndb"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "NDB, Morse kodu ile tanımlanır.",
+      "en": "An NDB is identified by Morse code."
+    },
+    "explanation": {
+      "tr": "LO (13) ve (17): NDB tanımlaması Morse kodu ile yapılır.",
+      "en": "LO (13) and (17): NDB identification uses Morse code."
+    },
+    "answer": true
+  },
+  {
+    "id": "rn-radar-range-calc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 03 01 01"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 2,
+    "tags": [
+      "radar"
+    ],
+    "type": "calc",
+    "prompt": {
+      "tr": "Radar darbesinin gidiş-dönüş süresi 100 mikrosaniye ise hedefin mesafesi kaç km’dir? (mesafe = c × t / 2, c = 300 000 km/s)",
+      "en": "A radar pulse takes 100 microseconds for a round trip. What is the target range in km? (range = c × t / 2, c = 300 000 km/s)"
+    },
+    "explanation": {
+      "tr": "Mesafe = 300 000 × 0,0001 / 2 = 15 km.",
+      "en": "Range = 300 000 × 0.0001 / 2 = 15 km."
+    },
+    "answer": 15,
+    "unit": "km",
+    "tolerance": 0.1
+  },
+  {
+    "id": "rn-wx-radar-purpose",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 03 03 01"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 2,
+    "tags": [
+      "radar"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Uçak meteoroloji radarı, yağış ve fırtına hücrelerini algılamak için kullanılır.",
+      "en": "Airborne weather radar is used to detect precipitation and storm cells."
+    },
+    "explanation": {
+      "tr": "Uçak meteoroloji radarının temel kullanım amacı yağış ve fırtına hücrelerinin tespitidir (LO 062 03 03 01).",
+      "en": "The basic purpose of airborne weather radar is detecting precipitation and storm cells (LO 062 03 03 01)."
+    },
+    "answer": true
+  },
+  {
+    "id": "rn-doppler-vor",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 02 03 01 (04)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "radio-navigation",
+    "difficulty": 2,
+    "tags": [
+      "vor"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Doppler prensibiyle çalışan VOR türü hangisidir?",
+      "en": "Which VOR type works on the Doppler principle?"
+    },
+    "explanation": {
+      "tr": "LO (04): DVOR, ikinci nesil VOR’dur ve Doppler prensibini kullanır.",
+      "en": "LO (04): DVOR is the second-generation VOR using the Doppler principle."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "DVOR (ikinci nesil)",
+          "en": "DVOR (second generation)"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "CVOR (birinci nesil)",
+          "en": "CVOR (first generation)"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "TVOR",
+          "en": "TVOR"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "VOT",
+          "en": "VOT"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  }
+]

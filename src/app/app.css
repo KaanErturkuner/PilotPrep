@@ -78,3 +78,22 @@
   background: var(--color-primary-soft);
   margin-bottom: var(--space-4);
 }
+
+/* Daily Brief (Stage 5) */
+.brief-theme { font-size: 0.85rem; margin: 0 0 0.25rem; opacity: 0.8; }
+.brief-learn[aria-pressed='true'] { font-weight: 600; }
+.brief-options { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.5rem 0; }
+.brief-options button[aria-pressed='true'] { outline: 2px solid currentColor; }
+.brief-visual { white-space: pre-wrap; font-size: 0.9rem; }
+.brief-calc input { display: block; margin-top: 0.25rem; }
+.brief-archive { list-style: none; padding: 0; }
+
+/* Black Box (Stage 6) */
+.bb-list { list-style: none; padding: 0; }
+.bb-case .hint { font-size: 0.9rem; opacity: 0.8; }
+
+/* Flight Deck heat map and daily plan (Stage 7) */
+.heatmap { list-style: none; padding: 0; }
+.heatmap li { margin-bottom: 0.4rem; }
+.heat-bar { display: inline-block; height: 0.6rem; background: currentColor; opacity: 0.6; vertical-align: middle; max-width: 100%; }
+.plan-list { padding-left: 1.2rem; }

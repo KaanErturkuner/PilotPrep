@@ -1,0 +1,176 @@
+{
+  "id": "bb-airfrance447-2009",
+  "status": "draft",
+  "sourceIds": [
+    "src-bea-af447-final-2012"
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "src-bea-af447-final-2012",
+      "locator": "Özet ve bulgular bölümleri"
+    }
+  ],
+  "author": "content-writer",
+  "updatedAt": "2026-12-18",
+  "version": 1,
+  "title": {
+    "tr": "Air France 447 — pitot tıkanması ve stall",
+    "en": "Air France 447 — pitot blockage and stall"
+  },
+  "year": 2009,
+  "aircraftAndOperation": {
+    "tr": "Airbus A330-203, Atlantik, Rio–Paris, yüksek irtifa seyri",
+    "en": "Airbus A330-203, Atlantic, Rio–Paris, high-altitude cruise"
+  },
+  "summary": {
+    "tr": "Gece yüksek irtifa seyrinde pitot sondaları buz kristallerinden etkilendi; hız bilgisi güvenilmez hale geldi. Mürettebat durumu doğru tanımlayamadı ve uçak stall durumunda kaldı.",
+    "en": "At night in high-altitude cruise, the pitot probes were affected by ice crystals and airspeed became unreliable. The crew did not correctly identify the situation and the aircraft remained in a stall."
+  },
+  "timeline": [
+    {
+      "step": 1,
+      "text": {
+        "tr": "Yüksek irtifada pitot sondaları buz kristallerinden etkilenir; hız göstergeleri tutarsızlaşır.",
+        "en": "At high altitude, the pitot probes are affected by ice crystals; airspeed indications become inconsistent."
+      }
+    },
+    {
+      "step": 2,
+      "text": {
+        "tr": "Otopilot kapanır ve uçak manuel kontrole geçer.",
+        "en": "The autopilot disconnects and the aircraft is flown manually."
+      }
+    },
+    {
+      "step": 3,
+      "text": {
+        "tr": "Ekip, güvenilmez hız durumu için prosedürü tanımlamakta zorlanır.",
+        "en": "The crew struggles to identify the unreliable airspeed procedure."
+      }
+    },
+    {
+      "step": 4,
+      "text": {
+        "tr": "Uçak burun yukarı pozisyonda stall durumuna girer.",
+        "en": "The aircraft enters a stall with the nose up."
+      }
+    },
+    {
+      "step": 5,
+      "text": {
+        "tr": "Stall uyarıları sürerken durum tam olarak kavranamaz; uçak denize düşer.",
+        "en": "The stall warnings continue but the situation is not fully understood; the aircraft falls into the sea."
+      }
+    }
+  ],
+  "decisionPoints": [
+    {
+      "id": "bb-airfrance447-2009-dp1",
+      "afterTimelineStep": 2,
+      "prompt": {
+        "tr": "Hız göstergeleri tutarsız. Ne yaparsın?",
+        "en": "Airspeed indications are inconsistent. What do you do?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "tr": "Güvenilmez hız prosedürünü uygular, uçağın tutumunu sabit tutarım.",
+            "en": "Apply the unreliable airspeed procedure and keep the attitude steady."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "tr": "Hız göstergesine bakıp hızı yükseltmeye çalışırım.",
+            "en": "Look at the airspeed and try to raise it."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "tr": "Otopilotu yeniden açmayı denerim.",
+            "en": "Try to re-engage the autopilot."
+          }
+        }
+      ],
+      "whatHappened": {
+        "tr": "Ekip prosedürü tam uygulamadı; durum yorumu ve iletişim karmaşıklaştı.",
+        "en": "The crew did not fully apply the procedure; interpretation of the situation and communication became confused."
+      },
+      "discussion": {
+        "tr": "Hızı kaybettiğinde “önce uçağı kontrol et” ilkesi neden önemlidir?",
+        "en": "Why does “aviate first” matter when airspeed is lost?"
+      }
+    },
+    {
+      "id": "bb-airfrance447-2009-dp2",
+      "afterTimelineStep": 4,
+      "prompt": {
+        "tr": "Stall uyarıları çalışıyor. Ne dersin?",
+        "en": "Stall warnings are sounding. What do you say?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "tr": "Burnu indirip gücü artırarak stall’dan çıkmaya çalışırım.",
+            "en": "Lower the nose and add power to recover from the stall."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "tr": "Uyarı var diye bekler ve durumu izlerim.",
+            "en": "Wait and watch because of the warning."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "tr": "Burnu yukarıda tutarım, uçağın dengede olduğunu düşünürüm.",
+            "en": "Keep the nose up, assuming the aircraft is balanced."
+          }
+        }
+      ],
+      "whatHappened": {
+        "tr": "Gerçekte burun yukarı girdi; stall’dan çıkış sağlanamadı.",
+        "en": "In reality the nose was held up; recovery from the stall was not achieved."
+      },
+      "discussion": {
+        "tr": "Stall kurtarma prosedürünün temel adımları nelerdir?",
+        "en": "What are the basic steps of stall recovery?"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "tr": "Rapor, pitot sondalarının buz kristallerinden etkilenmesinin sürecin başlangıcı olduğunu ve güvenilmez hızda prosedür uygulamasının yetersiz kaldığını belirtir.",
+      "en": "The report states that pitot probe icing started the sequence and that procedure application in unreliable airspeed was insufficient."
+    },
+    {
+      "tr": "Yüksek irtifada manuel uçuş becerisi ve durum farkındalığı rapor tarafından önemli konular olarak öne çıkarılır.",
+      "en": "High-altitude manual flying skill and situational awareness are highlighted as important."
+    }
+  ],
+  "crmSkills": [
+    "situational-awareness",
+    "workload-management",
+    "decision-making"
+  ],
+  "crmLessons": [
+    {
+      "tr": "Beklenmeyen bir durumda önce uçağı kontrol et, sonra sorunu tanımla.",
+      "en": "In an unexpected situation, aviate first, then diagnose."
+    },
+    {
+      "tr": "Otomasyon kapandığında manuel uçuş ve prosedür hafızası kritik olur.",
+      "en": "When automation disconnects, manual flying and procedure recall become critical."
+    }
+  ],
+  "oneMinuteExample": {
+    "tr": "2009’da AF447, yüksek irtifada pitot tıkanması ve güvenilmez hız göstergeleriyle başlayan bir stall’a girdi. Dersim: önce uçağı kontrol et, sonra sorunu tanımla.",
+    "en": "In 2009 AF447 entered a stall that began with pitot icing and unreliable airspeed at high altitude. For my practice: aviate first, then diagnose."
+  },
+  "reportSourceId": "src-bea-af447-final-2012"
+}

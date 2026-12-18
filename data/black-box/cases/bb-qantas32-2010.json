@@ -1,0 +1,182 @@
+{
+  "id": "bb-qantas32-2010",
+  "status": "draft",
+  "sourceIds": [
+    "src-atsb-ao-2010-089-qantas32"
+  ],
+  "sourceRefs": [
+    {
+      "sourceId": "src-atsb-ao-2010-089-qantas32",
+      "locator": "Özet ve bulgular bölümleri"
+    }
+  ],
+  "author": "content-writer",
+  "updatedAt": "2026-12-18",
+  "version": 1,
+  "title": {
+    "tr": "Qantas 32 — motor arızası ve acil iniş",
+    "en": "Qantas 32 — engine failure and emergency landing"
+  },
+  "year": 2010,
+  "aircraftAndOperation": {
+    "tr": "Airbus A380-842, tırmanış sonrası Singapur’a dönüş",
+    "en": "Airbus A380-842, return to Singapore after climb"
+  },
+  "summary": {
+    "tr": "Tırmanış sırasında bir motorda parçalanma yaşandı ve çok sayıda uyarı oluştu. Ekip uçuşu sabit tutup kontrol listelerini sırayla uygulayarak uçağı güvenle Singapur’a indirdi; yaralanma olmadı.",
+    "en": "During the climb an engine disintegrated and many warnings appeared. The crew kept the aircraft stable, worked through checklists in order and landed safely in Singapore; no one was injured."
+  },
+  "timeline": [
+    {
+      "step": 1,
+      "text": {
+        "tr": "Tırmanış sırasında motorda parçalanma olur; uyarılar art arda belirir.",
+        "en": "During the climb the engine disintegrates; warnings appear in quick succession."
+      }
+    },
+    {
+      "step": 2,
+      "text": {
+        "tr": "Ekip uçuşu sabitler ve kontrol listelerine başlar.",
+        "en": "The crew stabilises the flight and starts the checklists."
+      }
+    },
+    {
+      "step": 3,
+      "text": {
+        "tr": "Sistem hasarı belirlenir; yakıt ve hidrolik durumu kontrol edilir.",
+        "en": "System damage is identified; fuel and hydraulic status are checked."
+      }
+    },
+    {
+      "step": 4,
+      "text": {
+        "tr": "Ekip, güvenli bir dönüş planı seçer.",
+        "en": "The crew selects a safe return plan."
+      }
+    },
+    {
+      "step": 5,
+      "text": {
+        "tr": "Yolcular ve kabin ekibi iniş için bilgilendirilir.",
+        "en": "Passengers and the cabin crew are briefed for landing."
+      }
+    },
+    {
+      "step": 6,
+      "text": {
+        "tr": "Uçak güvenle iner; yaralanma olmaz.",
+        "en": "The aircraft lands safely; no injuries occur."
+      }
+    }
+  ],
+  "decisionPoints": [
+    {
+      "id": "bb-qantas32-2010-dp1",
+      "afterTimelineStep": 2,
+      "prompt": {
+        "tr": "Çok sayıda uyarı ekranda. Önce ne yaparsın?",
+        "en": "Many warnings are displayed. What do you do first?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "tr": "Uçuşu ve temel parametreleri sabitlerim, sonra uyarıları sırayla ele alırım.",
+            "en": "Stabilise the flight and basic parameters, then deal with the warnings in order."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "tr": "En son gelen uyarıya hemen tepki veririm.",
+            "en": "React to the most recent warning immediately."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "tr": "Uyarıları kapatıp yalnızca birini takip ederim.",
+            "en": "Silence the warnings and follow just one."
+          }
+        }
+      ],
+      "whatHappened": {
+        "tr": "Ekip uçuşu sabit tuttu ve kontrol listelerini sırayla uyguladı.",
+        "en": "The crew kept the flight stable and worked through the checklists in order."
+      },
+      "discussion": {
+        "tr": "Çok sayıda uyarı altında önceliklendirme nasıl yapılır?",
+        "en": "How do you prioritise under many warnings?"
+      }
+    },
+    {
+      "id": "bb-qantas32-2010-dp2",
+      "afterTimelineStep": 4,
+      "prompt": {
+        "tr": "Dönüş planında iniş ağırlığı ve yakıt kararı gerekiyor. Ne dersin?",
+        "en": "The return plan needs a decision on landing weight and fuel. What do you say?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "tr": "Yakıtı ve iniş ağırlığını hesaplayıp güvenli bir plan seçerim.",
+            "en": "Calculate fuel and landing weight and choose a safe plan."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "tr": "Hızlı inmek için hemen yakıtı boşaltmaya başlarım.",
+            "en": "Start dumping fuel immediately to land faster."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "tr": "Havaalanı yetkililerinin kararını beklerim.",
+            "en": "Wait for the airport authorities to decide."
+          }
+        }
+      ],
+      "whatHappened": {
+        "tr": "Ekip sistem durumunu ve yakıt planını hesaplayarak güvenli iniş planını seçti.",
+        "en": "The crew calculated system status and fuel and chose a safe landing plan."
+      },
+      "discussion": {
+        "tr": "Acil durumda kontrol listesi ve performans hesabı birlikte nasıl yürütülür?",
+        "en": "How are checklists and performance calculations run together in an emergency?"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "tr": "ATSB raporu, yağ borusundaki yorulma çatlağının arızayı başlattığını ve parçalanmanın uçağa beklenenden geniş hasar verdiğini belirtir.",
+      "en": "The ATSB report states that a fatigue crack in an oil pipe started the failure and that the disintegration caused wider damage than expected."
+    },
+    {
+      "tr": "Ekibin uyarı yönetimi ve kontrol listesi kullanımı güvenli sonucu destekleyen faktörlerdir.",
+      "en": "The crew’s warning management and checklist use supported the safe outcome."
+    }
+  ],
+  "crmSkills": [
+    "workload-management",
+    "decision-making"
+  ],
+  "crmLessons": [
+    {
+      "tr": "Çok sayıda uyarı altında önce uçuşu kontrol et, sonra önceliklendir.",
+      "en": "Under many warnings, control the flight first, then prioritise."
+    },
+    {
+      "tr": "Kontrol listeleri stres altında bilgiyi düzenli tutar.",
+      "en": "Checklists keep information organised under stress."
+    }
+  ],
+  "oneMinuteExample": {
+    "tr": "2010’da Qantas 32’de motor parçalanması çok sayıda uyarı üretti; ekip önce uçuşu sabitledi, sonra listeleri sırayla uyguladı. Dersim: iş yükü altında önce uç, sonra düşün.",
+    "en": "In 2010 an engine disintegration on Qantas 32 produced many warnings; the crew stabilised the flight first and then worked the checklists in order. For my practice: under workload, fly first, then think."
+  },
+  "reportSourceId": "src-atsb-ao-2010-089-qantas32"
+}

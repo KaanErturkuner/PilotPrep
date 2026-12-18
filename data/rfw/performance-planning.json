@@ -1,1 +1,1280 @@
-[]
+[
+  {
+    "id": "pp-mzfm-def",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "031 00 00 LO (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 1,
+    "tags": [
+      "kütle"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Maksimum sıfır yakıt kütlesi (MZFM) nedir?",
+      "en": "What is the maximum zero-fuel mass (MZFM)?"
+    },
+    "explanation": {
+      "tr": "LO (01): MZFM, kullanılabilir yakıt hariç en büyük izin verilen kütledir.",
+      "en": "LO (01): the MZFM is the maximum permitted mass excluding usable fuel."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Kullanılabilir yakıt hariç izin verilen en büyük kütle",
+          "en": "Maximum permitted mass excluding usable fuel"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Kalkış anındaki en büyük kütle",
+          "en": "Maximum mass at take-off"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "İniş anındaki en büyük kütle",
+          "en": "Maximum mass at landing"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Taksi sırasındaki en büyük kütle",
+          "en": "Maximum taxi mass"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "pp-mtom-def",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "031 00 00 LO (03)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 1,
+    "tags": [
+      "kütle"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Maksimum kalkış kütlesi (MTOM) hangi anda geçerlidir?",
+      "en": "When does the maximum take-off mass (MTOM) apply?"
+    },
+    "explanation": {
+      "tr": "LO (03): MTOM, kalkış başlangıcındaki en büyük kütledir.",
+      "en": "LO (03): the MTOM is the maximum mass at the start of take-off."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Kalkış başlangıcında",
+          "en": "At the start of take-off"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "İniş sonrasında",
+          "en": "After landing"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Uçuş ortasında",
+          "en": "During cruise"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Yakıt ikmali sırasında",
+          "en": "During refuelling"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "pp-mlm-def",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "031 00 00 LO (06)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 1,
+    "tags": [
+      "kütle"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Maksimum iniş kütlesi (MLM) ne anlama gelir?",
+      "en": "What does the maximum landing mass (MLM) mean?"
+    },
+    "explanation": {
+      "tr": "LO (06): MLM, iniş anındaki en büyük izin verilen kütledir.",
+      "en": "LO (06): the MLM is the maximum permitted mass at landing."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "İniş anındaki en büyük izin verilen kütle",
+          "en": "Maximum permitted mass at landing"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Kalkış sonrası 1 saatlik kütle",
+          "en": "Mass one hour after take-off"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Boş operasyon kütlesi",
+          "en": "Operating empty mass only"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Yolcu ve kargo kütlesinin toplamı",
+          "en": "Sum of passenger and cargo mass"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "pp-cg-def",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 LO (01) CG"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 1,
+    "tags": [
+      "denge"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Ağırlık merkezi (CG), uçağa etkiyen toplam ağırlığın etki ettiği noktadır.",
+      "en": "The centre of gravity (CG) is the point through which the total weight of the aircraft acts."
+    },
+    "explanation": {
+      "tr": "CG, toplam ağırlığın etkidiği noktadır (LO 031 CG tanımı).",
+      "en": "The CG is the point through which the total weight acts (LO 031 CG definition)."
+    },
+    "answer": true
+  },
+  {
+    "id": "pp-datum-def",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "031 LO (01) datum"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 2,
+    "tags": [
+      "denge"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Denge hesaplarında “datum” ve “moment kolu” tanımları hangisidir?",
+      "en": "Which is the correct definition of datum and moment arm in balance calculations?"
+    },
+    "explanation": {
+      "tr": "LO (01)/(03): datum referans noktasıdır; moment kolu datumdan olan mesafedir.",
+      "en": "LO (01)/(03): datum is the reference point; the moment arm is the distance from datum."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Datum referans noktası; moment kolu, ağırlığın datumdan olan yatay mesafesi",
+          "en": "Datum is the reference point; moment arm is the horizontal distance from datum to the mass"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Datum ağırlık merkezidir; moment kolu yakıt miktarıdır",
+          "en": "Datum is the CG; moment arm is fuel quantity"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Datum kanat açıklığıdır; moment kolu hızdır",
+          "en": "Datum is wing span; moment arm is speed"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Datum tırmanma açısıdır; moment kolu irtifadır",
+          "en": "Datum is climb angle; moment arm is altitude"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "pp-cg-calc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 LO (01) moment"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 3,
+    "tags": [
+      "denge"
+    ],
+    "classic": true,
+    "type": "calc",
+    "prompt": {
+      "tr": "Boş kütle 10 000 kg (kol 15 m), yolcu 1 000 kg (kol 20 m), yakıt 2 000 kg (kol 16 m). Toplam CG kolu kaç metredir?",
+      "en": "Empty mass 10 000 kg (arm 15 m), passengers 1 000 kg (arm 20 m), fuel 2 000 kg (arm 16 m). What is the total CG arm in metres?"
+    },
+    "explanation": {
+      "tr": "Toplam kütle 13 000 kg; toplam moment = 150 000 + 20 000 + 32 000 = 202 000 kg·m; CG = 202 000 / 13 000 ≈ 15,54 m.",
+      "en": "Total mass 13 000 kg; total moment = 150 000 + 20 000 + 32 000 = 202 000 kg·m; CG = 202 000 / 13 000 ≈ 15.54 m."
+    },
+    "answer": 15.54,
+    "unit": "m",
+    "tolerance": 0.05
+  },
+  {
+    "id": "pp-percent-mac-calc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 LO (03) % MAC"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 3,
+    "tags": [
+      "denge"
+    ],
+    "type": "calc",
+    "prompt": {
+      "tr": "LEMAC (ortalama aerodinamik kirişin ön kenarı) 4,0 m’de, MAC 2,0 m ve CG 4,5 m’de ise CG yüzde MAC cinsinden kaçtır?",
+      "en": "With the leading edge of the MAC at 4.0 m, MAC length 2.0 m and CG at 4.5 m, what is the CG in % MAC?"
+    },
+    "explanation": {
+      "tr": "(4,5 − 4,0) / 2,0 × 100 = 25 % MAC.",
+      "en": "(4.5 − 4.0) / 2.0 × 100 = 25 % MAC."
+    },
+    "answer": 25,
+    "unit": "%",
+    "tolerance": 0.1
+  },
+  {
+    "id": "pp-aft-cg-stability",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "031 LO (08) CG"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 2,
+    "tags": [
+      "denge"
+    ],
+    "classic": true,
+    "type": "true-false",
+    "prompt": {
+      "tr": "Ağırlık merkezi arka sınırda olduğunda uçağın boylamsal (pitch) stabilitesi azalır.",
+      "en": "When the CG is at the aft limit, the aeroplane’s longitudinal (pitch) stability is reduced."
+    },
+    "explanation": {
+      "tr": "Arka CG, pitch stabilitesini azaltır; denge hesaplarında CG sınırları kontrol edilir.",
+      "en": "An aft CG reduces pitch stability; CG limits are checked in balance calculations."
+    },
+    "answer": true
+  },
+  {
+    "id": "pp-index-method",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "031 LO (03) index"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 2,
+    "tags": [
+      "denge"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "İndeks yönteminin temel avantajı nedir?",
+      "en": "What is the main advantage of the index method?"
+    },
+    "explanation": {
+      "tr": "LO (03): indeks yönteminin avantajı, büyük moment değerleri yerine indekslerle hızlı hesap yapmaktır.",
+      "en": "LO (03): the advantage of the index method is quick calculation with index values instead of large moments."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Büyük moment değerleri yerine küçültülmüş indeks değerleriyle hızlı hesap",
+          "en": "Fast calculation with reduced index values instead of large moments"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Yakıt tüketimini azaltır",
+          "en": "Reduces fuel burn"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Hava durumu tahmini yapar",
+          "en": "Forecasts weather"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Pist uzunluğunu değiştirir",
+          "en": "Changes runway length"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "pp-load-sheet",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "031 LO (01) load sheet"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 2,
+    "tags": [
+      "yükleme"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Yük çizelgesinin (load sheet) amacı nedir?",
+      "en": "What is the purpose of a load sheet?"
+    },
+    "explanation": {
+      "tr": "LO (01): load sheet, yükleme verilerini ve kütle/denge hesabını belgeler.",
+      "en": "LO (01): the load sheet documents loading data and the mass and balance calculation."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Kütle ve denge bilgilerini belgelemek ve doğrulamak",
+          "en": "To document and verify mass and balance data"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Uçuş planını hava trafik kontrolüne iletmek",
+          "en": "To file the flight plan with ATC"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Motor bakımını kaydetmek",
+          "en": "To record engine maintenance"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Yolcu biletlerini düzenlemek",
+          "en": "To issue passenger tickets"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "pp-trim-sheet",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "031 LO (01) trim sheet"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 2,
+    "tags": [
+      "yükleme"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Trim sayfası, uçağın pitch trim ayarını belirlemek için kullanılır.",
+      "en": "The trim sheet is used to determine the aeroplane’s pitch trim setting."
+    },
+    "explanation": {
+      "tr": "LO (01): trim sayfasının amacı pitch trim ayarını belirlemektir.",
+      "en": "LO (01): the purpose of the trim sheet is to set pitch trim."
+    },
+    "answer": true
+  },
+  {
+    "id": "pp-floor-loading",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "031 LO (01) cargo"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 2,
+    "tags": [
+      "yükleme"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Kargo konteynerinin taban temas alanı, taban yüklemesi (floor loading) sınırlarına uymalıdır.",
+      "en": "The floor-contact area of a cargo container must respect floor-loading limits."
+    },
+    "explanation": {
+      "tr": "Taban temas alanı ve taban yükleme sınırları, kargo kapasitesini belirler.",
+      "en": "Floor-contact area and floor-loading limits determine cargo capacity."
+    },
+    "answer": true
+  },
+  {
+    "id": "pp-cargo-secure",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "031 LO (01) cargo restraint"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 1,
+    "tags": [
+      "yükleme"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Kargo neden sabitlenir (restrain)?",
+      "en": "Why is cargo restrained?"
+    },
+    "explanation": {
+      "tr": "Kargo sabitlemesi, uçuş sırasında kargo hareketini önler.",
+      "en": "Cargo restraint prevents movement during flight."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Uçuş sırasında hareket edip uçağa veya insanlara zarar vermemesi için",
+          "en": "To prevent movement that could damage the aircraft or injure people"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Kargoyu daha hızlı yüklemek için",
+          "en": "To load faster"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Yakıt tüketimini azaltmak için",
+          "en": "To reduce fuel burn"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Hava durumunu etkilemek için",
+          "en": "To influence weather"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "pp-absolute-ceiling",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 LO (14) ceiling"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 2,
+    "tags": [
+      "tırmanma"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Mutlak tavan (absolute ceiling) nedir?",
+      "en": "What is the absolute ceiling?"
+    },
+    "explanation": {
+      "tr": "LO (14): mutlak tavan, tırmanma hızının sıfır olduğu irtifadır.",
+      "en": "LO (14): the absolute ceiling is where the rate of climb is zero."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Tırmanma hızının sıfır olduğu irtifa",
+          "en": "The altitude where the rate of climb is zero"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Yolcuların oksijen maskelerini taktığı irtifa",
+          "en": "Altitude where masks drop"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Pistin rakımı",
+          "en": "Runway elevation"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Uçağın maksimum hızına ulaştığı irtifa",
+          "en": "Altitude of maximum speed"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "pp-service-ceiling",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 LO (14) ceiling"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 2,
+    "tags": [
+      "tırmanma"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Servis tavanı (service ceiling), tırmanma hızının hangi değere düştüğü irtifadır?",
+      "en": "The service ceiling is the altitude at which the rate of climb falls to what value?"
+    },
+    "explanation": {
+      "tr": "LO (14): servis tavanında tırmanma hızı 100 ft/dk’dır.",
+      "en": "LO (14): at the service ceiling the rate of climb is 100 ft/min."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "100 ft/dk (yaklaşık 0,5 m/s)",
+          "en": "100 ft/min (about 0.5 m/s)"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "1 000 ft/dk",
+          "en": "1 000 ft/min"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "0 ft/dk",
+          "en": "0 ft/min"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "5 000 ft/dk",
+          "en": "5 000 ft/min"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "pp-climb-gradient-calc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 LO (10) climb gradient"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 2,
+    "tags": [
+      "tırmanma"
+    ],
+    "classic": true,
+    "type": "calc",
+    "prompt": {
+      "tr": "Yatay 6 km’de 300 m irtifa kazanılıyorsa tırmanma gradyanı yüzde kaçtır?",
+      "en": "If 300 m of height is gained over 6 km horizontally, what is the climb gradient in percent?"
+    },
+    "explanation": {
+      "tr": "Gradyan = 300 / 6 000 × 100 = %5.",
+      "en": "Gradient = 300 / 6 000 × 100 = 5%."
+    },
+    "answer": 5,
+    "unit": "%",
+    "tolerance": 0.1
+  },
+  {
+    "id": "pp-sr-calc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 LO (19) SR"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 3,
+    "tags": [
+      "menzil"
+    ],
+    "classic": true,
+    "type": "calc",
+    "prompt": {
+      "tr": "TAS 400 kt, yakıt akışı 2 000 kg/saat ise özgül menzil (SR) kaç NM/kg’dır?",
+      "en": "With TAS 400 kt and fuel flow 2 000 kg/h, what is the specific range (SR) in NM/kg?"
+    },
+    "explanation": {
+      "tr": "SR = TAS / yakıt akışı = 400 / 2 000 = 0,2 NM/kg.",
+      "en": "SR = TAS / fuel flow = 400 / 2 000 = 0.2 NM/kg."
+    },
+    "answer": 0.2,
+    "unit": "NM/kg",
+    "tolerance": 0.01
+  },
+  {
+    "id": "pp-endurance-calc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 LO (18) endurance"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 2,
+    "tags": [
+      "menzil"
+    ],
+    "type": "calc",
+    "prompt": {
+      "tr": "4 000 kg yakıt ve 2 000 kg/saat yakıt akışıyla dayanıklılık (endurance) kaç dakikadır?",
+      "en": "With 4 000 kg of fuel and a fuel flow of 2 000 kg/h, what is the endurance in minutes?"
+    },
+    "explanation": {
+      "tr": "Endurance = 4 000 / 2 000 = 2 saat = 120 dakika.",
+      "en": "Endurance = 4 000 / 2 000 = 2 h = 120 min."
+    },
+    "answer": 120,
+    "unit": "dk",
+    "tolerance": 0.5
+  },
+  {
+    "id": "pp-excess-thrust",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 LO (04) excess thrust"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 2,
+    "tags": [
+      "tırmanma"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Fazla itki (excess thrust), uçağın hızlanmasını veya tırmanmasını sağlar.",
+      "en": "Excess thrust allows the aeroplane to accelerate or climb."
+    },
+    "explanation": {
+      "tr": "Fazla itki, itki gereksiniminin üzerindeki itkidir; hızlanma ve tırmanma sağlar.",
+      "en": "Excess thrust is thrust above that required; it allows acceleration or climb."
+    },
+    "answer": true
+  },
+  {
+    "id": "pp-crosswind-calc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 LO (07) wind components"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 2,
+    "tags": [
+      "rüzgar"
+    ],
+    "type": "calc",
+    "prompt": {
+      "tr": "Pist ekseniyle 30° açı yapan 20 kt’lık rüzgarın yan rüzgar bileşeni kaç kt’dır?",
+      "en": "What is the crosswind component in kt of a 20 kt wind at 30° to the runway?"
+    },
+    "explanation": {
+      "tr": "Yan bileşen = 20 × sin 30° = 10 kt.",
+      "en": "Crosswind = 20 × sin 30° = 10 kt."
+    },
+    "answer": 10,
+    "unit": "kt",
+    "tolerance": 0.1
+  },
+  {
+    "id": "pp-headwind-calc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 LO (07) wind components"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 2,
+    "tags": [
+      "rüzgar"
+    ],
+    "type": "calc",
+    "prompt": {
+      "tr": "Pist ekseniyle 30° açı yapan 20 kt’lık rüzgarın baş rüzgar bileşeni kaç kt’dır?",
+      "en": "What is the headwind component in kt of a 20 kt wind at 30° to the runway?"
+    },
+    "explanation": {
+      "tr": "Baş bileşen = 20 × cos 30° ≈ 17,32 kt.",
+      "en": "Headwind = 20 × cos 30° ≈ 17.32 kt."
+    },
+    "answer": 17.32,
+    "unit": "kt",
+    "tolerance": 0.05
+  },
+  {
+    "id": "pp-headwind-takeoff",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 LO (01) wind effect"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 1,
+    "tags": [
+      "rüzgar"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Kalkışta baş rüzgarı, yerde koşma mesafesini azaltır.",
+      "en": "A headwind during take-off reduces the ground roll distance."
+    },
+    "explanation": {
+      "tr": "Baş rüzgarı, hava hızını artırarak kalkış koşma mesafesini kısaltır.",
+      "en": "A headwind increases airspeed relative to the ground, shortening the take-off run."
+    },
+    "answer": true
+  },
+  {
+    "id": "pp-max-crosswind",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 LO (08) crosswind"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 2,
+    "tags": [
+      "rüzgar"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Uçak tiplerinin maksimum yan rüzgar limiti neden vardır?",
+      "en": "Why do aeroplanes have a maximum crosswind limit?"
+    },
+    "explanation": {
+      "tr": "Yan rüzgar limiti, yer ve hava kontrolü ile yapısal sınırlarla ilgilidir.",
+      "en": "Crosswind limits relate to ground/air controllability and structural limits."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Pist üzerinde yönetilebilir kontrol ve yapısal sınırlar nedeniyle",
+          "en": "Controllability on the runway and structural limits"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Yakıt tasarrufu için",
+          "en": "For fuel saving"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Yolcu konforu için",
+          "en": "For passenger comfort only"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Radar menzili için",
+          "en": "For radar range"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "pp-flap-takeoff",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 LO (03) flap"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 2,
+    "tags": [
+      "kalkış"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Flap ayarı, kalkış ve iniş mesafelerini etkiler.",
+      "en": "Flap setting affects take-off and landing distances."
+    },
+    "explanation": {
+      "tr": "LO (03): flap ayarı kalkış, iniş ve yer mesafelerini etkiler.",
+      "en": "LO (03): flap setting affects take-off, landing and ground distances."
+    },
+    "answer": true
+  },
+  {
+    "id": "pp-runway-slope",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 LO (04) RWY variables"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 2,
+    "tags": [
+      "kalkış"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Pist yukarı eğimi (uphill slope), kalkış koşma mesafesini artırır.",
+      "en": "An uphill runway slope increases the take-off run."
+    },
+    "explanation": {
+      "tr": "Pist eğimi, kalkış ve iniş mesafelerini etkileyen bir RWY değişkenidir.",
+      "en": "Runway slope is a RWY variable affecting take-off and landing distances."
+    },
+    "answer": true
+  },
+  {
+    "id": "pp-weight-optimum-alt",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 LO (09) optimum altitude"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 3,
+    "tags": [
+      "menzil"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Uçak kütlesi arttıkça optimum irtifa düşer.",
+      "en": "As aeroplane mass increases, the optimum altitude decreases."
+    },
+    "explanation": {
+      "tr": "LO (09): kütlenin optimum irtifaya etkisi açıklanır; kütle arttıkça optimum irtifa düşer.",
+      "en": "LO (09): the effect of mass on the optimum altitude; higher mass lowers the optimum altitude."
+    },
+    "answer": true
+  },
+  {
+    "id": "pp-engine-failure-vmc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 LO (07) VMC"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 3,
+    "tags": [
+      "motor"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Kritik motor arızalandığında minimum kontrol hızı (VMC) etkilenir.",
+      "en": "An engine failure affects the minimum control speed (VMC)."
+    },
+    "explanation": {
+      "tr": "LO (07): motor arızasının minimum kontrol hızına etkisi açıklanır.",
+      "en": "LO (07): the effect of engine failure on the minimum control speed is explained."
+    },
+    "answer": true
+  },
+  {
+    "id": "pp-tsfc",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 LO (01) SFC"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 2,
+    "tags": [
+      "menzil"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Turbojet için özgül yakıt tüketimi (SFC), birim itki başına yakıt akışıdır.",
+      "en": "For a turbojet, specific fuel consumption (SFC) is fuel flow per unit of thrust."
+    },
+    "explanation": {
+      "tr": "LO (01)/(06): turbojet için SFC, birim itki başına yakıt tüketimidir.",
+      "en": "LO (01)/(06): for a turbojet SFC is fuel consumption per unit thrust."
+    },
+    "answer": true
+  },
+  {
+    "id": "pp-tailwind-takeoff",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 LO (01) wind effect"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 2,
+    "tags": [
+      "rüzgar"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Kalkışta arka rüzgar, kalkış koşma mesafesini artırır.",
+      "en": "A tailwind during take-off increases the take-off run."
+    },
+    "explanation": {
+      "tr": "Arka rüzgar, hava hızını yere göre azaltarak koşma mesafesini uzatır.",
+      "en": "A tailwind reduces airspeed relative to the ground, lengthening the run."
+    },
+    "answer": true
+  },
+  {
+    "id": "pp-weight-fuel-flow",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 LO (05) mass and fuel"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "performance-planning",
+    "difficulty": 2,
+    "tags": [
+      "menzil"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Aynı koşullarda uçak kütlesi arttıkça gerekli yakıt akışı artar.",
+      "en": "Under the same conditions, required fuel flow increases as aeroplane mass increases."
+    },
+    "explanation": {
+      "tr": "Kütle arttıkça gereken itki ve yakıt akışı artar (LO 032 kütle–yakıt ilişkisi).",
+      "en": "Higher mass requires more thrust and fuel flow (LO 032 mass–fuel relationship)."
+    },
+    "answer": true
+  }
+]

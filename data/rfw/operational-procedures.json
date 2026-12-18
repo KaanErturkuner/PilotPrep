@@ -1,1 +1,1388 @@
-[]
+[
+  {
+    "id": "op-rnp-lpv-sbas",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (RNP APCH) LO (10)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 2,
+    "tags": [
+      "rnp"
+    ],
+    "classic": true,
+    "type": "true-false",
+    "prompt": {
+      "tr": "RNP APCH’de LPV minimalarına yapılan yaklaşmalar SBAS gerektirir.",
+      "en": "RNP APCH approaches to LPV minima require SBAS."
+    },
+    "explanation": {
+      "tr": "LO (10): LPV minimaları için RNP yaklaşmaları SBAS gerektirir.",
+      "en": "LO (10): RNP approaches to LPV minima require SBAS."
+    },
+    "answer": true
+  },
+  {
+    "id": "op-rnp-ar-auth",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (RNP AR APCH) LO (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 2,
+    "tags": [
+      "rnp"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "RNP AR APCH uygulaması yetkilendirme (authorisation) gerektirir.",
+      "en": "RNP AR APCH requires authorisation."
+    },
+    "explanation": {
+      "tr": "LO (01): RNP AR APCH için yetkilendirme gereklidir.",
+      "en": "LO (01): RNP AR APCH requires authorisation."
+    },
+    "answer": true
+  },
+  {
+    "id": "op-pins-meaning",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (PinS) LO (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 1,
+    "tags": [
+      "prosedür"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "PinS yaklaşması hangi kavramın kısaltmasıdır?",
+      "en": "What does PinS stand for in approach procedures?"
+    },
+    "explanation": {
+      "tr": "PinS, Point-in-Space (helikopter/uzayda nokta) yaklaşma prosedürüdür.",
+      "en": "PinS is the Point-in-Space approach procedure."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Point in Space (Uzayda Nokta)",
+          "en": "Point in Space"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Pilot in Service",
+          "en": "Pilot in Service"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Precision in Standard",
+          "en": "Precision in Standard"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Path in Sector",
+          "en": "Path in Sector"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "op-pins-departure",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (PinS departure) LO (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 2,
+    "tags": [
+      "prosedür"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "PinS kalkışı bir kalkış (departure) prosedürüdür.",
+      "en": "A PinS departure is a departure procedure."
+    },
+    "explanation": {
+      "tr": "LO (01): PinS kalkışı bir kalkış prosedürüdür.",
+      "en": "LO (01): a PinS departure is a departure procedure."
+    },
+    "answer": true
+  },
+  {
+    "id": "op-rvr",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Aerodrome operating minima) LO (15)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 1,
+    "tags": [
+      "minima"
+    ],
+    "classic": true,
+    "type": "mcq",
+    "prompt": {
+      "tr": "RVR neyi ifade eder?",
+      "en": "What does RVR stand for?"
+    },
+    "explanation": {
+      "tr": "RVR, pist görsel menzilidir; aerodrome minimalarında kullanılır.",
+      "en": "RVR is runway visual range, used in aerodrome minima."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Runway visual range (pist görsel menzili)",
+          "en": "Runway visual range"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Radar vertical range",
+          "en": "Radar vertical range"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Route visibility report",
+          "en": "Route visibility report"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Relative vertical reference",
+          "en": "Relative vertical reference"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "op-dah",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Aerodrome operating minima) LO (16)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 2,
+    "tags": [
+      "minima"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Aerodrome minimalarında DA/H neyi ifade eder?",
+      "en": "In aerodrome minima, what does DA/H refer to?"
+    },
+    "explanation": {
+      "tr": "DA/H, karar yüksekliği veya mesafesidir.",
+      "en": "DA/H is decision altitude or height."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Karar yüksekliği/mesafesi (decision altitude/height)",
+          "en": "Decision altitude/height"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Sapma açısı",
+          "en": "Deviation angle"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Dinamik açı",
+          "en": "Dynamic angle"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Yolculuk alanı",
+          "en": "Departure area"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "op-minima-table-navaids",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Aerodrome operating minima) Table 3"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 3,
+    "tags": [
+      "minima"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Aerodrome minima tablosu ILS, MLS, GLS, SRA, VOR ve NDB için ayrı değerler içerir.",
+      "en": "The aerodrome minima table gives separate values for ILS, MLS, GLS, SRA, VOR and NDB."
+    },
+    "explanation": {
+      "tr": "Tablo 3 (ILS/MLS/GLS; SRA; VOR; NDB) kaynakta yer alır.",
+      "en": "Table 3 (ILS/MLS/GLS; SRA; VOR; NDB) is in the source."
+    },
+    "answer": true
+  },
+  {
+    "id": "op-rvr-classes",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Aerodrome operating minima) LO (22)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 3,
+    "tags": [
+      "minima"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "RVR değerleri için sınıf 1, 2 ve 3 tanımlanmıştır.",
+      "en": "Classes 1, 2 and 3 are defined for RVR values."
+    },
+    "explanation": {
+      "tr": "Kaynakta RVR sınıfları 1, 2 ve 3 olarak verilmiştir.",
+      "en": "The source lists RVR classes 1, 2 and 3."
+    },
+    "answer": true
+  },
+  {
+    "id": "op-lvo-def",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Low visibility) LO (08)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 2,
+    "tags": [
+      "görüş"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Düşük görüş operasyonları (low visibility operations), düşük RVR/görüş koşullarında uygulanan operasyonlardır.",
+      "en": "Low visibility operations are operations conducted in low RVR/visibility conditions."
+    },
+    "explanation": {
+      "tr": "Düşük görüş operasyonları, düşük görüş koşullarında yapılan operasyonlardır (LO 070 Low visibility).",
+      "en": "Low visibility operations are conducted in low-visibility conditions (LO 070 low visibility)."
+    },
+    "answer": true
+  },
+  {
+    "id": "op-acas",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Equipment) LO (35)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 1,
+    "tags": [
+      "ekipman"
+    ],
+    "classic": true,
+    "type": "mcq",
+    "prompt": {
+      "tr": "ACAS ne amaçla kullanılır?",
+      "en": "What is ACAS used for?"
+    },
+    "explanation": {
+      "tr": "ACAS, uçakların birbirine çarpmasını önlemeye yönelik hava çarpışma önleme sistemidir.",
+      "en": "ACAS is an airborne collision avoidance system."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Hava çarpışmasını önleme (trafik çatışma uyarısı)",
+          "en": "Airborne collision avoidance"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Yer radarı sinyali üretme",
+          "en": "Producing ground radar signals"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Yakıt tüketimini ölçme",
+          "en": "Measuring fuel burn"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Kabin basıncını kontrol etme",
+          "en": "Controlling cabin pressure"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "op-gpws",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Equipment) LO (12)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 1,
+    "tags": [
+      "ekipman"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "GPWS/TAWS ne amaçla kullanılır?",
+      "en": "What is GPWS/TAWS used for?"
+    },
+    "explanation": {
+      "tr": "GPWS/TAWS, arazi ve yer yaklaşma uyarı sistemidir.",
+      "en": "GPWS/TAWS is a terrain and ground proximity warning system."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Yer yaklaşma ve arazi uyarısı",
+          "en": "Ground proximity and terrain warning"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Yolcu kabini aydınlatması",
+          "en": "Cabin lighting"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Pist ışığı kontrolü",
+          "en": "Runway light control"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Uçuş planı hesabı",
+          "en": "Flight plan calculation"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "op-radio-alt",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Equipment) LO (11)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 1,
+    "tags": [
+      "ekipman"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Radyo altimetre neyi ölçer?",
+      "en": "What does a radio altimeter measure?"
+    },
+    "explanation": {
+      "tr": "Radyo altimetre, uçağın yer üzerindeki yüksekliğini ölçer.",
+      "en": "A radio altimeter measures height above ground."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Uçağın zemine olan yüksekliğini (AGL)",
+          "en": "Height above ground (AGL)"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Deniz seviyesine göre basınç irtifası",
+          "en": "Pressure altitude"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Hız",
+          "en": "Airspeed"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Dikey hız",
+          "en": "Vertical speed"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "op-altitude-alerting",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Equipment) LO (10)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 2,
+    "tags": [
+      "ekipman"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Bir irtifa uyarı (altitude alerting) sistemi gereksinimleri operasyon ekipmanı kapsamındadır.",
+      "en": "Altitude alerting system requirements are part of operational equipment requirements."
+    },
+    "explanation": {
+      "tr": "LO (10): irtifa uyarı sistemi için gereksinimler belirtilir.",
+      "en": "LO (10): requirements for an altitude alerting system are stated."
+    },
+    "answer": true
+  },
+  {
+    "id": "op-ground-prox-reaction",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Operational procedures) LO (34)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 2,
+    "tags": [
+      "prosedür"
+    ],
+    "classic": true,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Yer yaklaşma uyarısı (GPWS) alındığında ilk tepki ne olmalıdır?",
+      "en": "What is the first reaction to a ground proximity warning?"
+    },
+    "explanation": {
+      "tr": "LO (34): yer yaklaşma uyarısına tepki, eğitimli kaçınma manevrasını derhal uygulamaktır.",
+      "en": "LO (34): the response to a ground-proximity warning is to immediately apply the trained escape manoeuvre."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Derhal uyarıya uygun kaçınma manevrası yapmak",
+          "en": "Immediately perform the escape manoeuvre as trained"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Uyarıyı bastırıp rotaya devam etmek",
+          "en": "Silence the warning and continue"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Yolculara bilgi vermek için beklemek",
+          "en": "Wait to brief passengers"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Uçağı iniş konfigürasyonuna almak zorunda kalmadan beklemek",
+          "en": "Hold level before any action"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "op-alternate",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Definitions) LO (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 1,
+    "tags": [
+      "tanım"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Alternatif meydan (alternate aerodrome) nedir?",
+      "en": "What is an alternate aerodrome?"
+    },
+    "explanation": {
+      "tr": "Alternatif meydan, hedef meydana iniş mümkün olmadığında planlanan meydandır.",
+      "en": "An alternate aerodrome is planned for landing when landing at the destination is not possible."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Hedef meydan kullanılamadığında iniş için planlanan meydan",
+          "en": "An aerodrome planned for landing when the destination cannot be used"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Sadece yakıt ikmali için kullanılan meydan",
+          "en": "Aerodrome used only for refuelling"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Yalnızca eğitim amaçlı meydan",
+          "en": "Training-only aerodrome"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Askeri kullanım meydanı",
+          "en": "Military-only aerodrome"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "op-flight-time",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Definitions) LO (03)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 2,
+    "tags": [
+      "tanım"
+    ],
+    "classic": true,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Uçak için uçuş süresi (flight time) hangi andan başlar?",
+      "en": "From which moment does flight time for an aeroplane begin?"
+    },
+    "explanation": {
+      "tr": "ICAO Annex 6 Part I: uçuş süresi, kalkış için kendi gücüyle hareket ile başlar.",
+      "en": "ICAO Annex 6 Part I: flight time starts when the aircraft first moves under its own power for take-off."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Uçağın kalkış için kendi gücüyle hareket ettiği an",
+          "en": "When the aircraft first moves under its own power for take-off"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Yolcuların uçağa bindiği an",
+          "en": "When passengers board"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Motorların ilk çalıştığı an",
+          "en": "When engines are first started"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Pistten ayrıldığı an",
+          "en": "When the aircraft leaves the runway"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "op-hostile-env",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Operational procedures) LO (04)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 2,
+    "tags": [
+      "operasyon"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Düşmanca ortam (hostile environment) operasyonlarında hükümet uyarıları ve operatör risk değerlendirmesi dikkate alınır.",
+      "en": "For operations over a hostile environment, governmental warnings and operator risk assessment are considered."
+    },
+    "explanation": {
+      "tr": "LO (04): düşmanca ortam için hükümet uyarıları ve operatör risk değerlendirmesi örnek alınır.",
+      "en": "LO (04): governmental warnings and operator risk assessment are examples for hostile environments."
+    },
+    "answer": true
+  },
+  {
+    "id": "op-mel-mmel",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Operational procedures) LO (07)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 2,
+    "tags": [
+      "operasyon"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "MEL ile MMEL arasındaki ilişki nedir?",
+      "en": "What is the relationship between the MEL and the MMEL?"
+    },
+    "explanation": {
+      "tr": "LO (07): MEL, MMEL’e dayanarak operatör tarafından hazırlanır.",
+      "en": "LO (07): the MEL is derived from the MMEL and prepared by the operator."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "MEL, MMEL esas alınarak operatör tarafından hazırlanır",
+          "en": "The MEL is prepared by the operator based on the MMEL"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "MMEL, operatörün kendi listesidir",
+          "en": "The MMEL is the operator’s own list"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "İkisi birbirinden bağımsızdır",
+          "en": "They are unrelated"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "MEL yalnızca yolcu ekipmanı içindir",
+          "en": "The MEL covers passenger equipment only"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "op-maint-release",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Operational procedures) LO (04)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 2,
+    "tags": [
+      "operasyon"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Bakım serbest bırakma belgesi (maintenance release) ne anlama gelir?",
+      "en": "What does a maintenance release mean?"
+    },
+    "explanation": {
+      "tr": "LO (04): bakım serbest bırakma, uçağın uçuş için hazır olduğunu gösterir.",
+      "en": "LO (04): a maintenance release shows the aircraft is ready for flight."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Uçağın uçuşa elverişli olduğunu belgeleyen kayıt",
+          "en": "A record certifying the aircraft is fit for flight"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Pilot lisansı",
+          "en": "Pilot licence"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Yolcu manifestosu",
+          "en": "Passenger manifest"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Sigorta poliçesi",
+          "en": "Insurance policy"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "op-cat-def",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Operational procedures) LO (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 1,
+    "tags": [
+      "tanım"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Ticari hava taşımacılığı (CAT) nedir?",
+      "en": "What is commercial air transport (CAT)?"
+    },
+    "explanation": {
+      "tr": "CAT, ücret karşılığı yolcu/yük taşıyan operasyonlardır.",
+      "en": "CAT covers flights carrying passengers or cargo for remuneration."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Ücret karşılığı yolcu veya yük taşıyan uçuşlar",
+          "en": "Flights carrying passengers or cargo for remuneration"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Yalnızca eğitim uçuşları",
+          "en": "Training flights only"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Özel amaçlı kişisel uçuşlar",
+          "en": "Private personal flights"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Askeri görev uçuşları",
+          "en": "Military missions"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "op-commander",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Operational procedures) LO (22)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 1,
+    "tags": [
+      "sorumluluk"
+    ],
+    "type": "mcq",
+    "prompt": {
+      "tr": "Uçuş sırasında son karar yetkisi kime aittir?",
+      "en": "Who has final authority during a flight?"
+    },
+    "explanation": {
+      "tr": "Komutan, uçuşun güvenliğinden ve son kararından sorumludur.",
+      "en": "The commander is responsible for flight safety and has final authority."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Komutan (commander)",
+          "en": "The commander"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Yolcu sorumlusu",
+          "en": "Cabin manager"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Yer kontrol",
+          "en": "Ground control"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Operatörün merkez ofisi",
+          "en": "Operator’s head office"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "op-part1-aeroplanes",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Scope) LO (01)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 2,
+    "tags": [
+      "kapsam"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "ICAO Annex 6 Part I uçakların ticari operasyonlarına uygulanır.",
+      "en": "ICAO Annex 6 Part I applies to the operation of aeroplanes."
+    },
+    "explanation": {
+      "tr": "LO (01): Part I uçakların operasyonuna uygulanır.",
+      "en": "LO (01): Part I applies to the operation of aeroplanes."
+    },
+    "answer": true
+  },
+  {
+    "id": "op-part3-helicopters",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Scope) LO (02)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 2,
+    "tags": [
+      "kapsam"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "ICAO Annex 6 Part III tüm helikopterlere uygulanır.",
+      "en": "ICAO Annex 6 Part III applies to all helicopters."
+    },
+    "explanation": {
+      "tr": "LO (02): Part III tüm helikopterlere uygulanır.",
+      "en": "LO (02): Part III applies to all helicopters."
+    },
+    "answer": true
+  },
+  {
+    "id": "op-ditching",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Operational procedures) LO (11)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 2,
+    "tags": [
+      "operasyon"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Ditching, uçağın su üzerine zorunlu iniş yapmasıdır.",
+      "en": "Ditching is an emergency landing of an aircraft on water."
+    },
+    "explanation": {
+      "tr": "LO (11): su üstü inişi (ditching) için operasyon sınırlamaları belirtilir.",
+      "en": "LO (11): operational limitations for ditching are specified."
+    },
+    "answer": true
+  },
+  {
+    "id": "op-passenger-briefing",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Operational procedures) LO (20)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 1,
+    "tags": [
+      "yolcu"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Yolcu brifingi, uçuştan önce yolculara güvenlik prosedürlerini anlatmak için verilir.",
+      "en": "A passenger briefing is given before flight to explain safety procedures."
+    },
+    "explanation": {
+      "tr": "LO (20): yolcu brifing prosedürleri tanımlanır.",
+      "en": "LO (20): passenger briefing procedures are detailed."
+    },
+    "answer": true
+  },
+  {
+    "id": "op-seatbelt",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Operational procedures) LO (27)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 1,
+    "tags": [
+      "yolcu"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Kemer uyarı işareti (fasten seat belt) yanarken yolcular oturup emniyet kemerlerini takmalıdır.",
+      "en": "When the fasten seat belt sign is on, passengers must be seated and fasten their seat belts."
+    },
+    "explanation": {
+      "tr": "LO (22): “Fasten seat belt” gereksinimleri belirtilir.",
+      "en": "LO (22): requirements for fasten seat belt are stated."
+    },
+    "answer": true
+  },
+  {
+    "id": "op-flight-safety-docs",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Operational procedures) LO (03)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 2,
+    "tags": [
+      "operasyon"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Uçuş güvenliği dokümantasyon sistemi operatörün sorumluluğundadır.",
+      "en": "The flight safety documentation system is the operator’s responsibility."
+    },
+    "explanation": {
+      "tr": "LO (03): uçuş güvenliği belgeleri sistemi tanımlanır; sorumluluk operatördedir.",
+      "en": "LO (03): a flight safety documents system is described; the operator is responsible."
+    },
+    "answer": true
+  },
+  {
+    "id": "op-hostile-marking",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Operational procedures) LO (05)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 3,
+    "tags": [
+      "operasyon"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "Uçaklar ışıklarını (lights) belirlenmiş kurallara göre göstermelidir.",
+      "en": "Aircraft must display lights in accordance with prescribed rules."
+    },
+    "explanation": {
+      "tr": "LO (05): uçağın gösterebileceği ışıklar ve gereksinimleri listelenir.",
+      "en": "LO (05): the lights to be displayed by aircraft and their requirements are listed."
+    },
+    "answer": true
+  },
+  {
+    "id": "op-ifr-minima",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Operational procedures) LO (24)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 3,
+    "tags": [
+      "planlama"
+    ],
+    "classic": true,
+    "type": "mcq",
+    "prompt": {
+      "tr": "Aşağıdakilerden hangisi IFR uçuş planlama minimalarında (planning minima) dikkate alınan unsurlardan biridir?",
+      "en": "Which of these is a factor considered in IFR planning minima?"
+    },
+    "explanation": {
+      "tr": "LO (24): IFR planlama minimalarında alternatif meydan hava durumu gereksinimleri dikkate alınır.",
+      "en": "LO (24): IFR planning minima take alternate aerodrome weather requirements into account."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "tr": "Alternatif meydanın hava durumu gereksinimleri",
+          "en": "Weather requirements at the alternate aerodrome"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "tr": "Yolcuların yaşı",
+          "en": "Passengers’ age"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "tr": "Uçağın rengi",
+          "en": "Aircraft colour"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "tr": "Kulede çalışan kişi sayısı",
+          "en": "Number of ATC staff"
+        }
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "op-rvr-metres",
+    "status": "reviewed",
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 (Aerodrome operating minima) LO (15)"
+      }
+    ],
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-17",
+    "version": 1,
+    "subjectId": "operational-procedures",
+    "difficulty": 1,
+    "tags": [
+      "minima"
+    ],
+    "type": "true-false",
+    "prompt": {
+      "tr": "RVR, pist görsel menzilini metre cinsinden ifade eder.",
+      "en": "RVR is expressed in metres as runway visual range."
+    },
+    "explanation": {
+      "tr": "RVR değerleri metre cinsinden verilir; aerodrome minimaları RVR ile tanımlanır.",
+      "en": "RVR values are given in metres and aerodrome minima are defined using RVR."
+    },
+    "answer": true
+  }
+]

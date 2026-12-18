@@ -1,1 +1,3146 @@
-[]
+[
+  {
+    "id": "tech-stall-definition",
+    "section": "technical",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Stall nedir?",
+      "en": "What is a stall?"
+    },
+    "hints": [
+      {
+        "tr": "Kritik hücum açısının aşılması.",
+        "en": "Exceeding the critical angle of attack."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Kaldırmanın düşmesi değil, akışın kanattan ayrılması.",
+        "en": "Airflow separation, not a loss of thrust."
+      },
+      {
+        "tr": "Hız değil hücum açısı belirleyicidir.",
+        "en": "Angle of attack, not speed, is the determining factor."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Stall hızı neye bağlı?",
+        "en": "What does stall speed depend on?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 stall"
+      }
+    ],
+    "relatedQuestionIds": [
+      "pof-aspect-ratio-calc"
+    ]
+  },
+  {
+    "id": "tech-stall-recovery",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Stall’dan nasıl kurtulursun?",
+      "en": "How do you recover from a stall?"
+    },
+    "hints": [
+      {
+        "tr": "Burnu indir, gücü ver, düzleştir.",
+        "en": "Lower the nose, apply power, level the wings."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Hücum açısını azalt.",
+        "en": "Reduce the angle of attack."
+      },
+      {
+        "tr": "Kanat seviyesi ve irtifa kaybını minimize et.",
+        "en": "Keep wings level and minimise height loss."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Neden burnu hemen çekmek hata?",
+        "en": "Why is pulling the nose up a mistake?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 stall recovery"
+      }
+    ]
+  },
+  {
+    "id": "tech-lift-factors",
+    "section": "technical",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Kaldırmayı etkileyen faktörler nelerdir?",
+      "en": "What factors affect lift?"
+    },
+    "hints": [
+      {
+        "tr": "Hız, hava yoğunluğu, kanat alanı ve CL.",
+        "en": "Speed, air density, wing area and CL."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "L = ½ρV²SCL formülünü anlat.",
+        "en": "Explain the formula L = ½ρV²SCL."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Yoğunluk düşerse ne olur?",
+        "en": "What happens if density decreases?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 lift equation"
+      }
+    ],
+    "relatedQuestionIds": [
+      "pof-dynamic-pressure-calc"
+    ]
+  },
+  {
+    "id": "tech-induced-drag",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "İndüklenmiş direnç nedir ve nasıl azaltılır?",
+      "en": "What is induced drag and how is it reduced?"
+    },
+    "hints": [
+      {
+        "tr": "Kanat ucu girdapları kaynaklı direnç.",
+        "en": "Drag caused by wing-tip vortices."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Açıklık oranı arttıkça azalır.",
+        "en": "It decreases as aspect ratio increases."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Yüksek hızda etkisi nasıl?",
+        "en": "How does it behave at high speed?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 drag"
+      }
+    ],
+    "relatedQuestionIds": [
+      "pof-aspect-ratio-calc"
+    ]
+  },
+  {
+    "id": "tech-critical-mach",
+    "section": "technical",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Kritik Mach sayısı nedir?",
+      "en": "What is the critical Mach number?"
+    },
+    "hints": [
+      {
+        "tr": "Kanat üzerinde ses hızına ilk ulaşıldığı serbest akış Mach’ı.",
+        "en": "The free-stream Mach number at which sonic flow first appears on the wing."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Şok dalgasının oluşmasıyla ilişkilendir.",
+        "en": "Relate it to the formation of shock waves."
+      },
+      {
+        "tr": "Üst hız sınırıyla ilişkisini açıkla.",
+        "en": "Explain its relation to the maximum operating speed."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Şok dalgası ne etki yapar?",
+        "en": "What effect do shock waves have?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 compressibility"
+      }
+    ],
+    "relatedQuestionIds": [
+      "pof-mach-number-calc"
+    ]
+  },
+  {
+    "id": "tech-adverse-yaw",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Ters sapma (adverse yaw) nedir?",
+      "en": "What is adverse yaw?"
+    },
+    "hints": [
+      {
+        "tr": "Aileron sapması sırasında kanat uçlarındaki direnç farkı.",
+        "en": "Drag differences at the wing tips during aileron deflection."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Koordinasyon için rudder ile düzelt.",
+        "en": "Correct with rudder for coordination."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Koordinasyonsuz dönüş nasıl görünür?",
+        "en": "How does an uncoordinated turn look?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 control"
+      }
+    ]
+  },
+  {
+    "id": "tech-load-factor-turn",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Yatış açısı arttıkça yük faktörü nasıl değişir?",
+      "en": "How does load factor change as bank angle increases?"
+    },
+    "hints": [
+      {
+        "tr": "n = 1 / cos φ.",
+        "en": "n = 1 / cos φ."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Stall hızı √n ile artar.",
+        "en": "Stall speed increases with √n."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "60° yatışta n kaç?",
+        "en": "What is n at 60° bank?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 load factor"
+      }
+    ]
+  },
+  {
+    "id": "tech-center-pressure",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Basınç merkezi nedir?",
+      "en": "What is the centre of pressure?"
+    },
+    "hints": [
+      {
+        "tr": "Toplam aerodinamik kuvvetin etki ettiği nokta.",
+        "en": "The point at which the total aerodynamic force acts."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Hücum açısıyla yer değiştirir.",
+        "en": "It moves with angle of attack."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Momentle ilişkisi nedir?",
+        "en": "What is its relation to moment?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 aerodynamics"
+      }
+    ]
+  },
+  {
+    "id": "tech-flaps-effect",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Flapların etkisi nedir?",
+      "en": "What is the effect of flaps?"
+    },
+    "hints": [
+      {
+        "tr": "Kaldırmayı artırır, stall hızını düşürür, direnci artırır.",
+        "en": "Increase lift, reduce stall speed, increase drag."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Kalkış ve iniş konfigürasyonunu anlat.",
+        "en": "Describe take-off and landing configurations."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Yüksek flap ayarında hız sınırı var mı?",
+        "en": "Is there a speed limit at high flap settings?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 high-lift devices"
+      }
+    ]
+  },
+  {
+    "id": "tech-spin-entry",
+    "section": "technical",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Spin nasıl oluşur ve nasıl kurtulunur?",
+      "en": "How does a spin develop and how is it recovered?"
+    },
+    "hints": [
+      {
+        "tr": "Bir kanadın stall olması ve diğerinin devam etmesi.",
+        "en": "One wing stalls while the other continues flying."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Standart kurtarma: rudder karşı, burun indir, güç kes.",
+        "en": "Standard recovery: opposite rudder, nose down, power off."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Spin sırasında hangi göstergeler değişir?",
+        "en": "Which indications change during a spin?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 spin"
+      }
+    ]
+  },
+  {
+    "id": "tech-dutch-roll",
+    "section": "technical",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Dutch roll nedir?",
+      "en": "What is Dutch roll?"
+    },
+    "hints": [
+      {
+        "tr": "Yalpa ve sapmanın birleşik salınımı.",
+        "en": "A coupled oscillation in roll and yaw."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Yaw damper ile sönümlenir.",
+        "en": "It is damped by a yaw damper."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Hangi durumda daha belirgin?",
+        "en": "In which situation is it more pronounced?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 stability"
+      }
+    ]
+  },
+  {
+    "id": "tech-v-speeds",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "V1, VR ve V2 nedir?",
+      "en": "What are V1, VR and V2?"
+    },
+    "hints": [
+      {
+        "tr": "Kalkış karar hızı, rotasyon hızı ve güvenli kalkış hızı.",
+        "en": "Decision speed, rotation speed and take-off safety speed."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Motor arızasındaki rollerini anlat.",
+        "en": "Explain their roles in an engine failure."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "V1 yüksek olursa ne olur?",
+        "en": "What happens if V1 is high?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 take-off speeds"
+      }
+    ]
+  },
+  {
+    "id": "tech-tail-stall",
+    "section": "technical",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Kuyruk stall’u (tail stall) nedir?",
+      "en": "What is tail stall?"
+    },
+    "hints": [
+      {
+        "tr": "Yatay kuyruk yüzeyinin akışı kaybetmesi.",
+        "en": "Loss of airflow over the horizontal tail surface."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Genellikle flap ve düşük hızla ilişkilendir.",
+        "en": "Relate it to flaps and low speed."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Belirtileri nelerdir?",
+        "en": "What are the symptoms?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "081 stall"
+      }
+    ]
+  },
+  {
+    "id": "tech-isa-atmosphere",
+    "section": "technical",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "ISA atmosferi nedir?",
+      "en": "What is the ISA atmosphere?"
+    },
+    "hints": [
+      {
+        "tr": "Standart deniz seviyesi: 15 °C, 1013,25 hPa.",
+        "en": "Standard sea level: 15 °C, 1013.25 hPa."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Sıcaklık gradyanını ver (≈2 °C/1 000 ft).",
+        "en": "Give the lapse rate (≈2 °C/1 000 ft)."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Yoğunluk irtifası nedir?",
+        "en": "What is density altitude?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 atmosphere ISA"
+      }
+    ],
+    "relatedQuestionIds": [
+      "met-dry-adiabatic-rate"
+    ]
+  },
+  {
+    "id": "tech-inversion-effect",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Sıcaklık inversiyonu uçuşu nasıl etkiler?",
+      "en": "How does a temperature inversion affect flight?"
+    },
+    "hints": [
+      {
+        "tr": "Sıcaklığın yükseklikle arttığı tabaka; dikey hareketi bastırır.",
+        "en": "A layer where temperature increases with height; it suppresses vertical motion."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Sis ve alçak stratus ile ilişkilendir.",
+        "en": "Relate it to fog and low stratus."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Kalkışta performans etkisi?",
+        "en": "Effect on take-off performance?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 stability"
+      }
+    ]
+  },
+  {
+    "id": "tech-cb-hazards",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Kümülonimbüs (CB) bulutlarının başlıca tehlikeleri nelerdir?",
+      "en": "What are the main hazards of cumulonimbus clouds?"
+    },
+    "hints": [
+      {
+        "tr": "Türbülans, buzlanma, mikroburst, şimşek.",
+        "en": "Turbulence, icing, microburst, lightning."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Bu bulutların etrafından dolaşmayı öner.",
+        "en": "Recommend avoiding them with clearance."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Mesafe kuralı var mı?",
+        "en": "Is there a distance rule?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 clouds CB"
+      }
+    ],
+    "relatedQuestionIds": [
+      "met-cb-hazard"
+    ]
+  },
+  {
+    "id": "tech-icing-types",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Buzlanma türleri nelerdir?",
+      "en": "What types of icing exist?"
+    },
+    "hints": [
+      {
+        "tr": "Rime, clear ve mixed buzlanma.",
+        "en": "Rime, clear and mixed icing."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Sıcaklık ve su damlası boyutuyla ilişkilendir.",
+        "en": "Relate to temperature and droplet size."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Hangisi daha tehlikeli?",
+        "en": "Which is more dangerous?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 icing"
+      }
+    ]
+  },
+  {
+    "id": "tech-microburst",
+    "section": "technical",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Mikroburst nedir?",
+      "en": "What is a microburst?"
+    },
+    "hints": [
+      {
+        "tr": "Bir CB altından aşağı inen güçlü, lokal hava akımı.",
+        "en": "A strong localised downdraft beneath a cumulonimbus cloud."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "İniş ve kalkışta kayma tehlikesini anlat.",
+        "en": "Describe the windshear hazard on approach and take-off."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Pilot tepkisi nedir?",
+        "en": "What is the pilot response?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 windshear"
+      }
+    ],
+    "relatedQuestionIds": [
+      "met-hail-hazard"
+    ]
+  },
+  {
+    "id": "tech-wind-shear",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Rüzgar kayması (wind shear) nedir?",
+      "en": "What is wind shear?"
+    },
+    "hints": [
+      {
+        "tr": "Rüzgar hızı veya yönünde kısa mesafede ani değişim.",
+        "en": "A sudden change in wind speed or direction over a short distance."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Yaklaşmada hız değişimini yönet.",
+        "en": "Manage airspeed changes during approach."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Uyarı sistemi ne yapar?",
+        "en": "What does the warning system do?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 windshear"
+      }
+    ]
+  },
+  {
+    "id": "tech-fog-types",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Sis türleri nelerdir?",
+      "en": "What types of fog exist?"
+    },
+    "hints": [
+      {
+        "tr": "Radyasyon, advection, buhar ve yamaç (upslope) sisi.",
+        "en": "Radiation, advection, steam and upslope fog."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Oluşum koşullarını bağla.",
+        "en": "Link to formation conditions."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Gece radyasyon sisi nasıl oluşur?",
+        "en": "How does radiation fog form at night?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 fog"
+      }
+    ]
+  },
+  {
+    "id": "tech-qnh-qfe",
+    "section": "technical",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "QNH ve QFE farkı nedir?",
+      "en": "What is the difference between QNH and QFE?"
+    },
+    "hints": [
+      {
+        "tr": "QNH deniz seviyesine, QFE pist eşiğine göre basınç ayarı.",
+        "en": "QNH is sea-level referenced, QFE is aerodrome-referenced."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Hangi irtifa ölçümünde kullanılır?",
+        "en": "Which altitude measurement uses each?"
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Yanlış ayar ne yapar?",
+        "en": "What does a wrong setting cause?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 pressure QNH"
+      }
+    ],
+    "relatedQuestionIds": [
+      "met-qnh"
+    ]
+  },
+  {
+    "id": "tech-jet-stream",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Jet akımı uçuşu nasıl etkiler?",
+      "en": "How does the jet stream affect flight?"
+    },
+    "hints": [
+      {
+        "tr": "Yüksek hızlı rüzgârlar; yakıt ve süre üzerinde etkisi vardır.",
+        "en": "High-speed winds with effects on fuel and time."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Yardımcı ve karşı rüzgâr etkisini açıkla.",
+        "en": "Explain tailwind and headwind effects."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Rotayı nasıl seçersin?",
+        "en": "How would you choose a route?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 jet stream"
+      }
+    ]
+  },
+  {
+    "id": "tech-cold-front",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Soğuk cephe ne tür hava olaylarına neden olur?",
+      "en": "What weather does a cold front cause?"
+    },
+    "hints": [
+      {
+        "tr": "Hızlı ilerleyen, şiddetli yağış ve CB’ler.",
+        "en": "Fast-moving front with heavy rain and cumulonimbus."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Sıcaklık ve nem değişimini belirt.",
+        "en": "State the temperature and humidity change."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Ön öncesinde ne beklersin?",
+        "en": "What do you expect before the front?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 fronts"
+      }
+    ]
+  },
+  {
+    "id": "tech-dew-point",
+    "section": "technical",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Çiğ noktası nedir?",
+      "en": "What is the dew point?"
+    },
+    "hints": [
+      {
+        "tr": "Havanın doygun hale geldiği sıcaklık.",
+        "en": "The temperature at which air becomes saturated."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Sıcaklık–çiğ noktası farkını yorumla.",
+        "en": "Interpret the temperature–dew point spread."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Fark 0 olursa ne olur?",
+        "en": "What happens if the spread is zero?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 humidity"
+      }
+    ],
+    "relatedQuestionIds": [
+      "met-dewpoint-spread"
+    ]
+  },
+  {
+    "id": "tech-thunderstorm-cycle",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Gök gürültülü fırtına yaşam döngüsü nedir?",
+      "en": "What is the thunderstorm life cycle?"
+    },
+    "hints": [
+      {
+        "tr": "Kabarma, olgun ve dağılma evreleri.",
+        "en": "Cumulus, mature and dissipating stages."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Her evrede tehlikeleri belirt.",
+        "en": "State the hazards at each stage."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "En tehlikeli evre hangisi?",
+        "en": "Which stage is most dangerous?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 thunderstorm"
+      }
+    ]
+  },
+  {
+    "id": "tech-orographic-lift",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Orografik kaldırma (orographic lift) nedir?",
+      "en": "What is orographic lift?"
+    },
+    "hints": [
+      {
+        "tr": "Dağ yamacı boyunca hava yükselmesi.",
+        "en": "Air rising along mountain slopes."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Dalga ve rotor etkisine değin.",
+        "en": "Mention wave and rotor effects."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Dağ dalgası tehlikesi?",
+        "en": "What is the hazard of mountain waves?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 orographic"
+      }
+    ]
+  },
+  {
+    "id": "tech-turbulence-sources",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Türbülansın başlıca kaynakları nelerdir?",
+      "en": "What are the main sources of turbulence?"
+    },
+    "hints": [
+      {
+        "tr": "Termal, mekanik ve dalga türbülansı.",
+        "en": "Thermal, mechanical and wave turbulence."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Her kaynağı bir örnekle açıkla.",
+        "en": "Explain each source with an example."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Yoğun türbülansta hız nasıl yönetilir?",
+        "en": "How is speed managed in severe turbulence?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 turbulence"
+      }
+    ]
+  },
+  {
+    "id": "tech-metar-freezing-rain",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "METAR’da donan yağmur neyi ifade eder?",
+      "en": "What does freezing rain in a METAR indicate?"
+    },
+    "hints": [
+      {
+        "tr": "Yüzeye çarptığında donan yağış.",
+        "en": "Precipitation that freezes on contact with surfaces."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Buzlanma riskini yorumla.",
+        "en": "Interpret the icing risk."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Ne yaparsın?",
+        "en": "What do you do?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "050 METAR"
+      }
+    ],
+    "relatedQuestionIds": [
+      "met-metar-freezing-rain"
+    ]
+  },
+  {
+    "id": "tech-hydraulic-system",
+    "section": "technical",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Hidrolik sistemin temel işlevi nedir?",
+      "en": "What is the basic function of a hydraulic system?"
+    },
+    "hints": [
+      {
+        "tr": "Kuvveti sıvı basıncıyla iletip yüzeyleri ve iniş takımını çalıştırmak.",
+        "en": "Transmitting force via fluid pressure to operate surfaces and gear."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Pascal prensibini kullan.",
+        "en": "Use Pascal’s principle."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Hidrolik kaybında ne olur?",
+        "en": "What happens on hydraulic loss?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 hydraulics"
+      }
+    ],
+    "relatedQuestionIds": [
+      "agk-safe-life"
+    ]
+  },
+  {
+    "id": "tech-pitot-static-errors",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Pitot-statik hatası hız göstergesini nasıl etkiler?",
+      "en": "How does a pitot-static error affect the airspeed indicator?"
+    },
+    "hints": [
+      {
+        "tr": "Pitot tıkanırsa hız yanlış, statik tıkanırsa irtifa yanlış.",
+        "en": "A blocked pitot gives wrong airspeed, a blocked static gives wrong altitude."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Hangi göstergeler statik basınca bağlıdır?",
+        "en": "Which indicators depend on static pressure?"
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Alternatif statik kaynak ne işe yarar?",
+        "en": "What is the alternate static source for?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "022 pitot-static"
+      }
+    ]
+  },
+  {
+    "id": "tech-gyro-precession",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Jiroskopik presesyon nedir?",
+      "en": "What is gyroscopic precession?"
+    },
+    "hints": [
+      {
+        "tr": "Uygulanan kuvvetin 90° sonrasında oluşan tepki.",
+        "en": "A reaction 90° after the applied force."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Dönme yönüyle ilişkilendir.",
+        "en": "Relate it to the direction of rotation."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Suni ufukta bu nasıl kullanılır?",
+        "en": "How is it used in the attitude indicator?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "022 gyroscopic"
+      }
+    ]
+  },
+  {
+    "id": "tech-fbw-protection",
+    "section": "technical",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Fly-by-wire’da koruma (envelope protection) nedir?",
+      "en": "What is envelope protection in fly-by-wire?"
+    },
+    "hints": [
+      {
+        "tr": "Uçuş zarfının dışına çıkmayı sınırlayan yazılım koruması.",
+        "en": "Software limits that prevent leaving the flight envelope."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Hücum açısı ve yük faktörü sınırlarını örnek ver.",
+        "en": "Give examples such as angle-of-attack and load-factor limits."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Koruma devre dışı kalırsa?",
+        "en": "If protection is lost?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 FBW"
+      }
+    ],
+    "relatedQuestionIds": [
+      "agk-fbw-irreversible"
+    ]
+  },
+  {
+    "id": "tech-antiskid-operation",
+    "section": "technical",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Anti-skid sistemi nasıl çalışır?",
+      "en": "How does anti-skid work?"
+    },
+    "hints": [
+      {
+        "tr": "Tekerlek hızını izler ve kilitlenmeyi önlemek için fren basıncını ayarlar.",
+        "en": "It monitors wheel speed and adjusts brake pressure to prevent lock-up."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Kaymanın nasıl algılandığını anlat.",
+        "en": "Explain how slip is detected."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Islak pistte etkisi nedir?",
+        "en": "What is its effect on a wet runway?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 brakes"
+      }
+    ],
+    "relatedQuestionIds": [
+      "agk-autobrake"
+    ]
+  },
+  {
+    "id": "tech-tyre-overheat",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Lastik aşırı ısındığında ne olur ve ne yapılır?",
+      "en": "What happens when tyres overheat and what is done?"
+    },
+    "hints": [
+      {
+        "tr": "Termal plug tahliye eder, bekleme ve soğutma süresi.",
+        "en": "Thermal plugs release, followed by cooling time."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Yangın riskini belirt.",
+        "en": "State the fire risk."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Frenleri ne zaman bırakırsın?",
+        "en": "When do you release the brakes?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 tyres"
+      }
+    ],
+    "relatedQuestionIds": [
+      "agk-fusible-plug"
+    ]
+  },
+  {
+    "id": "tech-pressurisation-principle",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Basınçlandırma sistemi nasıl çalışır?",
+      "en": "How does the pressurisation system work?"
+    },
+    "hints": [
+      {
+        "tr": "Dış havayı sıkıştırır ve çıkış valfiyle kabin basıncını kontrol eder.",
+        "en": "Compresses bleed air and controls cabin pressure with the outflow valve."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Kabin irtifası kavramını anlat.",
+        "en": "Explain cabin altitude."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Yanlış ayar ne yapar?",
+        "en": "What does a wrong setting do?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 pressurisation"
+      }
+    ],
+    "relatedQuestionIds": [
+      "agk-pressurisation"
+    ]
+  },
+  {
+    "id": "tech-electrical-bus",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Elektrik barası (bus) ne işe yarar?",
+      "en": "What is an electrical bus for?"
+    },
+    "hints": [
+      {
+        "tr": "Güç dağıtımını ve yedeklemeyi düzenler.",
+        "en": "It distributes power and manages backup."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Ana ve yedek bara ayrımını anlat.",
+        "en": "Explain the distinction between main and standby buses."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bir jeneratör arızası olursa?",
+        "en": "If a generator fails?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 electrical"
+      }
+    ]
+  },
+  {
+    "id": "tech-fuel-system",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Yakıt sistemi temel bileşenleri nelerdir?",
+      "en": "What are the main components of the fuel system?"
+    },
+    "hints": [
+      {
+        "tr": "Tanklar, pompalar, valfler, ölçüm sistemi.",
+        "en": "Tanks, pumps, valves, quantity measurement."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Transfer ve besleme ayrımını belirt.",
+        "en": "State the difference between transfer and feed."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Yakıt kaçağı şüphesinde ne yaparsın?",
+        "en": "What do you do if you suspect a fuel leak?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 fuel"
+      }
+    ]
+  },
+  {
+    "id": "tech-apu-role",
+    "section": "technical",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "APU ne işe yarar?",
+      "en": "What is the APU used for?"
+    },
+    "hints": [
+      {
+        "tr": "Yer ve uçuş dışı güç/hava sağlar.",
+        "en": "It provides ground and auxiliary power and air."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Yerde klima ve elektrik sağlama örneği ver.",
+        "en": "Give an example of providing air-conditioning and electrical power on the ground."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Uçuşta kullanımı?",
+        "en": "Use in flight?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "021 APU"
+      }
+    ]
+  },
+  {
+    "id": "tech-flight-director",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Uçuş direktörü (flight director) ne gösterir?",
+      "en": "What does the flight director show?"
+    },
+    "hints": [
+      {
+        "tr": "Pilota önerilen yatış ve tırmanma komutlarını.",
+        "en": "Recommended pitch and bank commands for the pilot."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Otopilotla ilişkisini anlat.",
+        "en": "Explain its relation to the autopilot."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Yanlış direktör komutuna nasıl tepki verirsin?",
+        "en": "How do you react to a wrong director command?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "022 flight instruments"
+      }
+    ]
+  },
+  {
+    "id": "tech-static-blockage",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Statik port tıkanırsa altimetre nasıl davranır?",
+      "en": "How does the altimeter behave if the static port is blocked?"
+    },
+    "hints": [
+      {
+        "tr": "Altimetre irtifayı olduğu gibi tutar, değişmez.",
+        "en": "The altimeter stays at the altitude it was blocked at."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Hız göstergesi üzerindeki etkisini belirt.",
+        "en": "State the effect on the airspeed indicator."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Pilot ne yapar?",
+        "en": "What does the pilot do?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "022 pitot-static"
+      }
+    ]
+  },
+  {
+    "id": "tech-vor-radial",
+    "section": "technical",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "VOR radyali nedir?",
+      "en": "What is a VOR radial?"
+    },
+    "hints": [
+      {
+        "tr": "İstasyondan manyetik kuzeyle ölçülen dışa doğru yol.",
+        "en": "The outbound track from the station measured from magnetic north."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Manyetik açıyla tanımla.",
+        "en": "Define it with a magnetic angle."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "TO/FROM göstergesi neyi gösterir?",
+        "en": "What does the TO/FROM indicator show?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 VOR"
+      }
+    ],
+    "relatedQuestionIds": [
+      "rn-vor-band"
+    ]
+  },
+  {
+    "id": "tech-ils-components",
+    "section": "technical",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "ILS bileşenleri nelerdir?",
+      "en": "What are the ILS components?"
+    },
+    "hints": [
+      {
+        "tr": "Lokalizer, süzülme yolu ve mesafe bilgisi.",
+        "en": "Localiser, glide path and range information."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Her birinin rolünü söyle.",
+        "en": "State each one’s role."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Kategori I, II, III farkı?",
+        "en": "Difference between CAT I, II and III?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 ILS"
+      }
+    ],
+    "relatedQuestionIds": [
+      "rn-ils-components"
+    ]
+  },
+  {
+    "id": "tech-dme-principle",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "DME mesafeyi nasıl ölçer?",
+      "en": "How does DME measure distance?"
+    },
+    "hints": [
+      {
+        "tr": "Darbe çiftlerinin gidiş-dönüş gecikmesiyle.",
+        "en": "By the round-trip delay of pulse pairs."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Eğik mesafeyi yer mesafesine çevirmeyi anlat.",
+        "en": "Explain converting slant range to ground distance."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Yer mesafesi nasıl hesaplanır?",
+        "en": "How is ground distance calculated?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 DME"
+      }
+    ],
+    "relatedQuestionIds": [
+      "rn-dme-ground-calc"
+    ]
+  },
+  {
+    "id": "tech-gnss-integrity",
+    "section": "technical",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "GNSS bütünlüğü neden önemlidir?",
+      "en": "Why is GNSS integrity important?"
+    },
+    "hints": [
+      {
+        "tr": "Hatalı konumun uyarılmasını sağlar.",
+        "en": "It ensures erroneous position is flagged."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "RAIM veya SBAS’tan bahset.",
+        "en": "Mention RAIM or SBAS."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bütünlük kaybında ne yaparsın?",
+        "en": "What do you do if integrity is lost?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "062 GNSS"
+      }
+    ]
+  },
+  {
+    "id": "tech-magnetic-variation",
+    "section": "technical",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Manyetik varyasyon nedir?",
+      "en": "What is magnetic variation?"
+    },
+    "hints": [
+      {
+        "tr": "Gerçek kuzey ile manyetik kuzey arasındaki açı.",
+        "en": "The angle between true north and magnetic north."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Doğu ve batı varyasyonunu ayır.",
+        "en": "Distinguish easterly and westerly variation."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Pusula kuzeyi ile farkı nedir?",
+        "en": "How does it differ from compass north?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 magnetism"
+      }
+    ],
+    "relatedQuestionIds": [
+      "gn-grivation-definition"
+    ]
+  },
+  {
+    "id": "tech-great-circle",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Büyük daire rotası neden tercih edilir?",
+      "en": "Why is the great-circle route preferred?"
+    },
+    "hints": [
+      {
+        "tr": "En kısa mesafeyi verir.",
+        "en": "It gives the shortest distance."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Rhumb line ile karşılaştır.",
+        "en": "Compare with the rhumb line."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Kutup bölgelerinde neden önemli?",
+        "en": "Why is it important in polar regions?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 great circle"
+      }
+    ]
+  },
+  {
+    "id": "tech-dead-reckoning",
+    "section": "technical",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Ölü hesap (dead reckoning) nedir?",
+      "en": "What is dead reckoning?"
+    },
+    "hints": [
+      {
+        "tr": "Son bilinen konum, hız ve rotadan konumu hesaplamak.",
+        "en": "Computing position from the last known position, speed and heading."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Rüzgar düzeltmesini anlat.",
+        "en": "Explain the wind correction."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Ne zaman kullanılır?",
+        "en": "When is it used?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 navigation"
+      }
+    ]
+  },
+  {
+    "id": "tech-wind-triangle",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Rüzgar üçgeni nedir?",
+      "en": "What is the wind triangle?"
+    },
+    "hints": [
+      {
+        "tr": "Hava hızı, rüzgâr ve yer hızı vektörlerinin ilişkisi.",
+        "en": "The relationship between airspeed, wind and ground speed vectors."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "WCA kavramını açıkla.",
+        "en": "Explain the wind correction angle."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Yer hızı nasıl hesaplanır?",
+        "en": "How is ground speed calculated?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 wind triangle"
+      }
+    ],
+    "relatedQuestionIds": [
+      "gn-convergency-calc"
+    ]
+  },
+  {
+    "id": "tech-compass-errors",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Pusula hataları nelerdir?",
+      "en": "What are compass errors?"
+    },
+    "hints": [
+      {
+        "tr": "Sapma, varyasyon, eğilme (dip) hatası.",
+        "en": "Deviation, variation, dip errors."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Manevra hatasını ekle.",
+        "en": "Add manoeuvre error."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Pusula sapması nasıl azaltılır?",
+        "en": "How is deviation reduced?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 magnetism"
+      }
+    ]
+  },
+  {
+    "id": "tech-transition-altitude",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Geçiş irtifası nedir?",
+      "en": "What is transition altitude?"
+    },
+    "hints": [
+      {
+        "tr": "QNH’dan standart basınca (1013) geçilen irtifa.",
+        "en": "The altitude at which pilots switch from QNH to standard pressure (1013)."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Geçiş seviyesiyle ilişkisini belirt.",
+        "en": "State its relation to transition level."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bu geçişte hangi hata olur?",
+        "en": "What error occurs at this transition?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "061 altimetry"
+      }
+    ]
+  },
+  {
+    "id": "tech-rnp-meaning",
+    "section": "technical",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "RNP ne anlama gelir?",
+      "en": "What does RNP mean?"
+    },
+    "hints": [
+      {
+        "tr": "Gerekli seyrüsefer performansı (Required Navigation Performance).",
+        "en": "Required Navigation Performance."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Doğruluk ve bütünlük gereksinimini anlat.",
+        "en": "Explain accuracy and integrity requirements."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "RNP AR ne ekler?",
+        "en": "What does RNP AR add?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "070 RNP"
+      }
+    ],
+    "relatedQuestionIds": [
+      "op-rnp-ar-auth"
+    ]
+  },
+  {
+    "id": "tech-tas-ias",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "IAS ve TAS arasındaki fark nedir?",
+      "en": "What is the difference between IAS and TAS?"
+    },
+    "hints": [
+      {
+        "tr": "TAS, yoğunluk düzeltmesi yapılmış gerçek hava hızıdır.",
+        "en": "TAS is the true airspeed corrected for density."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Yüksek irtifada farkın büyüdüğünü belirt.",
+        "en": "State that the difference grows at high altitude."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Ground speed’e nasıl bağlanır?",
+        "en": "How does it connect to ground speed?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 airspeeds"
+      }
+    ],
+    "relatedQuestionIds": [
+      "gn-convergency-calc"
+    ]
+  },
+  {
+    "id": "tech-balanced-field",
+    "section": "technical",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Dengeli saha uzunluğu (balanced field) nedir?",
+      "en": "What is balanced field length?"
+    },
+    "hints": [
+      {
+        "tr": "Motor arızasında kalkışı durdurma ve devam etme mesafelerinin eşit olduğu uzunluk.",
+        "en": "The length where accelerate-stop and continued take-off distances are equal."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "V1 ile ilişkisini anlat.",
+        "en": "Explain its relation to V1."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Kısa pistte ne yaparsın?",
+        "en": "What do you do on a short runway?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 take-off performance"
+      }
+    ]
+  },
+  {
+    "id": "tech-takeoff-factors",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Kalkış performansını etkileyen faktörler nelerdir?",
+      "en": "What factors affect take-off performance?"
+    },
+    "hints": [
+      {
+        "tr": "Kütle, sıcaklık, basınç irtifası, rüzgâr, pist eğimi.",
+        "en": "Mass, temperature, pressure altitude, wind, runway slope."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Her birinin etkisini söyle.",
+        "en": "State the effect of each."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Sıcak havada ne olur?",
+        "en": "What happens in hot weather?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 take-off performance"
+      }
+    ],
+    "relatedQuestionIds": [
+      "pp-headwind-calc"
+    ]
+  },
+  {
+    "id": "tech-landing-distance",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "İniş mesafesini etkileyen faktörler nelerdir?",
+      "en": "What factors affect landing distance?"
+    },
+    "hints": [
+      {
+        "tr": "Kütle, rüzgâr, pist durumu, frenleme, flap.",
+        "en": "Mass, wind, runway condition, braking, flaps."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Islak veya karlı pist etkisini belirt.",
+        "en": "State the effect of wet or snowy runways."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Otomatik frenleme ne sağlar?",
+        "en": "What does autobrake provide?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 landing performance"
+      }
+    ],
+    "relatedQuestionIds": [
+      "pp-flap-takeoff"
+    ]
+  },
+  {
+    "id": "tech-climb-gradient",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Tırmanma gradyanı neden önemlidir?",
+      "en": "Why is climb gradient important?"
+    },
+    "hints": [
+      {
+        "tr": "Engel aşma ve motor arızası güvenliği için.",
+        "en": "For obstacle clearance and engine-failure safety."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Yüzde ile açıyı ilişkilendir.",
+        "en": "Relate percentage to angle."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "One-engine-out gradyanı nasıl?",
+        "en": "What is the one-engine-out gradient?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 climb performance"
+      }
+    ],
+    "relatedQuestionIds": [
+      "pp-climb-gradient-calc"
+    ]
+  },
+  {
+    "id": "tech-optimum-altitude",
+    "section": "technical",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Optimum irtifa nasıl seçilir?",
+      "en": "How is optimum altitude chosen?"
+    },
+    "hints": [
+      {
+        "tr": "Kütle, rüzgâr ve sıcaklıkla ilişkilendir.",
+        "en": "Relate to mass, wind and temperature."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Özgül menzil (SR) ile bağla.",
+        "en": "Link it to specific range (SR)."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Kütle artarsa optimum irtifa?",
+        "en": "What happens to the optimum altitude as mass increases?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 cruise"
+      }
+    ],
+    "relatedQuestionIds": [
+      "pp-sr-calc"
+    ]
+  },
+  {
+    "id": "tech-runway-contamination",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Pistte kontaminasyon (su, kar) performansı nasıl etkiler?",
+      "en": "How does runway contamination affect performance?"
+    },
+    "hints": [
+      {
+        "tr": "Frenleme ve direksiyon etkinliği azalır.",
+        "en": "Braking and steering effectiveness decrease."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Hesaplamada düzeltme uygula.",
+        "en": "Apply a correction in calculations."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Hangi bilgiyi NOTAM’dan alırsın?",
+        "en": "What information do you take from NOTAM?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 runway condition"
+      }
+    ]
+  },
+  {
+    "id": "tech-crosswind-limit",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Yan rüzgar limiti nasıl belirlenir?",
+      "en": "How is the crosswind limit determined?"
+    },
+    "hints": [
+      {
+        "tr": "Uçağın kontrol edilebilirlik ve yapısal sınırlarına göre.",
+        "en": "By controllability and structural limits of the aircraft."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Pilot yeteneğiyle ilişkisini belirt.",
+        "en": "State the relation to pilot skill."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Limit aşılırsa?",
+        "en": "If the limit is exceeded?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "032 crosswind"
+      }
+    ],
+    "relatedQuestionIds": [
+      "pp-crosswind-calc"
+    ]
+  },
+  {
+    "id": "tech-cg-effect",
+    "section": "technical",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [
+      "src-easa-ed2018-001r-appendix1"
+    ],
+    "question": {
+      "tr": "Ağırlık merkezi (CG) performansı nasıl etkiler?",
+      "en": "How does the CG affect performance?"
+    },
+    "hints": [
+      {
+        "tr": "Aft CG stabiliteyi azaltır, stall ve trim değişir.",
+        "en": "Aft CG reduces stability and changes stall and trim."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Ön CG ile farkı anlat.",
+        "en": "Explain the difference from a forward CG."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Somut bir sayı veya örnek ver.",
+        "en": "Give a concrete number or example."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Aft CG’de hangi risk var?",
+        "en": "What is the risk with an aft CG?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": [],
+    "sourceRefs": [
+      {
+        "sourceId": "src-easa-ed2018-001r-appendix1",
+        "locator": "031 CG"
+      }
+    ],
+    "relatedQuestionIds": [
+      "pp-cg-calc"
+    ]
+  }
+]
