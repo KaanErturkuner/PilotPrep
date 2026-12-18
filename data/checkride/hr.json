@@ -1,1 +1,1740 @@
-[]
+[
+  {
+    "id": "hr-motivation",
+    "section": "hr",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Neden pilot olmak istiyorsun?",
+      "en": "Why do you want to become a pilot?"
+    },
+    "hints": [
+      {
+        "tr": "Kısa bir motivasyon özeti ver; somut bir an veya deneyim ekle.",
+        "en": "Give a short motivation summary and add a concrete moment or experience."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Uçuşa duyduğun ilgiyi somut bir deneyimle bağla.",
+        "en": "Tie your interest in flying to a concrete experience."
+      },
+      {
+        "tr": "Sorumluluk ve güvenlik bilincini belirt.",
+        "en": "Mention responsibility and safety awareness."
+      },
+      {
+        "tr": "Kariyer hedefini kısaca açıkla.",
+        "en": "Briefly state your career goal."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Neden havayolu pilotu olmak istediğini?",
+        "en": "Why you want to be an airline pilot?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "hr-why-airline",
+    "section": "hr",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Neden bu havayoluyla uçmak istiyorsun?",
+      "en": "Why do you want to fly with this airline?"
+    },
+    "hints": [
+      {
+        "tr": "Şirketin özelliklerini araştır ve kendi hedeflerinle eşleştir.",
+        "en": "Research the company and match its features to your goals."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Şirketin ağı veya kültürü hakkında somut bir bilgi kullan.",
+        "en": "Use concrete knowledge of the network or culture."
+      },
+      {
+        "tr": "Kendi değerlerini şirketin değerleriyle ilişkilendir.",
+        "en": "Connect your values to the company values."
+      },
+      {
+        "tr": "Genel bir cevaptan kaçın.",
+        "en": "Avoid a generic answer."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bu şirket hakkında ne bilgin var?",
+        "en": "What do you know about this company?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "hr-strengths",
+    "section": "hr",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Güçlü yönlerin neler?",
+      "en": "What are your strengths?"
+    },
+    "hints": [
+      {
+        "tr": "İki güçlü yönünü seç ve bir örnekle destekle.",
+        "en": "Pick two strengths and support them with an example."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Mülakatta ilgili olan güçleri seç (ör. sakin kalma, iletişim).",
+        "en": "Choose strengths relevant to the job (e.g. calm under pressure, communication)."
+      },
+      {
+        "tr": "Her güç için kısa bir kanıt ver.",
+        "en": "Give brief evidence for each strength."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bu güç bir pilot olarak nasıl işe yarar?",
+        "en": "How does this strength help you as a pilot?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "hr-weaknesses",
+    "section": "hr",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Zayıf yönün ne ve nasıl üzerinde çalışıyorsun?",
+      "en": "What is a weakness of yours and how are you working on it?"
+    },
+    "hints": [
+      {
+        "tr": "Gerçek ama yönetilebilir bir zayıf yön seç; çalışma planını anlat.",
+        "en": "Pick a real but manageable weakness and describe your improvement plan."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Kritik bir güvenlik alanını zayıf yön olarak seçme.",
+        "en": "Do not pick a critical safety area as your weakness."
+      },
+      {
+        "tr": "Ne yaptığını ve sonucu anlat.",
+        "en": "Describe what you did and the result."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bu zayıf yön bir uçuşta sana nasıl etki edebilir?",
+        "en": "How could this weakness affect you during a flight?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "hr-teamwork",
+    "section": "hr",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Bir ekip içinde nasıl çalışırsın?",
+      "en": "How do you work within a team?"
+    },
+    "hints": [
+      {
+        "tr": "Ekip üyeleriyle iletişim ve güven kurma yaklaşımını anlat.",
+        "en": "Describe how you communicate and build trust with team members."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Dinleme ve açık iletişim vurgula.",
+        "en": "Emphasise listening and open communication."
+      },
+      {
+        "tr": "Ekip hedefini kişisel hedefin önüne koy.",
+        "en": "Put the team goal above personal goals."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bir ekip çatışmasında ne yaparsın?",
+        "en": "What do you do in a team conflict?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "hr-leadership-story",
+    "section": "hr",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Liderlik yaptığın bir durumu anlat.",
+      "en": "Describe a time you showed leadership."
+    },
+    "hints": [
+      {
+        "tr": "Durum, görev, eylem, sonuç yapısını kullan; ekibin rolünü belirt.",
+        "en": "Use the situation, task, action, result structure; state the team’s role."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Liderliğini kanıtlayan somut bir eylemi vurgula.",
+        "en": "Highlight a concrete action that shows your leadership."
+      },
+      {
+        "tr": "Sonucu ölçülebilir biçimde anlat.",
+        "en": "Describe the result in measurable terms."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Liderlik tarzını nasıl seçtin?",
+        "en": "How did you choose your leadership style?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": [
+      "leadership"
+    ]
+  },
+  {
+    "id": "hr-mistake-story",
+    "section": "hr",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Bir hata yaptığın ve bundan ders çıkardığın bir durumu anlat.",
+      "en": "Describe a mistake you made and what you learned from it."
+    },
+    "hints": [
+      {
+        "tr": "Hatayı sahiplen, düzeltmeyi ve önlemi anlat.",
+        "en": "Own the mistake; describe the correction and the prevention."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Hatayı açıkça söyle; suçu başkasına atma.",
+        "en": "State the mistake clearly; do not blame others."
+      },
+      {
+        "tr": "Öğrenilen dersi bir önleme adımıyla bağla.",
+        "en": "Link the lesson to a preventive step."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bu hatayı şimdi tekrar yapmamak için ne yapıyorsun?",
+        "en": "What do you do now to avoid repeating it?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": [
+      "mistake"
+    ]
+  },
+  {
+    "id": "hr-conflict-story",
+    "section": "hr",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Biriyle görüş ayrılığı yaşadığın bir durumu nasıl çözdün?",
+      "en": "How did you resolve a disagreement with someone?"
+    },
+    "hints": [
+      {
+        "tr": "Karşı tarafın bakış açısını anlamayı ve çözümü vurgula.",
+        "en": "Emphasise understanding the other side and reaching a solution."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Kişilere değil konuya odaklan.",
+        "en": "Focus on the issue, not the people."
+      },
+      {
+        "tr": "Sonuçta ortak bir karara nasıl varıldığını anlat.",
+        "en": "Describe how you reached a shared decision."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bu deneyimden ne öğrendin?",
+        "en": "What did you learn from this experience?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": [
+      "conflict"
+    ]
+  },
+  {
+    "id": "hr-pressure-story",
+    "section": "hr",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Baskı altında zor bir karar verdiğin bir anı anlat.",
+      "en": "Describe a time you made a difficult decision under pressure."
+    },
+    "hints": [
+      {
+        "tr": "Sakin kalma, bilgi toplama ve karar mantığını anlat.",
+        "en": "Describe staying calm, gathering information and your decision logic."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Karar sürecini adım adım anlat.",
+        "en": "Walk through your decision process step by step."
+      },
+      {
+        "tr": "Riski nasıl değerlendirdiğini belirt.",
+        "en": "State how you assessed the risk."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Kararını bugün değiştirir miydin?",
+        "en": "Would you change your decision today?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": [
+      "decision-under-pressure"
+    ]
+  },
+  {
+    "id": "hr-stress",
+    "section": "hr",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Stresi nasıl yönetirsin?",
+      "en": "How do you manage stress?"
+    },
+    "hints": [
+      {
+        "tr": "Stres yönetimi için somut alışkanlıkları anlat.",
+        "en": "Describe concrete habits for managing stress."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Gerçekçi ve uygulanabilir yöntemler seç.",
+        "en": "Choose realistic and practical methods."
+      },
+      {
+        "tr": "Stresin iş performansına etkisini nasıl kontrol ettiğini anlat.",
+        "en": "Explain how you control stress’s effect on performance."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Yoğun bir günde nasıl toparlanırsın?",
+        "en": "How do you recover on an intense day?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "hr-feedback",
+    "section": "hr",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Aldığın bir geri bildirime nasıl tepki verdin?",
+      "en": "How did you respond to a piece of feedback?"
+    },
+    "hints": [
+      {
+        "tr": "Geri bildirimi kabul etme ve uygulama sürecini anlat.",
+        "en": "Describe accepting and acting on the feedback."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Savunmaya geçmeden dinlediğini göster.",
+        "en": "Show you listened without becoming defensive."
+      },
+      {
+        "tr": "Değişikliğin sonucunu ver.",
+        "en": "Give the outcome of the change."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Eleştiriyi nasıl isterdin: yazılı mı sözlü mü?",
+        "en": "How do you prefer to receive criticism: written or verbal?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "hr-time-management",
+    "section": "hr",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Zaman yönetimini nasıl yaparsın?",
+      "en": "How do you manage your time?"
+    },
+    "hints": [
+      {
+        "tr": "Öncelik belirleme ve planlama yaklaşımını anlat.",
+        "en": "Describe your approach to prioritising and planning."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Öncelik sıralamasını nasıl yaptığını belirt.",
+        "en": "State how you set priorities."
+      },
+      {
+        "tr": "Planın aksadığında ne yaptığını anlat.",
+        "en": "Describe what you do when the plan breaks down."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Çok görevli bir gün nasıl yönetilir?",
+        "en": "How do you handle a multi-task day?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "hr-safety-culture",
+    "section": "hr",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Güvenlik kültürü senin için ne anlama gelir?",
+      "en": "What does safety culture mean to you?"
+    },
+    "hints": [
+      {
+        "tr": "Raporlama, dürüstlük ve sürekli öğrenmeyi bağla.",
+        "en": "Connect reporting, honesty and continuous learning."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Raporlamayı ceza değil öğrenme aracı olarak gör.",
+        "en": "View reporting as a learning tool, not punishment."
+      },
+      {
+        "tr": "Kişisel sorumluluğu vurgula.",
+        "en": "Emphasise personal responsibility."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bir hatayı bildirmekte tereddüt eder misin?",
+        "en": "Would you hesitate to report an error?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "hr-shift-schedule",
+    "section": "hr",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Düzensiz çalışma saatlerine nasıl uyum sağlarsın?",
+      "en": "How would you adapt to irregular working hours?"
+    },
+    "hints": [
+      {
+        "tr": "Uyku, beslenme ve planlama alışkanlıklarını anlat.",
+        "en": "Describe your sleep, nutrition and planning habits."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Dinlenmenin önemini vurgula.",
+        "en": "Emphasise the importance of rest."
+      },
+      {
+        "tr": "Aile ve sosyal yaşamla dengeyi nasıl kuracağını belirt.",
+        "en": "State how you will balance family and social life."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Gece uçuşunda nasıl dinç kalırsın?",
+        "en": "How do you stay alert on a night flight?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "hr-relocation",
+    "section": "hr",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Başka bir şehre veya ülkeye taşınmaya hazır mısın?",
+      "en": "Are you ready to relocate to another city or country?"
+    },
+    "hints": [
+      {
+        "tr": "Esneklik ve yeni ortama uyum konusunda net ol.",
+        "en": "Be clear about flexibility and adapting to a new environment."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Kişisel bir kısıt varsa dürüstçe belirt.",
+        "en": "If there is a personal constraint, state it honestly."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Yeni bir ortamda ilk adımların ne olur?",
+        "en": "What would be your first steps in a new environment?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "hr-career-goals",
+    "section": "hr",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Beş yıl sonra kendini nerede görüyorsun?",
+      "en": "Where do you see yourself in five years?"
+    },
+    "hints": [
+      {
+        "tr": "Gerçekçi ve şirketle uyumlu bir yol anlat.",
+        "en": "Describe a realistic path that fits the company."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Kısa vadeli ve uzun vadeli hedefi ayır.",
+        "en": "Separate short-term and long-term goals."
+      },
+      {
+        "tr": "Gelişim planını somutlaştır.",
+        "en": "Make your development plan concrete."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Hangi becerileri geliştirmeyi planlıyorsun?",
+        "en": "Which skills are you planning to develop?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "hr-rejection",
+    "section": "hr",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Bir hedefinde başarısız olduğun ve tekrar denediğin bir durum anlat.",
+      "en": "Describe a time you failed to reach a goal and tried again."
+    },
+    "hints": [
+      {
+        "tr": "Başarısızlığı, geri dönüşünü ve yeni stratejini anlat.",
+        "en": "Describe the failure, your comeback and your new strategy."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Başarısızlığı yönetilebilir bir öğrenme olarak çerçevele.",
+        "en": "Frame the failure as a manageable learning experience."
+      },
+      {
+        "tr": "Yeniden denemeden önce ne değiştirdiğini belirt.",
+        "en": "State what you changed before trying again."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bu deneyim seni nasıl değiştirdi?",
+        "en": "How did this experience change you?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": [
+      "mistake"
+    ]
+  },
+  {
+    "id": "hr-multicultural-crew",
+    "section": "hr",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Farklı kültürlerden insanlarla çalışırken nelere dikkat edersin?",
+      "en": "What do you pay attention to when working with people from different cultures?"
+    },
+    "hints": [
+      {
+        "tr": "İletişim tarzı farklılıklarını ve saygıyı vurgula.",
+        "en": "Emphasise communication style differences and respect."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Dil ve üslup farklarını kabul et.",
+        "en": "Acknowledge differences in language and tone."
+      },
+      {
+        "tr": "Açık ve net iletişimi öner.",
+        "en": "Propose clear and direct communication."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bir yanlış anlaşılmayı nasıl önlersin?",
+        "en": "How do you prevent a misunderstanding?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "hr-communication-skill",
+    "section": "hr",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Karmaşık bir bilgiyi nasıl açıklarsın?",
+      "en": "How do you explain complex information?"
+    },
+    "hints": [
+      {
+        "tr": "Sade dil, doğrulama ve geri bildirim al.",
+        "en": "Use plain language, check understanding and ask for feedback."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Kısa ve net cümleler kur.",
+        "en": "Use short, clear sentences."
+      },
+      {
+        "tr": "Karşı tarafın anlayıp anlamadığını kontrol et.",
+        "en": "Check whether the other person understood."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bir bilgiyi üç kez tekrarlamak zorunda kaldın mı?",
+        "en": "Have you had to repeat information three times?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "hr-pressure-customers",
+    "section": "hr",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Kızgın bir yolcuyla nasıl ilgilenirsin?",
+      "en": "How do you handle an angry passenger?"
+    },
+    "hints": [
+      {
+        "tr": "Sakinlik, dinleme ve çözüm odaklılık.",
+        "en": "Calmness, listening and a solution focus."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Önce duyguyu kabul et, sonra çözüme geç.",
+        "en": "Acknowledge the emotion first, then move to a solution."
+      },
+      {
+        "tr": "Güvenliği her zaman önceliklendir.",
+        "en": "Always prioritise safety."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Yolcu uyarılara uymazsa ne yaparsın?",
+        "en": "What if the passenger ignores instructions?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "hr-ethics",
+    "section": "hr",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Bir meslektaşının hatasını fark ettiğinde ne yaparsın?",
+      "en": "What do you do when you notice a colleague’s error?"
+    },
+    "hints": [
+      {
+        "tr": "Raporlama yükümlülüğünü ve destek yaklaşımını anlat.",
+        "en": "Describe your reporting duty and a supportive approach."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Önce güvenliği, sonra ilişkiyi düşün.",
+        "en": "Think about safety first, then the relationship."
+      },
+      {
+        "tr": "Doğrudan ve saygılı konuş.",
+        "en": "Speak directly and respectfully."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bunu kime ve nasıl bildirirsin?",
+        "en": "To whom and how do you report it?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "hr-fatigue-self",
+    "section": "hr",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Kendini yorgun hissettiğinde ne yaparsın?",
+      "en": "What do you do when you feel tired?"
+    },
+    "hints": [
+      {
+        "tr": "Yorgunluğu bildirme ve dinlenme planı.",
+        "en": "Reporting fatigue and having a rest plan."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Yorgunluğu saklamanın riskini belirt.",
+        "en": "State the risk of hiding fatigue."
+      },
+      {
+        "tr": "Uçuş öncesi kendini değerlendirme alışkanlığını anlat.",
+        "en": "Describe your habit of self-assessment before flights."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bir arkadaşın yorgun olduğunu fark ederse?",
+        "en": "If a friend notices you are tired?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "hr-learning-new",
+    "section": "hr",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Yeni bir sistemi veya prosedürü nasıl öğrenirsin?",
+      "en": "How do you learn a new system or procedure?"
+    },
+    "hints": [
+      {
+        "tr": "Kaynakları kullan, uygula ve tekrar et.",
+        "en": "Use resources, practise and repeat."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Öğrenme adımlarını sırala.",
+        "en": "List your learning steps."
+      },
+      {
+        "tr": "Hata yaptığında nasıl düzelttiğini belirt.",
+        "en": "State how you correct yourself when you make mistakes."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "En son öğrendiğin şey neydi?",
+        "en": "What is the most recent thing you learned?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "hr-adaptability",
+    "section": "hr",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Plan değiştiğinde nasıl uyum sağlarsın?",
+      "en": "How do you adapt when plans change?"
+    },
+    "hints": [
+      {
+        "tr": "Esneklik ve hızlı karar örneği ver.",
+        "en": "Give an example of flexibility and quick decision-making."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Planın değişmesini bir risk değil fırsat olarak ele al.",
+        "en": "Treat a plan change as an opportunity, not a risk."
+      },
+      {
+        "tr": "Yeni bilgiyi hızla değerlendir.",
+        "en": "Assess new information quickly."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Son değişiklikte ilk ne yaptın?",
+        "en": "What was the first thing you did in your last change?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "hr-motivation-team",
+    "section": "hr",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Ekibini nasıl motive edersin?",
+      "en": "How do you motivate your team?"
+    },
+    "hints": [
+      {
+        "tr": "Açık hedefler ve takdir.",
+        "en": "Clear goals and recognition."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Bireysel farkları gözet.",
+        "en": "Consider individual differences."
+      },
+      {
+        "tr": "Olumlu geri bildirimi sık ver.",
+        "en": "Give positive feedback frequently."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Motivasyon düştüğünde ne yaparsın?",
+        "en": "What do you do when motivation drops?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "hr-self-learning",
+    "section": "hr",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Kendi kendine öğrenme alışkanlığını anlat.",
+      "en": "Describe your self-learning habits."
+    },
+    "hints": [
+      {
+        "tr": "Düzenli çalışma ve değerlendirme.",
+        "en": "Regular study and self-assessment."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Ölçülebilir bir hedef belirle.",
+        "en": "Set a measurable goal."
+      },
+      {
+        "tr": "Öğrendiğini nasıl kontrol ettiğini belirt.",
+        "en": "State how you check what you learned."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Son ay hangi konuda ilerledin?",
+        "en": "Which topic did you progress in last month?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "hr-ambition-realistic",
+    "section": "hr",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Havacılıkta sana en çok ne çekici geliyor?",
+      "en": "What appeals to you most about aviation?"
+    },
+    "hints": [
+      {
+        "tr": "Mesleğin gerçekçi yönlerini ve sorumluluklarını bil.",
+        "en": "Know the realistic aspects and responsibilities of the job."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Rutin ve sorumluluk gibi zor yönleri de kabul et.",
+        "en": "Acknowledge the harder aspects such as routine and responsibility."
+      },
+      {
+        "tr": "Kişisel bir değerle bağla.",
+        "en": "Connect it to a personal value."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Mesleğin en zor yanı ne olabilir?",
+        "en": "What might be the hardest part of the job?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "hr-crew-disagreement",
+    "section": "hr",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Kaptanla görüş ayrılığın olursa ne yaparsın?",
+      "en": "What do you do if you disagree with the captain?"
+    },
+    "hints": [
+      {
+        "tr": "Saygılı ama net bir itiraz yolu anlat.",
+        "en": "Describe a respectful but clear way to voice concerns."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Gerekçeli ve kısa konuş.",
+        "en": "Speak briefly with clear reasoning."
+      },
+      {
+        "tr": "Güvenlik konusunda ısrar etmekten çekinme.",
+        "en": "Do not hesitate to insist on safety matters."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Kaptan itirazını dinlemezse?",
+        "en": "What if the captain does not listen?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": [
+      "conflict"
+    ]
+  },
+  {
+    "id": "hr-reliability",
+    "section": "hr",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Güvenilir olduğunu nasıl gösterirsin?",
+      "en": "How do you show that you are reliable?"
+    },
+    "hints": [
+      {
+        "tr": "Verdiğin sözleri tutma örnekleriyle.",
+        "en": "With examples of keeping your commitments."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Somut bir örnek kullan.",
+        "en": "Use a concrete example."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Güvenilmez bir durumda ne olur?",
+        "en": "What happens when someone is unreliable?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "hr-leading-without-authority",
+    "section": "hr",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Yetkin olmadan bir gruba öncülük ettiğin bir durum anlat.",
+      "en": "Describe a time you led a group without formal authority."
+    },
+    "hints": [
+      {
+        "tr": "Etkileme ve ikna becerilerini vurgula.",
+        "en": "Emphasise influence and persuasion skills."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Ortak hedefi öne çıkar.",
+        "en": "Highlight the shared goal."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "İkna yöntemin neydi?",
+        "en": "What persuasion method did you use?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": [
+      "leadership"
+    ]
+  },
+  {
+    "id": "hr-handling-stress-crowd",
+    "section": "hr",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Kalabalık bir ortamda sakin kalmayı nasıl sağlarsın?",
+      "en": "How do you stay calm in a crowded environment?"
+    },
+    "hints": [
+      {
+        "tr": "Nefes, planlama ve iletişim.",
+        "en": "Breathing, planning and communication."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Odağı tek bir görevde tut.",
+        "en": "Keep your focus on a single task."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Panik yapan birine ne dersin?",
+        "en": "What would you say to someone who is panicking?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "hr-negotiation",
+    "section": "hr",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Bir anlaşmazlıkta uzlaşmayı nasıl sağlarsın?",
+      "en": "How do you reach agreement in a dispute?"
+    },
+    "hints": [
+      {
+        "tr": "Ortak çıkarları bul ve seçenekleri değerlendir.",
+        "en": "Find common interests and evaluate options."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Her iki tarafın ihtiyacını not et.",
+        "en": "Note both sides’ needs."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Uzlaşma olmazsa ne yaparsın?",
+        "en": "What if no agreement is reached?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": [
+      "conflict"
+    ]
+  },
+  {
+    "id": "hr-ownership",
+    "section": "hr",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Bir projede tam sorumluluk aldığın bir durumu anlat.",
+      "en": "Describe a time you took full ownership of a project."
+    },
+    "hints": [
+      {
+        "tr": "Sorumluluğu alma, takip ve sonuç.",
+        "en": "Taking responsibility, follow-up and the outcome."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Ne yaptığını ve nasıl takip ettiğini anlat.",
+        "en": "Describe what you did and how you followed up."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bir aksilik olduğunda ne yaptın?",
+        "en": "What did you do when a setback happened?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "hr-information-overload",
+    "section": "hr",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Çok fazla bilgi geldiğinde nasıl önceliklendirirsin?",
+      "en": "How do you prioritise when there is too much information?"
+    },
+    "hints": [
+      {
+        "tr": "Öncelik, özetleme ve doğrulama.",
+        "en": "Prioritising, summarising and verifying."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Önce güvenlikle ilgili bilgileri ayır.",
+        "en": "First separate safety-related information."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Yanlış bilgi aldığını nasıl anlarsın?",
+        "en": "How do you realise you received wrong information?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "hr-work-ethic",
+    "section": "hr",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "İş ahlakını iki cümleyle anlat.",
+      "en": "Describe your work ethic in two sentences."
+    },
+    "hints": [
+      {
+        "tr": "Dürüstlük ve özen.",
+        "en": "Honesty and care."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Somut bir davranış ekle.",
+        "en": "Add a concrete behaviour."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bunu gösterdiğin bir örnek ver.",
+        "en": "Give an example of showing it."
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "hr-recovery-after-error",
+    "section": "hr",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Bir olayın ardından kendini nasıl toparlarsın?",
+      "en": "How do you recover after an incident?"
+    },
+    "hints": [
+      {
+        "tr": "Duygusal dengeyi koruma ve ders çıkarma.",
+        "en": "Keeping emotional balance and learning from it."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Olayı analiz et, kişiselleştirme.",
+        "en": "Analyse the event without personalising it."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bu süreçte kime başvurursun?",
+        "en": "Whom do you turn to in this process?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": [
+      "mistake"
+    ]
+  },
+  {
+    "id": "hr-why-pilot-not-other",
+    "section": "hr",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Pilotluk dışında neden başka bir kariyeri seçmedin?",
+      "en": "Why did you not choose another career instead of piloting?"
+    },
+    "hints": [
+      {
+        "tr": "Kendi karar gerekçeni açıkla.",
+        "en": "Explain your reasoning."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Pilotluğu kendi değerlerinle eşleştir.",
+        "en": "Match piloting to your own values."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bu kararın riski neydi?",
+        "en": "What was the risk of this decision?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "hr-finance-commitment",
+    "section": "hr",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Eğitim maliyetine nasıl hazırlandın?",
+      "en": "How did you prepare for the cost of training?"
+    },
+    "hints": [
+      {
+        "tr": "Planlama ve finansal sorumluluk.",
+        "en": "Planning and financial responsibility."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Gerçekçi bir bütçeden bahset.",
+        "en": "Mention a realistic budget."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Eğitim sürecinde bir sıkıntı olursa?",
+        "en": "What if you face a difficulty during training?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "hr-new-perspective",
+    "section": "hr",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Bir konuya başka bir açıdan bakmak zorunda kaldığın bir durum anlat.",
+      "en": "Describe a time you had to look at a problem from a different perspective."
+    },
+    "hints": [
+      {
+        "tr": "Açık fikirlilik ve esneklik.",
+        "en": "Open-mindedness and flexibility."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Eski görüşünü değiştirdiğin bir anı seç.",
+        "en": "Pick a time when you changed your earlier view."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bu değişim sonucu ne oldu?",
+        "en": "What was the result of that change?"
+      }
+    ],
+    "useStar": true,
+    "storyTags": []
+  },
+  {
+    "id": "hr-final-question",
+    "section": "hr",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Son olarak, bu mülakatta bizi neyin ikna etmesini istersin?",
+      "en": "Finally, what would you like to convince us of in this interview?"
+    },
+    "hints": [
+      {
+        "tr": "Kısa, güçlü ve kişisel bir kapanış yap.",
+        "en": "Give a short, strong and personal closing."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Önemli değerlerini tek cümlede özetle.",
+        "en": "Summarise your key values in one sentence."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bu kapanışı nasıl kişiselleştirirsin?",
+        "en": "How do you personalise this closing?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  }
+]

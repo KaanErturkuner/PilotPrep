@@ -1,1 +1,1292 @@
-[]
+[
+  {
+    "id": "en-about-yourself",
+    "section": "english",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Kendini kısaca tanıt.",
+      "en": "Tell me about yourself."
+    },
+    "hints": [
+      {
+        "tr": "Kişisel ve mesleki geçmişini dengeli anlat.",
+        "en": "Balance personal and professional background."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Mesleki hedefini belirt.",
+        "en": "State your professional goal."
+      },
+      {
+        "tr": "Kısa, akıcı bir yapı kullan.",
+        "en": "Use a short, fluent structure."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Neden pilotluk?",
+        "en": "Why piloting?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-why-aviation",
+    "section": "english",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Neden havacılığı seçtin?",
+      "en": "Why did you choose aviation?"
+    },
+    "hints": [
+      {
+        "tr": "Motivasyonunu somut bir olayla bağla.",
+        "en": "Connect your motivation to a concrete event."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Kişisel bir ilgi alanına değin.",
+        "en": "Refer to a personal interest."
+      },
+      {
+        "tr": "Hedefini net söyle.",
+        "en": "State your goal clearly."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "En çok neyi seviyorsun?",
+        "en": "What do you enjoy most?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-explain-crosswind",
+    "section": "english",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Yan rüzgar (crosswind) nedir ve pilot için neden önemlidir?",
+      "en": "What is a crosswind and why does it matter to a pilot?"
+    },
+    "hints": [
+      {
+        "tr": "Rüzgarın piste dik bileşenini açıkla.",
+        "en": "Explain the component of wind perpendicular to the runway."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Pist ekseniyle açıyı tanımla.",
+        "en": "Define the angle with the runway axis."
+      },
+      {
+        "tr": "Kontrol ve iniş üzerindeki etkisini belirt.",
+        "en": "State its effect on control and landing."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Yan rüzgarda kalkışı nasıl yaparsın?",
+        "en": "How would you take off in a crosswind?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-explain-go-around",
+    "section": "english",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Go-around nedir?",
+      "en": "What is a go-around?"
+    },
+    "hints": [
+      {
+        "tr": "Yaklaşmayı iptal edip tırmanma konfigürasyonuna geçmeyi açıkla.",
+        "en": "Explain aborting the approach and climbing away."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Ne zaman yapılacağını belirt.",
+        "en": "State when it is performed."
+      },
+      {
+        "tr": "Yapılacak adımları sırala.",
+        "en": "List the steps."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Ne zaman go-around kararı verirsin?",
+        "en": "When would you decide on a go-around?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-read-back",
+    "section": "english",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Radyo iletişiminde “read-back” neden önemlidir?",
+      "en": "Why is read-back important in radio communication?"
+    },
+    "hints": [
+      {
+        "tr": "Yanlış anlaşılmayı önleme amacını açıkla.",
+        "en": "Explain its purpose in preventing misunderstandings."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Talimatı tekrar ederek onaylamayı anlat.",
+        "en": "Describe confirming the instruction by repeating it."
+      },
+      {
+        "tr": "Bir örnek ver.",
+        "en": "Give an example."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bir hata tespit ederse ne olur?",
+        "en": "What happens if an error is detected?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-holding-pattern",
+    "section": "english",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Bekleme deseni (holding pattern) nedir?",
+      "en": "What is a holding pattern?"
+    },
+    "hints": [
+      {
+        "tr": "Bir noktada belirli bir yolda dönerek beklemeyi açıkla.",
+        "en": "Explain circling a fix on a defined track while waiting."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Kullanım amacını belirt.",
+        "en": "State its purpose."
+      },
+      {
+        "tr": "Giriş yöntemlerinden bahset.",
+        "en": "Mention entry methods."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Ne zaman kullanılır?",
+        "en": "When is it used?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-diversion",
+    "section": "english",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Bir uçuşu alternatif meydana yönlendirmek zorunda kaldığında ne yaparsın?",
+      "en": "What do you do when you have to divert to an alternate aerodrome?"
+    },
+    "hints": [
+      {
+        "tr": "Yakıt, hava durumu ve yolcu durumunu değerlendir.",
+        "en": "Assess fuel, weather and passenger status."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Ekibe ve ATC’ye bilgi ver.",
+        "en": "Inform the crew and ATC."
+      },
+      {
+        "tr": "Planı adım adım anlat.",
+        "en": "Describe the plan step by step."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Yakıt yetmezse ne yaparsın?",
+        "en": "What if fuel is insufficient?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-weather-impact",
+    "section": "english",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Hava durumunun uçuşa etkisini bir örnekle açıkla.",
+      "en": "Explain the effect of weather on a flight with an example."
+    },
+    "hints": [
+      {
+        "tr": "Görüş, rüzgar veya buzlanma örneği ver.",
+        "en": "Give an example such as visibility, wind or icing."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Kararını nasıl etkilediğini anlat.",
+        "en": "Explain how it affects your decision."
+      },
+      {
+        "tr": "Güvenlik öncelikli düşün.",
+        "en": "Think safety first."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Buzlanma olursa ne yaparsın?",
+        "en": "What would you do if icing occurred?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-sterile-cockpit",
+    "section": "english",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "“Sterile cockpit” kuralı nedir?",
+      "en": "What is the sterile cockpit rule?"
+    },
+    "hints": [
+      {
+        "tr": "Kritik fazlarda gereksiz konuşmayı yasaklayan kuralı açıkla.",
+        "en": "Explain the rule that prohibits non-essential conversation during critical phases."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Hangi fazlarda uygulandığını belirt.",
+        "en": "State which phases it applies to."
+      },
+      {
+        "tr": "Güvenlik gerekçesini açıkla.",
+        "en": "Explain the safety rationale."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bu kuralın istisnası var mı?",
+        "en": "Are there exceptions to this rule?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-checklist-use",
+    "section": "english",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Kontrol listelerini neden kullanırız?",
+      "en": "Why do we use checklists?"
+    },
+    "hints": [
+      {
+        "tr": "Hafıza yükünü azaltma ve tutarlılığı açıkla.",
+        "en": "Explain reducing memory load and ensuring consistency."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Standart prosedürleri vurgula.",
+        "en": "Emphasise standard procedures."
+      },
+      {
+        "tr": "Bir örnek ver.",
+        "en": "Give an example."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bir kontrol maddesini atlarsan?",
+        "en": "If you skip a checklist item?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-sop-meaning",
+    "section": "english",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "“Standard operating procedures” (SOP) ne anlama gelir?",
+      "en": "What does “standard operating procedures” (SOP) mean?"
+    },
+    "hints": [
+      {
+        "tr": "Standart uygulamaların tutarlılığını açıkla.",
+        "en": "Explain the consistency of standard practices."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Ekip içi beklentilere değin.",
+        "en": "Refer to team expectations."
+      },
+      {
+        "tr": "Neden önemli olduğunu belirt.",
+        "en": "State why they are important."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "SOP ile kişisel alışkanlık arasındaki fark ne?",
+        "en": "What is the difference between an SOP and a personal habit?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-tcas-brief",
+    "section": "english",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "TCAS’ı kısaca açıkla.",
+      "en": "Briefly explain TCAS."
+    },
+    "hints": [
+      {
+        "tr": "Trafik uyarı ve çarpışma önleme sistemini tanımla.",
+        "en": "Define the traffic alert and collision avoidance system."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Uyarı seviyelerinden bahset.",
+        "en": "Mention the alert levels."
+      },
+      {
+        "tr": "Pilot tepkisinin önemini belirt.",
+        "en": "State the importance of the pilot response."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bir RA geldiğinde ne yaparsın?",
+        "en": "What do you do when an RA is issued?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-fuel-policy",
+    "section": "english",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Yakıt politikasını kısaca açıkla.",
+      "en": "Briefly explain fuel policy."
+    },
+    "hints": [
+      {
+        "tr": "Rezervler ve planlama mantığını anlat.",
+        "en": "Describe reserves and planning logic."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Rezerv türlerinden bahset.",
+        "en": "Mention reserve types."
+      },
+      {
+        "tr": "Yakıt kararının neden kritik olduğunu belirt.",
+        "en": "State why the fuel decision is critical."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Yakıt azaldığını fark edersen ne yaparsın?",
+        "en": "What do you do if you notice fuel is low?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-teamwork-english",
+    "section": "english",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Bir ekipte iletişimin önemini kendi cümlelerinle anlat.",
+      "en": "Describe in your own words why communication matters in a team."
+    },
+    "hints": [
+      {
+        "tr": "Açıklık ve dinleme vurgusu yap.",
+        "en": "Emphasise clarity and listening."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Bir örnek ver.",
+        "en": "Give an example."
+      },
+      {
+        "tr": "Ekip çalışmasının güvenliğe etkisini belirt.",
+        "en": "State the effect of teamwork on safety."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bir ekip üyesi iletişimi kesmişse?",
+        "en": "What if a team member stops communicating?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-describe-flight",
+    "section": "english",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Sevdiğin bir uçuş deneyimini anlat.",
+      "en": "Describe a flight experience you enjoyed."
+    },
+    "hints": [
+      {
+        "tr": "Olayları kronolojik ve akıcı anlat.",
+        "en": "Narrate events chronologically and fluently."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Duygularını belirt.",
+        "en": "State your feelings."
+      },
+      {
+        "tr": "Öğrendiğin bir şey ekle.",
+        "en": "Add something you learned."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bu deneyimi neden hatırlıyorsun?",
+        "en": "Why do you remember this experience?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-handle-failure-english",
+    "section": "english",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Zor bir durumda nasıl sakin kalırsın? İngilizce olarak açıkla.",
+      "en": "How do you stay calm in a difficult situation? Explain in English."
+    },
+    "hints": [
+      {
+        "tr": "Sakinlik ve düzenli düşünme stratejini anlat.",
+        "en": "Describe your strategy for calm and orderly thinking."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Adım adım düşünce yapını açıkla.",
+        "en": "Explain your step-by-step thinking."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bu yaklaşım neden işe yarar?",
+        "en": "Why does this approach work?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-compare-aircraft",
+    "section": "english",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Bildiğin iki uçak tipini karşılaştır.",
+      "en": "Compare two aircraft types you know."
+    },
+    "hints": [
+      {
+        "tr": "Kullanım, performans ve kabin farklarını söyle.",
+        "en": "Mention differences in use, performance and cabin."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Ortak özelliklerden de bahset.",
+        "en": "Mention common features too."
+      },
+      {
+        "tr": "Hangisini tercih ettiğini açıkla.",
+        "en": "Explain which one you prefer."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "En önemli fark nedir?",
+        "en": "What is the most important difference?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-daily-routine-english",
+    "section": "english",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Günlük rutinini anlat.",
+      "en": "Describe your daily routine."
+    },
+    "hints": [
+      {
+        "tr": "Zamanları sıralı ve net anlat.",
+        "en": "Describe the times in sequence and clearly."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Sabah ve akşam alışkanlıklarını ayır.",
+        "en": "Separate morning and evening habits."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Hafta sonları nasıl farklı?",
+        "en": "How is it different at weekends?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-city-hometown",
+    "section": "english",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Yaşadığın şehri tanıt.",
+      "en": "Describe the city you live in."
+    },
+    "hints": [
+      {
+        "tr": "Önemli yerleri ve özelliklerini anlat.",
+        "en": "Describe its important places and features."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Bir kişisel anı ekle.",
+        "en": "Add a personal memory."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bu şehrin en güzel yeri neresi?",
+        "en": "What is the most beautiful place in this city?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-book-or-film",
+    "section": "english",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Son okuduğun kitabı veya izlediğin filmi anlat.",
+      "en": "Describe the last book you read or film you watched."
+    },
+    "hints": [
+      {
+        "tr": "Özet ve kişisel yorum ver.",
+        "en": "Give a summary and a personal opinion."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Neden etkilendiğini belirt.",
+        "en": "State why it affected you."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bunu kime önerirsin?",
+        "en": "Whom would you recommend it to?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-hobbies",
+    "section": "english",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Boş zamanlarında neler yaparsın?",
+      "en": "What do you do in your free time?"
+    },
+    "hints": [
+      {
+        "tr": "İlgi alanını ve neden sevdiğini anlat.",
+        "en": "Describe your interest and why you enjoy it."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Bir ayrıntı ekle.",
+        "en": "Add a detail."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bu hobi pilotluğa nasıl yardımcı olur?",
+        "en": "How does this hobby help your piloting?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-future-plans",
+    "section": "english",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Önümüzdeki beş yılda ne yapmayı planlıyorsun?",
+      "en": "What do you plan to do in the next five years?"
+    },
+    "hints": [
+      {
+        "tr": "Hedeflerini kronolojik anlat.",
+        "en": "Describe your goals in chronological order."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Somut bir adım belirt.",
+        "en": "State a concrete step."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bu planı nasıl takip edeceksin?",
+        "en": "How will you follow this plan?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-challenge-english",
+    "section": "english",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Yaşadığın zorlu bir durumu İngilizce anlat.",
+      "en": "Describe a challenging situation you have experienced."
+    },
+    "hints": [
+      {
+        "tr": "Durum, eylem ve sonucu net anlat.",
+        "en": "Describe the situation, action and result clearly."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Öğrendiğin dersi belirt.",
+        "en": "State the lesson learned."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bugün aynı durumda ne yapardın?",
+        "en": "What would you do the same way today?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-safety-english",
+    "section": "english",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Havacılıkta güvenlik kültürünü kendi cümlelerinle anlat.",
+      "en": "Describe safety culture in aviation in your own words."
+    },
+    "hints": [
+      {
+        "tr": "Raporlama ve öğrenmeyi vurgula.",
+        "en": "Emphasise reporting and learning."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Bir örnek ver.",
+        "en": "Give an example."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Hata raporlanmazsa ne olur?",
+        "en": "What happens if an error is not reported?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-vocabulary-atc",
+    "section": "english",
+    "difficulty": 2,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "“Clearance” ve “instruction” arasındaki fark nedir?",
+      "en": "What is the difference between a “clearance” and an “instruction”?"
+    },
+    "hints": [
+      {
+        "tr": "Kullanım bağlamını açıkla.",
+        "en": "Explain the context of use."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Her birine bir örnek ver.",
+        "en": "Give an example of each."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Clearance almadan ne yapmamalısın?",
+        "en": "What should you not do without clearance?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-speed-definition",
+    "section": "english",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Mach sayısı nedir?",
+      "en": "What is the Mach number?"
+    },
+    "hints": [
+      {
+        "tr": "Ses hızına oranı olarak tanımla.",
+        "en": "Define it as the ratio to the speed of sound."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Hız birimleriyle ilişkisini belirt.",
+        "en": "State its relation to speed units."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Yüksek irtifada neden önemli?",
+        "en": "Why is it important at high altitude?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-ice-protection",
+    "section": "english",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Buz koruma sistemlerinden birini açıkla.",
+      "en": "Explain one ice protection system."
+    },
+    "hints": [
+      {
+        "tr": "Işleyişini ve kullanım zamanını anlat.",
+        "en": "Describe how it works and when it is used."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Hangi kısımları koruduğunu belirt.",
+        "en": "State which parts it protects."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Sistemin çalışmadığını fark edersen?",
+        "en": "If you notice the system is not working?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-expectations-english",
+    "section": "english",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Bir havayolunda çalışmaktan ne beklediğini anlat.",
+      "en": "Describe what you expect from working with an airline."
+    },
+    "hints": [
+      {
+        "tr": "Mesleki beklentilerini gerçekçi ifade et.",
+        "en": "Express your professional expectations realistically."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Eğitim ve gelişim beklentisi ekle.",
+        "en": "Add expectations for training and development."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Ne tür bir ekip istiyorsun?",
+        "en": "What kind of team do you want?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-ambiguous-instruction",
+    "section": "english",
+    "difficulty": 3,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Bir talimat belirsizse ne yaparsın?",
+      "en": "What do you do if an instruction is unclear?"
+    },
+    "hints": [
+      {
+        "tr": "Netleştirme sorusu sorma ve doğrulamayı vurgula.",
+        "en": "Emphasise asking a clarifying question and verifying."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Radyoda tekrar isteme örneği ver.",
+        "en": "Give an example of requesting a repeat on the radio."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Zaman kısıtı varsa ne yaparsın?",
+        "en": "What do you do if time is limited?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  },
+  {
+    "id": "en-closing-english",
+    "section": "english",
+    "difficulty": 1,
+    "status": "reviewed",
+    "author": "content-writer",
+    "reviewedBy": "DK (AI öz-kontrol)",
+    "updatedAt": "2026-12-18",
+    "version": 1,
+    "sourceIds": [],
+    "question": {
+      "tr": "Kendini bir cümleyle özetle.",
+      "en": "Summarise yourself in one sentence."
+    },
+    "hints": [
+      {
+        "tr": "Kısa, net ve kişisel bir kapanış yap.",
+        "en": "Give a short, clear and personal closing."
+      }
+    ],
+    "expectedPoints": [
+      {
+        "tr": "Değerlerini belirt.",
+        "en": "State your values."
+      },
+      {
+        "tr": "Cevabı 60–90 saniyede toparla.",
+        "en": "Keep the answer within 60–90 seconds."
+      },
+      {
+        "tr": "Kendi deneyiminle somutlaştır.",
+        "en": "Make it concrete with your own experience."
+      }
+    ],
+    "followUps": [
+      {
+        "tr": "Bu cümleyi neden seçtin?",
+        "en": "Why did you choose this sentence?"
+      }
+    ],
+    "useStar": false,
+    "storyTags": []
+  }
+]
