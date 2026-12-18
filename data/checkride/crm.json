@@ -8,7 +8,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Kaptan bir hata yaparsa ne yaparsın?",
       "en": "What do you do if the captain makes an error?"
@@ -51,7 +51,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Yardımcı pilot olarak kaptanla fikir ayrılığında ne yaparsın?",
       "en": "As a first officer, what do you do when you disagree with the captain?"
@@ -94,7 +94,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Ekip arkadaşın çok yorgun görünüyorsa ne yaparsın?",
       "en": "What do you do if a crew member looks very tired?"
@@ -137,7 +137,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "İş yükü çok arttığında ekip olarak nasıl dengeyi kurarsın?",
       "en": "How do you rebalance the team when the workload spikes?"
@@ -180,7 +180,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Durumsal farkındalığını nasıl korursun?",
       "en": "How do you maintain situational awareness?"
@@ -223,7 +223,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Kabinde bir sorun fark edersen ekibe nasıl iletirsin?",
       "en": "How do you communicate a cabin issue you notice to the team?"
@@ -266,7 +266,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Otorite farkı (authority gradient) olan bir ekipte nasıl konuşursun?",
       "en": "How do you speak up in a team with a steep authority gradient?"
@@ -309,7 +309,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Ekipte hızlı karar gerektiğinde nasıl karar verirsin?",
       "en": "How do you make a quick decision when the crew needs one?"
@@ -352,7 +352,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Görev yoğunluğu altında bir hata gördüğünde ne yaparsın?",
       "en": "What do you do when you see an error under task saturation?"
@@ -395,7 +395,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "İletişim kesildiğinde ne yaparsın?",
       "en": "What do you do when communication breaks down?"
@@ -438,7 +438,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Kültürel farklılıkların olduğu bir ekipte güvenliği nasıl korursun?",
       "en": "How do you keep safety in a crew with cultural differences?"
@@ -481,7 +481,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Rutin uçuşlarda gevşeme (complacency) nasıl önlenir?",
       "en": "How can complacency be avoided on routine flights?"
@@ -524,7 +524,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Ekipteki panik yayıldığında ne yaparsın?",
       "en": "What do you do when panic spreads in the crew?"
@@ -567,7 +567,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Bilgiyi ekiple nasıl paylaşırsın?",
       "en": "How do you share information with the team?"
@@ -610,7 +610,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Uçuş öncesi brifingi neden önemlidir?",
       "en": "Why is a pre-flight briefing important?"
@@ -653,7 +653,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Sen komutansan ekibe nasıl liderlik edersin?",
       "en": "If you are the captain, how do you lead the crew?"
@@ -696,7 +696,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Takipçi (follower) rolünde iyi bir ekip üyesi nasıl olursun?",
       "en": "How do you become a good team member in a follower role?"
@@ -739,7 +739,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Kendi hatanı ekibe nasıl bildirirsin?",
       "en": "How do you disclose your own error to the team?"
@@ -782,7 +782,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Partnerinin çalışmasını nasıl izlersin?",
       "en": "How do you monitor your partner’s work?"
@@ -825,7 +825,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Vardiya devrinde neler önemlidir?",
       "en": "What matters during a shift handover?"
@@ -868,7 +868,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Yolcu veya kabin ekibi baskı yaparak kalkışı hızlandırmanı isterse ne yaparsın?",
       "en": "What do you do if passengers or cabin crew pressure you to speed up departure?"
@@ -911,7 +911,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Gece operasyonunda ekip iletişimini nasıl güçlendirirsin?",
       "en": "How do you strengthen team communication during night operations?"
@@ -954,7 +954,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Yeni bir ekip arkadaşıyla ilk uçuşunda neler yaparsın?",
       "en": "What do you do on the first flight with a new colleague?"
@@ -997,7 +997,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Bir olayı raporlamak yerine gizlemek istediğini hissedersen ne yaparsın?",
       "en": "What do you do if you feel like hiding an incident instead of reporting it?"
@@ -1040,7 +1040,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Güvenlik ile zaman baskısı çatıştığında hangisini seçersin?",
       "en": "What do you choose when safety conflicts with time pressure?"
@@ -1083,7 +1083,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Hava durumu sınırda ve şirket uçuş kararı baskısı yaparsa ne yaparsın?",
       "en": "If weather is marginal and there is pressure to fly, what do you do?"
@@ -1126,7 +1126,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Ekip içinde bir geri bildirim aldığında nasıl tepki verirsin?",
       "en": "How do you respond when you receive feedback within the team?"
@@ -1169,7 +1169,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Ekipte güven nasıl kurulur?",
       "en": "How is trust built in a team?"
@@ -1212,7 +1212,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Bir acil durumda ekibin rollerini nasıl dağıtırsın?",
       "en": "How do you distribute roles in an emergency?"
@@ -1255,7 +1255,7 @@
     "reviewedBy": "DK (AI öz-kontrol)",
     "updatedAt": "2026-12-18",
     "version": 1,
-    "sourceIds": [],
+    "sourceIds": ["src-faa-ac-120-51e"],
     "question": {
       "tr": "Profesyonel tutum sence neyi gerektirir?",
       "en": "What does professional attitude require in your view?"
