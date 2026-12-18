@@ -48,3 +48,13 @@ Aşağıdaki tahminler kodda uygulandı; Kaan değiştirmek isterse ilgili yer t
 - AK-38 yedek 14 günden eskiyse pano hatırlatması (`src/features/deck/FlightDeckPage.tsx`).
 - AK-43 Flight Deck iskeleti Aşama 1'de.
 - AK-24 (Checkride puanı) ve AK-35 (hazırlık skoru formülü) önerileri `src/lib/checkrideScoring.ts` ve `src/lib/readiness.ts` içinde uygulandı; Kaan değiştirirse tek dosya değişir.
+
+## Uygulama notu (Aşama 4, 2026-12-18)
+
+- AK-12 uygulandı: ses kaydı bellekte, ekrandan çıkınca atılır (`src/lib/recorder.ts`).
+- AK-22 uygulandı: tam simülasyonda CRM 10 dk, İngilizce'den sonra (`src/lib/checkride.ts`).
+- AK-23 uygulandı: soru başı 90 sn, zayıf tur 5 soru; süre bitince değerlendirme açılır.
+- AK-24 uygulandı: önerilen puan `checkrideScoring.ts` üzerinden.
+- AK-25 uygulandı: tekrar listesi ayrı (`checkride.reviewList`).
+- **Sorun (Kaan’a sorulacak):** AK-15 tahmini teknik ve CRM sorularının kaynak göstermesini öngörüyordu; CRM soruları henüz kaynaksız. Bkz. `docs/test-reports/stage-4.md` §4.
+- **Sorun:** STAR alanları yerine tek cevap alanı var (docs/05 §4.1 sapması).
