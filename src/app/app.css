@@ -91,3 +91,9 @@
 /* Black Box (Stage 6) */
 .bb-list { list-style: none; padding: 0; }
 .bb-case .hint { font-size: 0.9rem; opacity: 0.8; }
+
+/* Flight Deck heat map and daily plan (Stage 7) */
+.heatmap { list-style: none; padding: 0; }
+.heatmap li { margin-bottom: 0.4rem; }
+.heat-bar { display: inline-block; height: 0.6rem; background: currentColor; opacity: 0.6; vertical-align: middle; max-width: 100%; }
+.plan-list { padding-left: 1.2rem; }

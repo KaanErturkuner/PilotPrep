@@ -84,3 +84,14 @@ Sorunlar (sizin kararınız gerekir):
 - Vakalar `draft` durumunda; tam raporlarla doğrulama ve vaka incelemesi (A6-07) sizden bekleniyor.
 - Tenerife 1977 resmi rapor sürümleri tutarsız olduğu için alınmadı. Geri eklemek ister misiniz?
 - 1 dakikalık alıştırmada sesli kayıt yok; yazılı cevap var.
+
+## Uygulama notu (Aşama 7, 2026-12-18)
+
+Uygulanan tahminler:
+- AK-35: skor = 0,40 teknik + 0,35 mülakat + 0,15 CRM + 0,10 düzen; eksik bileşen ağırlıkları normalize edilir.
+- AK-36: plan sırası brief → tekrar (hedefin en fazla yarısı) → en zayıf konu → Checkride hızlı tur (kalan ≥ 8 dk) → haftada bir vaka.
+
+Sorunlar (sizin kararınız gerekir):
+- Konu çalışması ve tekrar ekranları (`#/rfw`) hâlâ yer tutucu; ısı haritası ve plan oraya gidiyor.
+- Gerçek cihaz testi (A7-03) sizde: telefon ve bir Android/iOS tarayıcı.
+- Teknik skor, son cevabı doğru olan sorulardan hesaplanıyor; 20 cevap olmadan görünmüyor.

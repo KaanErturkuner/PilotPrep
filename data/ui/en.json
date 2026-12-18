@@ -176,5 +176,21 @@
   "bb.minute.show": "Show example",
   "bb.minute.complete": "Complete case",
   "bb.notfound": "This case was not found.",
-  "bb.back": "Back to the case list"
+  "bb.back": "Back to the case list",
+  "deck.comp.technical": "Technical",
+  "deck.comp.interview": "Interview",
+  "deck.comp.crm": "CRM",
+  "deck.comp.rhythm": "Rhythm (14 days)",
+  "deck.missing": "No data yet: {names}",
+  "deck.heatmap.rate": "{rate}% ({n} questions)",
+  "deck.heatmap.notstarted": "not started",
+  "plan.goal": "Today’s goal: {n} min",
+  "plan.minutes": "≈ {n} min",
+  "plan.done": "done ✓",
+  "plan.item.brief": "Daily brief card",
+  "plan.item.review": "{n} review cards",
+  "plan.item.topic": "Topic study: {subject}",
+  "plan.item.checkride": "Checkride quick round",
+  "plan.item.extra": "Extra RFW practice",
+  "plan.item.case": "One CRM case"
 }

@@ -4,6 +4,7 @@ import { useProgress } from '../../app/useProgress';
 import { localDayKey } from '../../lib/date';
 import { currentStreak } from '../../lib/scoring';
 import { TodayBrief } from '../brief/TodayBrief';
+import { TodayPlan } from './TodayPlan';
 
 export function HomePage() {
   const t = useT();
@@ -25,10 +26,7 @@ export function HomePage() {
         <p>{t('home.welcome')}</p>
         <p>{t('home.streak', { n: streak })}</p>
       </section>
-      <section className="card" aria-labelledby="plan-title">
-        <h2 id="plan-title">{t('home.plan.title')}</h2>
-        <p>{t('home.plan.placeholder')}</p>
-      </section>
+      <TodayPlan />
     </>
   );
 }

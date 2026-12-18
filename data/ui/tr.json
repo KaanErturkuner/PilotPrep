@@ -176,5 +176,21 @@
   "bb.minute.show": "Örnek anlatımı göster",
   "bb.minute.complete": "Vakayı tamamla",
   "bb.notfound": "Bu vaka bulunamadı.",
-  "bb.back": "Vaka listesine dön"
+  "bb.back": "Vaka listesine dön",
+  "deck.comp.technical": "Teknik",
+  "deck.comp.interview": "Mülakat",
+  "deck.comp.crm": "CRM",
+  "deck.comp.rhythm": "Düzen (14 gün)",
+  "deck.missing": "Veri henüz yok: {names}",
+  "deck.heatmap.rate": "%{rate} ({n} soru)",
+  "deck.heatmap.notstarted": "başlanmadı",
+  "plan.goal": "Bugünkü hedef: {n} dk",
+  "plan.minutes": "≈ {n} dk",
+  "plan.done": "tamam ✓",
+  "plan.item.brief": "Günün bilgisi kartı",
+  "plan.item.review": "{n} tekrar kartı",
+  "plan.item.topic": "Konu çalışması: {subject}",
+  "plan.item.checkride": "Checkride hızlı tur",
+  "plan.item.extra": "Ek RFW çalışması",
+  "plan.item.case": "Bir CRM vakası"
 }
