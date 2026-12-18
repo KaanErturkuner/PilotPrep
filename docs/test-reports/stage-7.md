@@ -37,3 +37,12 @@ Tarih: 2026-12-18 · Dal: `claude/gracious-ride-ct6xvp` · Kapsam: `docs/09-modu
 - **Ana paket boyutu:** Ana sayfanın kullandığı RFW ve Daily Brief bankaları (≈ 380 kB ham) ilk yüklemededir. Azaltmak için soru→konu eşlemesinin ayrı küçük bir dosyaya taşınması gerekir (backlog).
 - **Lighthouse ve elle erişilebilirlik:** Yapılmadı. Kaan'ın cihaz testi (A7-03) ile birlikte yapılmalı.
 - **Yedek hatırlatması (AK-38)** ve **çalışma süresi (AK-37)** Aşama 1'deki mevcut kuralla çalışıyor; değiştirilmedi.
+
+## Lighthouse (2026-12-18, ana sayfa, yerel önizleme)
+
+| Form | Performans | Erişilebilirlik | En iyi uygulama | SEO |
+| --- | --- | --- | --- | --- |
+| Mobil | 77 | 100 | 100 | 100 |
+| Masaüstü | 98 | 100 | 100 | 100 |
+
+Mobil performans ana JS paketinden (gzip 215 kB) etkileniyor. Cihaz testi (A7-03) Kaan'ın web/iPad ile yapacağı kontrolde; telefon kullanılmayacak.

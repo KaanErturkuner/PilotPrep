@@ -95,3 +95,13 @@ Sorunlar (sizin kararınız gerekir):
 - Konu çalışması ve tekrar ekranları (`#/rfw`) hâlâ yer tutucu; ısı haritası ve plan oraya gidiyor.
 - Gerçek cihaz testi (A7-03) sizde: telefon ve bir Android/iOS tarayıcı.
 - Teknik skor, son cevabı doğru olan sorulardan hesaplanıyor; 20 cevap olmadan görünmüyor.
+
+## Kaan yanıtları (2026-12-18)
+
+- Black Box kaynak bağlantıları kontrol edildi. Yayın takip sitesi (`havacilik-yayinlari`) yalnızca son yıllardaki bildirimleri içeriyor; 1978–2014 raporları orada yok. Bu yüzden kaynaklar resmi sitelerden doğrulandı. Qantas (ATSB) bağlantısı bu ortamdan açılamadı; manuel kontrol gerekli.
+- Tenerife 1977 vakası eklendi: kaynak İspanya Sivil Havacılık Sekreterliği raporunun sonuç bölümü (FAA kopyası). Hollanda 1979 raporu kullanılmadı.
+- AK-15: CRM sorularına `src-faa-ac-120-51e` (FAA AC 120-51E) atandı. Her soru daireye birebir karşılık gelmeyebilir; bağımsız inceleme gerekir.
+- Lighthouse yapıldı (bkz. `docs/test-reports/stage-7.md`).
+
+- AK-26 kapatıldı (9 konu hazır). AK-32: 11 vaka kabul. AK-34: rolleriyle. AK-36 (günlük plan zaman sınırı): Kaan kararı bekleniyor; varsayılan günlük hedef 20 dk, 14 günden az kala 40 dk.
+- AK-36: Kaan günlük hedefi 20 dk seçti.

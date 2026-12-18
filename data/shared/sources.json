@@ -116,10 +116,32 @@
       "title": "Helios Airways HCY522, Boeing 737-300, Grammatiko, Greece, 14 Aug 2005 (AAIASB Report 11/2006)",
       "publisher": "AAIASB (Yunanistan)",
       "edition": "Report 11/2006, 2006",
-      "url": "https://web.archive.org/web/20250818215756/https://www.aaiasb.eu/reports/522/aaiasb-11-2006-final-report-english-language.pdf",
+      "url": "https://www.aaiasb.eu/reports/522/aaiasb-11-2006-final-report-english-language.pdf",
       "accessedAt": "2026-12-18",
       "license": "Resmi kaza raporu (kamuya açık); metin kopyalanmaz, yalnızca atıf ve kendi cümlelerimiz",
-      "notes": "Arşiv kopyası. Resmi site bağlantısı ve yayın tarihi (Ekim/Kasım 2006) doğrulanmalı."
+      "notes": "Resmi AAIASB bağlantısı doğrulandı (HTTP 200). Yayın tarihi (2006) tam raporla doğrulanmalı."
+    },
+    {
+      "id": "src-tenerife-spanish-1978",
+      "type": "accident-report",
+      "title": "KLM 4805 ve Pan Am çarpışması, Tenerife (Los Rodeos), 27 Mart 1977 — İspanya Sivil Havacılık Sekreterliği raporu (bölüm 2.2 Sonuçlar)",
+      "publisher": "Secretary of Civil Aviation, Spain (FAA üzerinden kopya)",
+      "edition": "Ekim 1978 tarihli rapor; ICAO Circular 153-AN/56, s. 22-68 üzerinden",
+      "url": "https://www.faa.gov/sites/faa.gov/files/2022-11/Spanish_Findings_0.pdf",
+      "accessedAt": "2026-12-18",
+      "license": "Resmi kaza raporu (kamuya açık); metin kopyalanmaz, yalnızca atıf ve kendi cümlelerimiz",
+      "notes": "Yalnızca 2 sayfalık sonuç bölümü. Tam rapor değil. Hollanda 1979 raporu kullanılmadı."
+    },
+    {
+      "id": "src-faa-ac-120-51e",
+      "type": "regulation",
+      "title": "Advisory Circular 120-51E — Crew Resource Management Training (FAA)",
+      "publisher": "FAA",
+      "edition": "AC 120-51E",
+      "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_120-51E.pdf",
+      "accessedAt": "2026-12-18",
+      "license": "Kamuya açık FAA danışma dairesi; metin kopyalanmaz, yalnızca atıf ve kendi cümlelerimiz",
+      "notes": "CRM kavramları için genel kaynak. Soruların her biri bu dairede birebir yer almayabilir; bağımsız inceleme gerekir (AK-15)."
     }
   ]
 }

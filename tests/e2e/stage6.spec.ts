@@ -16,11 +16,11 @@ async function walkToOneMinute(page: Page) {
 
 test('ten cases and a CRM skill filter (AC-BB-1, AC-BB-5)', async ({ page }) => {
   await page.goto('./#/blackbox');
-  await expect(page.locator('.bb-list > li')).toHaveCount(10);
+  await expect(page.locator('.bb-list > li')).toHaveCount(11);
   await page.getByRole('button', { name: 'Leadership' }).click();
   const filtered = await page.locator('.bb-list > li').count();
   expect(filtered).toBeGreaterThan(0);
-  expect(filtered).toBeLessThan(10);
+  expect(filtered).toBeLessThan(11);
 });
 
 test('case flow ends with the one-minute exercise and shows completion (AC-BB-4, AC-BB-7)', async ({
@@ -38,8 +38,11 @@ test('case flow ends with the one-minute exercise and shows completion (AC-BB-4,
 test('progress is kept across a reload (AC-BB-6)', async ({ page }) => {
   await page.goto('./#/blackbox');
   await page.locator('.bb-list > li').first().getByRole('link').click();
-  await page.getByRole('button', { name: 'Next', exact: true }).click();
-  // The first case has its first decision right after step 1.
+  // Cases are sorted by year; step on until the first decision of the first case.
+  for (let guard = 0; guard < 6; guard += 1) {
+    if (await page.getByRole('heading', { name: 'What would you do?' }).isVisible()) break;
+    await page.getByRole('button', { name: 'Next', exact: true }).click();
+  }
   await expect(page.getByRole('heading', { name: 'What would you do?' })).toBeVisible();
   await page.reload();
   await expect(page.getByRole('heading', { name: 'What would you do?' })).toBeVisible();

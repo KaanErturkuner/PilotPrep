@@ -1,0 +1,174 @@
+{
+  "id": "bb-tenerife-1977",
+  "status": "draft",
+  "sourceIds": ["src-tenerife-spanish-1978"],
+  "sourceRefs": [
+    {
+      "sourceId": "src-tenerife-spanish-1978",
+      "locator": "Bölüm 2.2 Sonuçlar"
+    }
+  ],
+  "author": "content-writer",
+  "updatedAt": "2026-12-18",
+  "version": 1,
+  "title": {
+    "tr": "Tenerife 1977 — kalkış izni ve pist teyidi",
+    "en": "Tenerife 1977 — take-off without clearance and runway confirmation"
+  },
+  "year": 1977,
+  "aircraftAndOperation": {
+    "tr": "İki Boeing 747; Tenerife Los Rodeos havalimanı, yoğun taksi ve kalkış trafiği",
+    "en": "Two Boeing 747s; Tenerife Los Rodeos airport, dense taxi and departure traffic"
+  },
+  "summary": {
+    "tr": "Gran Canaria'daki bomba olayı nedeniyle trafik Tenerife'ye yönlendi. Hava kötüleşti ve kalkış zamanı baskısı arttı. KLM 4805 kulenin izni olmadan kalkışa başladı; pistte taksi yapan Pan Am uçağıyla çarpıştı.",
+    "en": "A bomb incident at Gran Canaria diverted traffic to Tenerife. The weather worsened and time pressure grew. KLM 4805 began its take-off without clearance and collided with the Pan Am aircraft taxiing on the runway."
+  },
+  "timeline": [
+    {
+      "step": 1,
+      "text": {
+        "tr": "Gran Canaria'daki bomba olayı nedeniyle uçaklar Tenerife'ye yönlendirilir; apron ve taksi yolları yoğunlaşır.",
+        "en": "A bomb incident at Gran Canaria diverts aircraft to Tenerife; the apron and taxiways become congested."
+      }
+    },
+    {
+      "step": 2,
+      "text": {
+        "tr": "Alçak bulutlar nedeniyle görüş ani ve büyük değişikliklerle azalır. Kaptan, uçuş süresi sınırının yaklaştığını bilmektedir.",
+        "en": "Low clouds make visibility change suddenly and drastically. The captain knows the duty-time limit is approaching."
+      }
+    },
+    {
+      "step": 3,
+      "text": {
+        "tr": "KLM'e kalkış için 'stand by' (bekle) talimatı verilmesi sırasında Pan Am 'pistte hâlâ taksi yapıyoruz' diye telsizde bildirir. İki konuşma çakışır.",
+        "en": "While KLM is told to stand by for take-off, Pan Am reports over the radio that it is still taxiing on the runway. The two transmissions overlap."
+      }
+    },
+    {
+      "step": 4,
+      "text": {
+        "tr": "KLM kalkış izni almadan kalkışa başlar. Uçuş mühendisi Pan Am'in pistten çıkıp çıkmadığını sorar.",
+        "en": "KLM starts its take-off without a take-off clearance. The flight engineer asks whether the Pan Am aircraft has left the runway."
+      }
+    },
+    {
+      "step": 5,
+      "text": {
+        "tr": "Kaptan olumlu yanıt verir ve kalkış sürer. Uçaklar pistte çarpışır; çok sayıda can kaybı olur.",
+        "en": "The captain answers in the affirmative and the take-off continues. The aircraft collide on the runway, with many fatalities."
+      }
+    }
+  ],
+  "decisionPoints": [
+    {
+      "id": "bb-tenerife-1977-dp1",
+      "afterTimelineStep": 2,
+      "prompt": {
+        "tr": "Hava kötüleşiyor ve ayrılma süren sınıra yaklaşıyor. Ne yaparsın?",
+        "en": "The weather is worsening and your duty time is nearing its limit. What do you do?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "tr": "Kulenin talimatını bekler, görüşün minimumun üstüne çıkmasını beklerim.",
+            "en": "Wait for the tower's instruction and for visibility to rise above minimums."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "tr": "Zaman sınırını gerekçe göstererek kalkışa hazırlanırım, izni sonra alırım.",
+            "en": "Prepare for take-off citing the time limit and get the clearance afterwards."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "tr": "Kaptan olarak ekibe durumu açıkça anlatır, ortak bir karar alırım.",
+            "en": "As captain, brief the crew on the situation clearly and reach a joint decision."
+          }
+        }
+      ],
+      "whatHappened": {
+        "tr": "Zaman baskısı kararı etkiledi; kalkış izni beklenmeden hareket başladı.",
+        "en": "Time pressure shaped the decision; movement began before clearance was received."
+      },
+      "discussion": {
+        "tr": "Yorgunluk ve zaman baskısı, bir kuralı 'yalnızca bu sefer' çiğnemeye nasıl götürür?",
+        "en": "How can fatigue and time pressure lead to breaking a rule 'just this once'?"
+      }
+    },
+    {
+      "id": "bb-tenerife-1977-dp2",
+      "afterTimelineStep": 3,
+      "prompt": {
+        "tr": "Uçuş mühendisi pistten çıkılıp çıkılmadığını soruyor; telsizde 'pistte taksi yapıyoruz' bildirimi duyuldu. Ne yaparsın?",
+        "en": "The flight engineer asks whether the runway is clear, and a 'still taxiing' call was heard. What do you do?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "tr": "Kalkışı durdururum, kuleyle pistin durumunu teyit ederim.",
+            "en": "Stop the take-off and confirm the runway status with the tower."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "tr": "Pistin temiz olduğunu hızlıca söyler, kalkışa devam ederim.",
+            "en": "Say the runway is clear, and continue the take-off."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "tr": "Kalkışa devam eder, sorunu havada çözerim.",
+            "en": "Continue the take-off and resolve the question in the air."
+          }
+        }
+      ],
+      "whatHappened": {
+        "tr": "Kaptan pistin temiz olduğunu olumlu yanıtladı ve kalkış sürdü; Pan Am pistteydi.",
+        "en": "The captain answered affirmatively that the runway was clear and the take-off continued; the Pan Am aircraft was on the runway."
+      },
+      "discussion": {
+        "tr": "Bir soruya 'evet' demeden önce hangi doğrulamayı yapmalısın?",
+        "en": "What verification must you complete before answering 'yes' to a question?"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "tr": "Rapor, KLM kaptanının kulenin izni olmadan kalkışa başladığını ve 'stand by' talimatına uymadığını temel neden olarak belirtir.",
+      "en": "The report names the captain's take-off without clearance and failure to obey the 'stand by' instruction as the fundamental cause."
+    },
+    {
+      "tr": "Rapor; zaman baskısı, değişken görüş, eşzamanlı telsiz konuşmaları, dil ve yoğun taksi trafiğini katkıda bulunan faktörler olarak sayar.",
+      "en": "The report lists time pressure, changing visibility, overlapping radio transmissions, language and congested taxi traffic as contributing factors."
+    },
+    {
+      "tr": "Rapor, Las Palmas'taki bomba olayını ve yakıt ikmalini doğrudan etken saymaz.",
+      "en": "The report does not treat the Las Palmas bomb incident or the refuelling as direct factors."
+    }
+  ],
+  "crmSkills": ["communication", "decision-making", "situational-awareness"],
+  "crmLessons": [
+    {
+      "tr": "Kalkış izni ve pist durumu, kulenin net talimatı olmadan varsayılmaz; 'evet' demeden önce teyit edin.",
+      "en": "Do not assume take-off clearance or runway status without the tower's clear instruction; confirm before answering 'yes'."
+    },
+    {
+      "tr": "Zaman baskısını kabul edin ve ekipte bir durdurma eşiğini önceden konuşun; baskı altında karar kalitesi düşer.",
+      "en": "Acknowledge time pressure and agree a stop threshold with the crew in advance; decision quality drops under pressure."
+    }
+  ],
+  "oneMinuteExample": {
+    "tr": "1977’de Tenerife’de KLM 4805, kulenin kalkış izni olmadan hareket etti; pistte olan uçağa rağmen 'evet' yanıtı verildi. Dersim: izni ve pist durumunu teyit etmeden 'evet' deme; baskı altında durdurma eşiğini önceden konuş.",
+    "en": "In 1977 at Tenerife, KLM 4805 moved without take-off clearance, and a 'yes' answer was given although an aircraft was on the runway. For my practice: never answer 'yes' before confirming clearance and runway status; agree a stop threshold in advance under pressure."
+  },
+  "reportSourceId": "src-tenerife-spanish-1978"
+}
